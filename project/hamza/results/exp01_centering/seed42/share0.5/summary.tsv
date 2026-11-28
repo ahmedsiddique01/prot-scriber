@@ -1,0 +1,13 @@
+metric	value
+queries	1000
+queries_with_hits	864
+queries_with_hrd	845
+mean_F1	0.7140
+mean_F1_queries_with_hits	0.8264
+mean_F1_queries_with_hrd	0.8449
+median_F1	1.0000
+mean_precision	0.7345
+mean_recall	0.7036
+queries_F1_eq_1	578
+queries_F1_eq_0	224
+mean_best_hit_title_F1	0.8120

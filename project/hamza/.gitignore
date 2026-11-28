@@ -1,0 +1,7 @@
+# Large downloads and anything run_week01.sh can rebuild. Kept: reldate.txt (which
+# Swiss-Prot release) and the sampled query FASTA (small, documents the exact sample).
+material/*
+!material/reldate.txt
+!material/week01_queries.fasta
+methods/__pycache__/
+!material/val_seed7_queries.fasta

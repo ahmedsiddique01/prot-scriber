@@ -1,0 +1,865 @@
+Annotee-Identifier	Human-Readable-Description
+sp|A0A075B6K5|LV39_HUMAN	immunoglobulin lambda variable
+sp|A0A0B5ABE6|INS1A_CONQU	con ins
+sp|A0A0D1DT68|AHD1_MYCMD	methylsterol monooxygenase
+sp|A0A0E0RQ52|CHS4_GIBZE	chitin synthase csmb
+sp|A0A0P6JG37|ASAH1_HETGA	n acylethanolamine hydrolyzing acid amidase
+sp|A0A1D8PJ25|ERG4_CANAL	delta 24 1 sterol reductase erg
+sp|A0A219YHC2|DPOL2_BPK52	depolymerase 1 capsule k47 specific
+sp|A0A2B4RP11|CGLR1_STYPI	cyclic gmp amp synthase receptor
+sp|A0A2R8QF68|GRIK2_DANRE	glutamate receptor ionotropic kainate
+sp|A0A5N6TQS7|AVEA_ASPAV	non reducing polyketide synthase ausa
+sp|A0JNF3|F149B_BOVIN	primary cilium assembly protein fam149b1
+sp|A0JP85|CNOT1_XENTR	general negative regulator of transcription subunit
+sp|A0JX31|PYRD_ARTS2	dihydroorotate dehydrogenase quinone
+sp|A0JX46|HRCA_ARTS2	heat inducible transcription repressor hrca
+sp|A0KEL1|FADB_AERHH	fatty acid oxidation complex subunit alpha
+sp|A0KFU8|CAPP_AERHH	phosphoenolpyruvate carboxylase
+sp|A0PM88|Y817_MYCUA	unknown protein
+sp|A0Q0R9|EFTS_CLONN	elongation factor ts
+sp|A0Q8F6|DCUP_FRATN	uroporphyrinogen decarboxylase
+sp|A0RRI8|IF3_CAMFF	translation initiation factor if 3
+sp|A1A2H5|HIS7_BIFAA	imidazoleglycerol phosphate dehydratase
+sp|A1CGU5|GET1_ASPCL	protein get
+sp|A1DG72|ATP23_ASPF1	mitochondrial inner membrane protease atp
+sp|A1JIJ0|NUDC_YERE8	nad capped rna hydrolase nudc
+sp|A1JMS5|FABA_YERE8	3 hydroxydecanoyl acyl carrier protein dehydratase
+sp|A1JQS2|KDPB_YERE8	potassium transporting atpase atp binding subunit
+sp|A1KUD0|IHFB_NEIMF	integration host factor subunit beta
+sp|A1R7K6|SYE_PAEAT	glutamate trna ligase
+sp|A1SBT8|GLMU_SHEAM	bifunctional protein glmu
+sp|A1U4B2|BIOB_MARN8	biotin synthase
+sp|A1V6M0|IHFB_BURMS	integration host factor subunit beta
+sp|A2R3N6|MDM10_ASPNC	mitochondrial distribution and morphology protein
+sp|A2R6H1|OTAA_ASPNC	highly reducing polyketide synthase
+sp|A2RHJ5|SECA_LACLM	protein translocase subunit seca
+sp|A2RP74|RS12_LACLM	small ribosomal subunit protein us12
+sp|A2S565|DNAK_BURM9	chaperone protein dnak
+sp|A2YMP7|SCAM1_ORYSI	secretory carrier associated membrane protein
+sp|A3MUU3|GGGPS_PYRCJ	geranylgeranylglyceryl phosphate synthase
+sp|A3NSN6|HEM3_BURP0	porphobilinogen deaminase
+sp|A3PVC7|RS3_MYCSJ	small ribosomal subunit protein us3
+sp|A3QGT2|TYPH_SHELP	thymidine phosphorylase
+sp|A4FM36|RIMP_SACEN	ribosome maturation factor rimp
+sp|A4GYW9|NU6C_POPTR	nad p h quinone oxidoreductase subunit 6 chloroplastic
+sp|A4IHW6|GNPI2_XENTR	glucosamine phosphate deaminase
+sp|A4IW85|GLPK_FRATW	glycerol kinase
+sp|A4IZT1|RL2_FRATW	large ribosomal subunit protein ul2
+sp|A4QKQ2|RR15_CAPBU	small ribosomal subunit protein us15c
+sp|A4R0R0|MSH3_PYRO7	dna mismatch repair protein msh
+sp|A4SHK8|SELO_AERS4	protein nucleotidyltransferase ydiu
+sp|A4T072|COAD_POLAQ	phosphopantetheine adenylyltransferase
+sp|A4T0F0|METK_POLAQ	s adenosylmethionine synthase
+sp|A4TKK4|HIS8_YERPP	histidinol phosphate aminotransferase
+sp|A4TPZ9|TRUD_YERPP	trna pseudouridine synthase d
+sp|A4VPB2|UPP_STUS1	uracil phosphoribosyltransferase
+sp|A4W4N0|MNMG_STRS2	trna uridine 5 carboxymethylaminomethyl modification enzyme mnmg
+sp|A4WWS1|HSLV_CERS5	atp dependent protease subunit hslv
+sp|A5DWA7|ATG5_LODEL	autophagy protein
+sp|A5E0V1|SRR1_LODEL	stress response regulator protein
+sp|A5EWG6|SYC_DICNV	cysteine trna ligase
+sp|A5G0T8|GLMU_ACICJ	bifunctional protein glmu
+sp|A5GEF7|PIMT1_GEOUR	protein l isoaspartate o methyltransferase
+sp|A5GPX5|EFP_SYNR3	elongation factor p
+sp|A5GVV9|NDHN_SYNR3	nad p h quinone oxidoreductase subunit n
+sp|A5I0Y0|XPT2_CLOBH	xanthine phosphoribosyltransferase
+sp|A5ICS0|LOLA_LEGPC	outer membrane lipoprotein carrier protein
+sp|A5ISD7|HSLV_STAA9	atp dependent protease subunit hslv
+sp|A5N4J2|PRSA_CLOK5	foldase protein prsa
+sp|A5PJD8|SMIP9_BOVIN	protein spmip
+sp|A5U9U8|RS6_HAEIE	small ribosomal subunit protein bs6
+sp|A5UD83|LEUC_HAEIE	3 isopropylmalate dehydratase large subunit
+sp|A5UU62|SYP_ROSS1	proline trna ligase
+sp|A6H098|PDXH_FLAPJ	pyridoxine pyridoxamine 5 phosphate oxidase
+sp|A6L8U3|DAPF_PARD8	diaminopimelate epimerase
+sp|A6LLN6|IF1_THEM4	translation initiation factor if 1
+sp|A6MM86|CCSA_BUXMI	cytochrome c biogenesis protein ccsa
+sp|A6QFF7|MNHF1_STAAE	na h antiporter subunit f1
+sp|A6QG83|MURD_STAAE	udp n acetylmuramoylalanine d glutamate ligase
+sp|A6QJ89|RL2_STAAE	large ribosomal subunit protein ul2
+sp|A6QR54|JKIP1_BOVIN	janus kinase and microtubule interacting protein
+sp|A6T204|RECA_JANMA	protein reca
+sp|A6T242|PROA_JANMA	gamma glutamyl phosphate reductase
+sp|A6TAY4|NUDL_KLEP7	unknown protein
+sp|A6TJE5|CBID_ALKMQ	cobalt precorrin 5b c 1 methyltransferase
+sp|A6U825|LFTR_SINMW	leucyl phenylalanyl trna protein transferase
+sp|A6U850|RL7_SINMW	large ribosomal subunit protein bl12
+sp|A6UQY1|CDPAS_METVS	cdp archaeol synthase
+sp|A6UY05|MDCC_PSEP7	malonate decarboxylase acyl carrier protein
+sp|A6VNL0|PURR_ACTSZ	hth type transcriptional repressor purr
+sp|A6W2T3|AROB_MARMS	3 dehydroquinate synthase
+sp|A6W369|RS11_MARMS	small ribosomal subunit protein us11
+sp|A6W7W5|EFTS_KINRD	elongation factor ts
+sp|A6WLX6|Y1670_SHEB8	methyltransferase activator trm
+sp|A6WR25|ISPF_SHEB8	2 c methyl d erythritol 4 cyclodiphosphate synthase
+sp|A6X5I0|KDPC_BRUA4	potassium transporting atpase kdpc subunit
+sp|A6YGA2|RR4_PLETE	small ribosomal subunit protein us4c
+sp|A6ZPB3|CAF20_YEAS7	cap associated protein caf
+sp|A7FMM5|OTC_YERP3	ornithine carbamoyltransferase
+sp|A7FNH2|DCUP_YERP3	uroporphyrinogen decarboxylase
+sp|A7GWZ8|PYRF_CAMC5	orotidine 5 phosphate decarboxylase
+sp|A7H346|Y796_CAMJD	upf protein
+sp|A7HNS2|RUVC_FERNB	crossover junction endodeoxyribonuclease ruvc
+sp|A7I9D1|MOAC_METB6	cyclic pyranopterin monophosphate synthase
+sp|A7INV0|RIMO_XANVE	ribosomal protein us12 methylthiotransferase rimo
+sp|A7MFQ2|FLGI_CROS8	flagellar p ring protein
+sp|A7MGA9|TYPH_CROS8	thymidine phosphorylase
+sp|A7MS76|TRUA_VIBC1	trna pseudouridine synthase a
+sp|A7N1F1|RECF_VIBC1	dna replication and repair protein recf
+sp|A7Z0Q3|RL6_BACVZ	large ribosomal subunit protein ul6
+sp|A7Z4C9|TMCAL_BACVZ	trna met cytidine acetate ligase
+sp|A7Z7B2|CLPX_BACVZ	atp dependent clp protease binding subunit clpx
+sp|A7Z7F5|SSPI_BACVZ	small acid soluble spore protein i
+sp|A7ZED5|CMOA_CAMC1	carboxy s adenosyl l methionine synthase
+sp|A8ADC6|NUDK_CITK8	gdp mannose pyrophosphatase
+sp|A8AZK6|RL15_STRGC	large ribosomal subunit protein ul15
+sp|A8G3R5|RBL_PROM2	ribulose bisphosphate carboxylase large chain
+sp|A8G6A1|MNMA_PROM2	trna specific 2 thiouridylase mnma
+sp|A8G848|HEM3_SERP5	porphobilinogen deaminase
+sp|A8GB20|LPTE_SERP5	lps assembly lipoprotein lpte
+sp|A8GC37|SYM_SERP5	methionine trna ligase
+sp|A8GD09|PYRC_SERP5	dihydroorotase
+sp|A8GQV5|RS12_RICRS	small ribosomal subunit protein us12
+sp|A8GT56|RS14_RICRS	small ribosomal subunit protein us14
+sp|A8GYW6|RL1_SHEPA	large ribosomal subunit protein ul1
+sp|A8LJ26|Y2788_DINSH	upf metal dependent hydrolase
+sp|A8MHC5|RL19_ALKOO	large ribosomal subunit protein bl19
+sp|A8PD13|YTM1_COPC7	ribosome biogenesis protein ytm
+sp|A8T658|PCSK9_PONPY	proprotein convertase subtilisin kexin type
+sp|A8Y9C3|RK14_LOLPR	large ribosomal subunit protein ul14c
+sp|A8Y9H4|NDHK_LOLPR	nad p h quinone oxidoreductase subunit k chloroplastic
+sp|A8YUS2|EFTU_LACH4	elongation factor tu
+sp|A9GIS9|LON3_SORC5	lon protease
+sp|A9HY51|DCUP_BORPD	uroporphyrinogen decarboxylase
+sp|A9KYF8|SYA_SHEB9	alanine trna ligase
+sp|A9L3H7|RUVB_SHEB9	holliday junction branch migration complex subunit ruvb
+sp|A9N824|RLMC_SALPB	23s rrna uracil 747 c 5 methyltransferase rlmc
+sp|A9N8K3|RL35_COXBR	large ribosomal subunit protein bl35
+sp|A9NBH0|AROE_COXBR	shikimate dehydrogenase nadp
+sp|A9NCE9|DAPE_COXBR	succinyl diaminopimelate desuccinylase
+sp|A9V790|LIS1_MONBE	platelet activating factor acetylhydrolase ib subunit alpha
+sp|A9VIS4|MINC_BACMK	septum site determining protein minc
+sp|A9WA87|RUVA_CHLAA	holliday junction branch migration complex subunit ruva
+sp|B0BYC1|SECA_RICRO	protein translocase subunit seca
+sp|B0JL93|TIG_MICAN	trigger factor
+sp|B0K3T5|IXTPA_THEPX	ditp xtp pyrophosphatase
+sp|B0RRP8|COAD_XANCB	phosphopantetheine adenylyltransferase
+sp|B0T0R1|F16PA_CAUSK	fructose bisphosphatase class
+sp|B0TLI8|DER_SHEHH	gtpase der
+sp|B0U1Z4|COAD_XYLFM	phosphopantetheine adenylyltransferase
+sp|B0V7H8|PRMA_ACIBY	ribosomal protein l11 methyltransferase
+sp|B0Y4X9|NPIIB_ASPFC	neutral protease
+sp|B1AI95|SYS_UREP2	serine trna ligase
+sp|B1I1M4|RS13_DESAP	small ribosomal subunit protein us13
+sp|B1J4W2|TPMT_PSEPW	thiopurine s methyltransferase
+sp|B1JP62|PEPQ_YERPY	xaa pro dipeptidase
+sp|B1JXC6|DUT_BURO0	deoxyuridine 5 triphosphate nucleotidohydrolase
+sp|B1KL04|RL28_SHEWM	large ribosomal subunit protein bl28
+sp|B1LAW7|RLMN_THESQ	unknown protein
+sp|B1LBJ6|RL21_THESQ	large ribosomal subunit protein bl21
+sp|B1LTW1|YIDC_METRJ	membrane protein insertase yidc
+sp|B1LZ51|DNAK_METRJ	chaperone protein dnak
+sp|B1MGE2|RL29_MYCA9	large ribosomal subunit protein ul29
+sp|B1MX05|ACPS_LEUCK	holo acyl carrier protein synthase
+sp|B1NF19|C719D_ARGME	cytochrome p450
+sp|B1VEX0|RL6_CORU7	large ribosomal subunit protein ul6
+sp|B1VFZ0|NUCS_CORU7	endonuclease nucs
+sp|B1WAS2|HUNK_XENTR	serine threonine protein kinase mark
+sp|B1WU96|MIAB_CROS5	trna methylthio n 6 dimethylallyladenosine synthase
+sp|B1XKB3|COXX_PICP2	protoheme ix farnesyltransferase
+sp|B1Y2I5|MSCL_LEPCP	large conductance mechanosensitive channel
+sp|B1YIX9|MTND_EXIA2	acireductone dioxygenase
+sp|B1Z181|SELD_BURA4	selenide water dikinase
+sp|B2A4F6|RS5_NATTJ	small ribosomal subunit protein us5
+sp|B2FI02|GLPK_STRMK	glycerol kinase
+sp|B2IKL8|MOAC_BEII9	cyclic pyranopterin monophosphate synthase
+sp|B2IW30|COFH_NOSP7	5 amino d ribitylamino uracil l tyrosine 4 hydroxyphenyl transferase
+sp|B2JLS3|PHNW_PARP8	2 aminoethylphosphonate pyruvate transaminase
+sp|B2K4E3|MRAY_YERPB	phospho n acetylmuramoyl pentapeptide transferase
+sp|B2RME4|PYRF_PORG3	orotidine 5 phosphate decarboxylase
+sp|B2RMK4|DXS_PORG3	1 deoxy d xylulose phosphate synthase
+sp|B2RYI0|WDR91_RAT	wd repeat containing protein
+sp|B2S0J0|RS17_BORHD	small ribosomal subunit protein us17
+sp|B2SC25|LEPA_BRUA1	elongation factor
+sp|B2TD41|YCGR2_PARPJ	flagellar brake protein ycgr
+sp|B2TIJ0|RL6_CLOBB	large ribosomal subunit protein ul6
+sp|B2TPC0|TIG_CLOBB	trigger factor
+sp|B2TQ95|SYY_CLOBB	tyrosine trna ligase
+sp|B2UTK2|MURC_HELPS	udp n acetylmuramate l alanine ligase
+sp|B2UYH3|GLMM_CLOBA	phosphoglucosamine mutase
+sp|B2V4E6|RL19_CLOBA	large ribosomal subunit protein bl19
+sp|B2VBW9|UVRB_ERWT9	uvrabc system protein b
+sp|B2VKI2|SOTB_ERWT9	unknown protein
+sp|B2Y1Z3|RK36_WELMI	large ribosomal subunit protein bl36c
+sp|B3E3M7|PROA_TRIL1	gamma glutamyl phosphate reductase
+sp|B3EY83|LCN12_RAT	epididymal specific lipocalin
+sp|B3LGK1|UBP4_YEAS1	ubiquitin carboxyl terminal hydrolase
+sp|B3QBX6|RS19_RHOPT	small ribosomal subunit protein us19
+sp|B4EBD1|SYDND_BURCJ	aspartate trna asp asn ligase
+sp|B4F2V5|DNAK_PROMH	chaperone protein dnak
+sp|B4GXC2|DCLK_DROPE	serine threonine protein kinase dclk
+sp|B4I7J9|TULP_DROSE	protein king tubby
+sp|B4RHV8|AROC_PHEZH	chorismate synthase
+sp|B4SBU6|RS10_PELPB	small ribosomal subunit protein us10
+sp|B4U606|MTND_HYDS0	acireductone dioxygenase
+sp|B5BJG9|RHAR_SALPK	hth type transcriptional activator rhar
+sp|B5EGQ4|AZOR_CITBB	fmn dependent nadh quinone oxidoreductase
+sp|B5VQB6|YPT11_YEAS6	ras protein rab
+sp|B5XKU3|AROD_STRPZ	3 dehydroquinate dehydratase
+sp|B5XZE1|PXPA_KLEV3	5 oxoprolinase subunit a
+sp|B5Z716|SYE2_HELPG	glutamate trna ligase
+sp|B5ZW28|RBFA_RHILW	ribosome binding factor a
+sp|B6EHX0|GLYA_ALISL	serine hydroxymethyltransferase
+sp|B6I4K3|YIHI_ECOSE	der gtpase activating protein yihi
+sp|B6IZ01|RECO_COXB2	dna repair protein reco
+sp|B6JM81|GMHA_HELP2	phosphoheptose isomerase
+sp|B6JVP0|DRE2_SCHJY	fe s cluster assembly protein dre
+sp|B6TAX2|CSPLN_MAIZE	casp protein 5a1
+sp|B6YUH1|SYW_THEON	tryptophan trna ligase cytoplasmic
+sp|B7GLH3|AZOR_ANOFW	fmn dependent nadh quinone oxidoreductase
+sp|B7GZ86|DCD_ACIB3	dctp deaminase
+sp|B7I2K6|TSAD_ACIB5	trna n6 adenosine threonylcarbamoyltransferase
+sp|B7IT27|RL29_BACC2	large ribosomal subunit protein ul29
+sp|B7IWM5|RIBBA_BACC2	riboflavin biosynthesis protein ribba
+sp|B7J0R6|MIAA_BORBZ	trna dimethylallyltransferase
+sp|B7J1U8|METK_BORBZ	s adenosylmethionine synthase
+sp|B7J7S6|SYFA_ACIF2	phenylalanine trna ligase alpha subunit
+sp|B7JC34|DER_ACIF2	gtpase der
+sp|B7JE03|PXPA_BACC0	5 oxoprolinase subunit a
+sp|B7KUA5|ATPD_METC4	atp synthase subunit delta
+sp|B7V7Q1|NRDR_PSEA8	transcriptional repressor nrdr
+sp|B7VR52|TDH_VIBA3	l threonine 3 dehydrogenase
+sp|B8A8C9|PLA5_ORYSI	phospholipase a1 ii
+sp|B8CM41|LEUC_SHEPW	3 isopropylmalate dehydratase large subunit
+sp|B8D827|RS13_BUCAT	small ribosomal subunit protein us13
+sp|B8D8M0|UPPP_BUCA5	undecaprenyl diphosphatase
+sp|B8DDV6|RS16_LISMH	small ribosomal subunit protein bs16
+sp|B8DNB4|HIS4_NITV9	1 5 phosphoribosyl phosphoribosylamino methylideneamino imidazole carboxamide isomerase
+sp|B8FMM4|LEUC_DESAL	3 isopropylmalate dehydratase large subunit
+sp|B8G1J0|PEPT_DESHD	peptidase t
+sp|B8G461|RRF_CHLAD	ribosome recycling factor
+sp|B8G6Q6|RL15_CHLAD	large ribosomal subunit protein ul15
+sp|B8H6D3|TAL_CAUVN	transaldolase
+sp|B8I5N8|EFTU_RUMCH	elongation factor tu
+sp|B8JDK8|RL34_ANAD2	large ribosomal subunit protein bl34
+sp|B8ZM59|SEPF_STRPJ	cell division protein sepf
+sp|B8ZR41|ATPG_MYCLB	atp synthase gamma chain
+sp|B8ZUR8|RS20_MYCLB	small ribosomal subunit protein bs20
+sp|B9K8X3|SYI_THENN	isoleucine trna ligase
+sp|B9KFG6|RL7_CAMLR	large ribosomal subunit protein bl12
+sp|B9KHK9|SECB_ANAMF	protein export secb
+sp|B9L006|DXR_THERP	1 deoxy d xylulose 5 phosphate reductoisomerase
+sp|B9LGT9|NUOB1_CHLSY	nadh quinone oxidoreductase subunit b
+sp|B9W9A9|RRT5_CANDC	regulator of rdna transcription protein
+sp|C0HKP2|PGLR4_XENRU	peptide pgla b2
+sp|C0HKP5|XPFR1_XENRU	prolevitide
+sp|C0HL64|LCP81_DROME	larval cuticle protein 65ab1
+sp|C0HLC9|DRS34_PHYTB	dermaseptin 1tr
+sp|C0QKQ4|CH10_DESAH	co chaperonin groes
+sp|C0RFD3|GPDA_BRUMB	glycerol phosphate dehydrogenase nad p
+sp|C0ZXM2|ILVC_RHOE4	ketol acid reductoisomerase nadp
+sp|C1A6H2|DNLJ_GEMAT	dna ligase
+sp|C1AG19|RL19_MYCBT	large ribosomal subunit protein bl19
+sp|C1ASP6|PSA_RHOOB	proteasome subunit alpha
+sp|C1CFN0|SYI_STRZJ	isoleucine trna ligase
+sp|C1EVW6|TRMB_BACC3	trna guanine n 7 methyltransferase
+sp|C1F844|QUEC_ACIC5	7 cyano deazaguanine synthase
+sp|C3K1L8|NDK_PSEFS	nucleoside diphosphate kinase
+sp|C3K3F7|LIGB_PSEFS	dna ligase b
+sp|C3KVP2|RS17_CLOB6	small ribosomal subunit protein us17
+sp|C3LI27|Y4214_BACAC	upf protein
+sp|C3LPP8|ACCA_VIBCM	acetyl coenzyme a carboxylase carboxyl transferase subunit alpha
+sp|C3LQP6|FIS_VIBCM	dna binding protein fis
+sp|C3MDF9|MOBA_SINFN	molybdenum cofactor guanylyltransferase
+sp|C3MQY1|THI4_SACI2	thiamine thiazole synthase
+sp|C3PLM6|TATA_RICAE	sec independent protein translocase tata
+sp|C4JHS3|MIC60_UNCRE	micos complex subunit mic
+sp|C4L887|SYQ_TOLAT	glutamine trna ligase
+sp|C4R192|VPS10_KOMPG	vacuolar protein sorting targeting pep
+sp|C4XLK2|RS4_SOLM1	small ribosomal subunit protein us4
+sp|C4ZVV8|MURR_ECOBW	hth type transcriptional regulator murr
+sp|C5BPV5|PNP_TERTT	polyribonucleotide nucleotidyltransferase
+sp|C5C333|PURA_BEUC1	adenylosuccinate synthetase
+sp|C5MHJ2|MTNB_CANTT	methylthioribulose phosphate dehydratase
+sp|C8Z779|TDA2_YEAS8	topoisomerase i damage affected protein
+sp|D2PAJ7|TACY_LISM2	streptolysin o
+sp|D4AYS6|A1345_TRIM1	unknown protein
+sp|E4Z7G0|KASSO_HYLMA	temporin
+sp|E7M099|SLD7_YEASV	mitochondrial morphogenesis protein sld
+sp|F4HQM3|NCER1_ARATH	neutral ceramidase
+sp|F4HYV5|NAC26_ARATH	nac domain containing protein
+sp|F5HFA1|UNG_HHV8P	uracil dna glycosylase
+sp|F9XMX6|FER4_ZYMTI	enoyl coa hydratase domain containing protein 2 mitochondrial
+sp|G0S196|ATC5_THET3	phospholipid transporting atpase ic
+sp|I1RF55|AURO_GIBZE	fad linked oxidoreductase pgmh
+sp|J7MDG6|CAHS2_RAMVA	cytosolic abundant heat soluble protein
+sp|J9VKM7|NIC1_CRYN9	high affinity nickel transport protein nixa
+sp|O05690|HBOH1_RALPI	d 3 hydroxybutyrate oligomer hydrolase
+sp|O13502|POH1_PLEOS	class i hydrophobin
+sp|O14038|YEY5_SCHPO	er derived vesicles protein erv
+sp|O22718|ACLA2_ARATH	atp citrate synthase subunit alpha chain protein
+sp|O24653|GDI2_ARATH	rab gdp dissociation inhibitor alpha
+sp|O25356|QUEC_HELPY	7 cyano deazaguanine synthase
+sp|O29132|RS2_ARCFU	small ribosomal subunit protein us2
+sp|O30143|WTPB_ARCFU	molybdate tungstate transport system permease protein wtpb
+sp|O31506|YEEF_BACSU	toxin yobl
+sp|O32259|LUTC_BACSU	lactate utilization protein c
+sp|O32620|COPP_HELFC	cop associated protein
+sp|O34694|YTAB_BACSU	tryptophan rich protein tspo
+sp|O43736|ITM2A_HUMAN	integral membrane protein 2b
+sp|O46160|RL14_LUMRU	large ribosomal subunit protein el14
+sp|O54783|CHKB_RAT	choline ethanolamine kinase
+sp|O57173|PG045_VACCA	apoptosis regulator opg
+sp|O64269|VG88_BPMD2	unknown protein
+sp|O68561|YOM2_PSEAE	protein rnfh
+sp|O75807|PR15A_HUMAN	protein phosphatase regulatory subunit 15a
+sp|O78703|NU1M_MONDO	nadh ubiquinone oxidoreductase chain
+sp|O79549|COX2_LYCSM	cytochrome c oxidase subunit
+sp|O81919|CALR_BETVU	calreticulin
+sp|O86242|Y149A_HAEIN	unknown protein
+sp|O88803|LECT2_MOUSE	leukocyte cell derived chemotaxin
+sp|O94823|AT10B_HUMAN	phospholipid transporting atpase ic
+sp|O95867|LY66C_HUMAN	lymphocyte antigen complex locus protein g6c
+sp|O96900|VSP1_SCOSU	mannan binding lectin serine protease
+sp|P00036|CYC_LUCCU	cytochrome c
+sp|P00537|MOS_MSVMM	proto oncogene serine threonine protein kinase mos
+sp|P01282|VIP_HUMAN	vip peptides
+sp|P01388|3L22_NAJME	long neurotoxin 17
+sp|P01545|THNA_HORVU	leaf specific thionin bth
+sp|P03237|PYHD_NPVBM	polyhedrin
+sp|P03517|GP_PTPV	envelopment polyprotein
+sp|P04221|MUCM_RABIT	immunoglobulin heavy constant gamma
+sp|P05513|NU1M_PARTE	nadh quinone oxidoreductase subunit h
+sp|P05557|IOVO_STRCA	unknown protein
+sp|P06013|VSI0_TRYBB	variant surface glycoprotein iltat
+sp|P06797|CATL1_MOUSE	cathepsin l
+sp|P06909|CFAH_MOUSE	complement factor h protein
+sp|P07031|ACYP2_CHICK	acylphosphatase
+sp|P07451|CAH3_HUMAN	carbonic anhydrase
+sp|P08982|ENVZ_SALTY	sensor histidine kinase cpxa
+sp|P09186|LOX3_SOYBN	seed linoleate 9s lipoxygenase
+sp|P09358|MTD22_STREE	type ii methyltransferase m
+sp|P0A1W1|LPPY_SALTI	pyr operon leader peptide
+sp|P0A2F7|SSB1_SALTI	plasmid derived single stranded dna binding protein
+sp|P0A4V0|NEUA_STRA3	3 deoxy manno octulosonate cytidylyltransferase
+sp|P0A591|GLN1B_MYCBO	glutamine synthetase
+sp|P0ADW7|YHCC_ECO57	trna methylthio n 6 dimethylallyladenosine synthase
+sp|P0C0X0|RS28B_YEAST	small ribosomal subunit protein es28
+sp|P0C2R9|NS48_CVBON	non structural protein of
+sp|P0C6X5|R1AB_CVHNL	replicase polyprotein 1ab
+sp|P0C8E6|NDHL_PROM2	nad p h quinone oxidoreductase subunit l
+sp|P0C9Y8|P17_ASFK5	minor capsid protein p17
+sp|P0CAW0|LON_CAUVC	lon protease
+sp|P0CC10|LRC4B_RAT	leucine rich repeat and fibronectin type iii domain containing protein
+sp|P0CO41|JHD1_CRYD3	jmjc domain containing histone demethylation protein
+sp|P0CT14|MTLD_PYRO7	mannitol phosphate 5 dehydrogenase
+sp|P0DA49|CSPA_STRPQ	cold shock protein cspa
+sp|P0DF23|RNZ_STRPQ	ribonuclease z
+sp|P0DOH2|GGAG_FSVMD	gag polyprotein
+sp|P0DSN1|3SAN_NAJNG	cytotoxin
+sp|P0DTG3|APOC1_CYNBR	apolipoprotein c i
+sp|P0DUY1|APOC2_MYOGA	apolipoprotein c ii
+sp|P0DW62|CS12F_SYNPJ	crispr associated endodeoxyribonuclease cas12f1
+sp|P0DW89|ZTRF1_RAT	zinc finger traf type containing protein 1 a
+sp|P10286|CALCA_CHICK	calcitonin receptor stimulating peptide
+sp|P12882|MYH1_HUMAN	myosin
+sp|P13679|SC11C_CANLF	signal peptidase complex catalytic subunit sec
+sp|P13997|TRPF_KLULA	n 5 phosphoribosyl anthranilate isomerase
+sp|P14046|A1I3_RAT	c3 and alpha macroglobulin containing protein
+sp|P14165|CISY_PSEAE	citrate synthase
+sp|P14743|NMT_YEAST	glycylpeptide n tetradecanoyltransferase
+sp|P14794|RL40_DICDI	ubiquitin ribosomal protein el40a fusion
+sp|P15348|TOP2_DROME	dna topoisomerase 2 alpha
+sp|P16287|MATRX_RABVS	matrix protein
+sp|P17325|JUN_RAT	transcription factor jun
+sp|P18507|GBRG2_HUMAN	gamma aminobutyric acid receptor subunit alpha
+sp|P18842|LSHB_CANLF	lutropin choriogonadotropin subunit beta
+sp|P20824|NUC1_NEUCR	basic helix loop transcription factor
+sp|P21216|IPYR2_ARATH	soluble inorganic pyrophosphatase
+sp|P21328|RTJK_DROME	rna directed dna polymerase from mobile element jockey
+sp|P22118|GYRB_NEIGO	dna gyrase subunit b
+sp|P22338|POLG_LIV	genome polyprotein
+sp|P22426|IMMB_ECOLX	colicin a immunity protein
+sp|P23071|RT65_MYXXA	retron ec78 reverse transcriptase
+sp|P23757|POXM_DROME	paired box protein pax
+sp|P25400|CYC_CANGA	cytochrome c
+sp|P25491|MAS5_YEAST	dnaj subfamily a member
+sp|P25995|PYRC_BACSU	dihydroorotase
+sp|P27620|TAGA_BACSU	udp n acetyl d mannosaminuronic acid transferase
+sp|P27737|CAPSD_ACLSP	capsid protein
+sp|P27950|NDK_GINCI	nucleoside diphosphate kinase c b
+sp|P28099|WN10A_ALOVU	protein wnt 10a
+sp|P28360|MSX1_HUMAN	homeobox protein msx
+sp|P28726|1A_PSVJ	replication protein 1a
+sp|P29234|PRL_NEOVI	prolactin
+sp|P29677|MPPA_SOLTU	mitochondrial processing peptidase subunit alpha
+sp|P30718|CH60_PSEAE	chaperonin groel
+sp|P33788|TRAM8_ECOLX	relaxosome protein tram
+sp|P34989|OPSL_CALJA	medium wave sensitive opsin
+sp|P35993|HOX7P_XENLA	homeobox protein msx
+sp|P36634|SAPA_SALTY	di tripeptide binding protein
+sp|P36963|DMA_SQUAC	neuronal membrane glycoprotein m6 a
+sp|P37222|MAOC_SOLLC	nadp dependent malic enzyme 4 chloroplastic
+sp|P37463|TCUB_SALTY	fadh quinone oxidoreductase tcub
+sp|P38260|FES1_YEAST	hsp nucleotide exchange factor fes
+sp|P39071|DHBA_BACSU	dehydrogenase reductase sdr family member
+sp|P39773|GPMI_BACSU	2 3 bisphosphoglycerate independent phosphoglycerate mutase
+sp|P39969|BOI2_YEAST	bem interacting protein
+sp|P40636|ADW5_ALLMI	transcription factor sox
+sp|P40652|MG43_TARMA	transcription factor sox
+sp|P41623|ATPE_PINTH	atp synthase epsilon chain chloroplastic
+sp|P41995|ODD1_CAEEL	protein odd skipped 2
+sp|P42680|TEC_HUMAN	proto oncogene tyrosine protein kinase src
+sp|P43245|MDR1_RAT	abc transporter b family member
+sp|P43955|NQRA_HAEIN	na translocating nadh quinone reductase subunit a
+sp|P45596|PTHP_STRMU	phosphocarrier protein hpr
+sp|P45840|SYR_MYCLE	arginine trna ligase
+sp|P48608|DIA_DROME	formin protein
+sp|P48959|RL35_SYNY3	large ribosomal subunit protein bl35
+sp|P49251|MAOC_KLEAE	succinate semialdehyde dehydrogenase nad p sad
+sp|P49502|RR14_TRICV	small ribosomal subunit protein us14
+sp|P50473|ARS_STRPU	arylsulfatase g
+sp|P50727|FER_BACSU	ferredoxin
+sp|P52833|SYT_PSESY	threonine trna ligase
+sp|P53239|COX18_YEAST	cytochrome c oxidase assembly protein cox mitochondrial
+sp|P55561|Y4MB_SINFN	outer membrane protein w
+sp|P58153|MINE_RHILO	cell division topological specificity factor
+sp|P58348|RBL1_RHIME	ribulose bisphosphate carboxylase large chain chromosomal
+sp|P59389|PYRR2_LACPL	bifunctional protein pyrr
+sp|P59852|LAGD_LACLL	leukotoxin translocation atp binding protein lktb
+sp|P60698|MNHG1_STAAU	na h antiporter subunit g1
+sp|P63513|ILVE_STAAW	branched chain amino acid aminotransferase 1 mitochondrial
+sp|P66320|RL9_STRPN	large ribosomal subunit protein bl9
+sp|P66782|Y1385_MYCBO	3 oxoacyl acyl carrier protein reductase fabg
+sp|P68292|APOA1_MACFA	apolipoprotein a i
+sp|P68610|RP19_VACCC	dna directed rna polymerase subunit
+sp|P69345|MTGA_NEIME	biosynthetic peptidoglycan transglycosylase
+sp|P70619|GSHR_RAT	glutathione reductase mitochondrial
+sp|P77748|D2HDH_ECOLI	d 2 hydroxyglutarate dehydrogenase
+sp|P79161|IL1A_CAPHI	interleukin alpha
+sp|P81582|CUPC3_CANPG	cuticle protein
+sp|P82798|ATRX_NOTEU	chromatin remodeler atrx
+sp|P83560|TXMG4_GIGGI	delta hexatoxin ar1a
+sp|P84063|TX1B_PHOKE	u5 ctenitoxin pk1a
+sp|P94298|MENG_ALKPO	demethylmenaquinone methyltransferase
+sp|P94577|YWOG_BACSU	multidrug resistance protein
+sp|P99121|MAP1_STAAN	methionine aminopeptidase
+sp|P9WIL5|PANC_MYCTU	pantothenate synthetase
+sp|Q00403|TF2B_HUMAN	transcription initiation factor iib
+sp|Q01414|ERG_LYTVA	ets transcription factor
+sp|Q02198|MORA_PSEPU	aldo keto reductase
+sp|Q02957|KRA61_RABIT	keratin associated protein
+sp|Q02EG1|GSH1_PSEAB	glutamate cysteine ligase
+sp|Q02V80|DNAA_PSEAB	chromosomal replication initiator protein dnaa
+sp|Q02XY0|MURG_LACLS	udp n acetylglucosamine acetylmuramyl pentapeptide pyrophosphoryl undecaprenol transferase
+sp|Q03E40|SYE_PEDPA	glutamate trna ligase
+sp|Q044G6|RSGA_LACGA	small ribosomal subunit biogenesis gtpase rsga
+sp|Q048U5|RL7_LACDB	large ribosomal subunit protein bl12
+sp|Q04940|NEUG_RAT	neurogranin
+sp|Q057A9|RL22_BUCCC	large ribosomal subunit protein ul22
+sp|Q06245|SEC10_YEAST	exocyst complex component
+sp|Q07564|ECPC_EIKCO	type iv major fimbrial protein fima
+sp|Q07744|PEPO_LACLA	endothelin converting enzyme
+sp|Q07H89|ATPF1_RHOP5	atp synthase subunit b
+sp|Q07WF8|SLMA_SHEFN	nucleoid occlusion factor slma
+sp|Q0APV5|LPXD_MARMM	udp o acylglucosamine n acyltransferase
+sp|Q0BL01|SECA_FRATO	protein translocase subunit seca
+sp|Q0BZX9|NDK_HYPNA	nucleoside diphosphate kinase
+sp|Q0D0F3|ARO1_ASPTN	pentafunctional arom polypeptide
+sp|Q0HHA0|TIG_SHESM	trigger factor
+sp|Q0IAT7|APT_SYNS3	adenine phosphoribosyltransferase
+sp|Q0IHN5|EME2_XENTR	structure specific endonuclease subunit eme
+sp|Q0RG46|NHAA3_FRAAA	na h antiporter nhaa
+sp|Q0SAH0|YIDD_RHOJR	unknown protein
+sp|Q0VKY4|UREF_ALCBS	urease accessory protein uref
+sp|Q0VN49|PROA_ALCBS	gamma glutamyl phosphate reductase
+sp|Q0WW84|RB47B_ARATH	polyadenylate binding protein
+sp|Q10024|DGK5_CAEEL	diacylglycerol kinase alpha
+sp|Q11095|FRPR1_CAEEL	fmrfamide receptor
+sp|Q12438|GLRX6_YEAST	monothiol glutaredoxin s10
+sp|Q12624|GUN3_MYCTR	endo beta glucanase a
+sp|Q13873|BMPR2_HUMAN	activin receptor type 2a
+sp|Q15334|L2GL1_HUMAN	llgl scribble cell polarity complex component
+sp|Q18E75|RFCS_HALWD	replication factor c small subunit
+sp|Q19821|RHOM1_CAEEL	inactive rhomboid protein
+sp|Q1C5D9|ACPS_YERPA	holo acyl carrier protein synthase
+sp|Q1CNF8|GLPB_YERPN	anaerobic glycerol phosphate dehydrogenase subunit b
+sp|Q1DLJ4|PESC_COCIM	pescadillo
+sp|Q1I180|SCX1_TITDI	beta mammal toxin
+sp|Q1IX87|RL6_DEIGD	large ribosomal subunit protein ul6
+sp|Q1J1K4|RUVC_DEIGD	crossover junction endodeoxyribonuclease ruvc
+sp|Q1JIR5|GPDA_STRPD	glycerol phosphate dehydrogenase nad p
+sp|Q1JV40|HVCN1_CIOIN	voltage gated hydrogen channel
+sp|Q1MRE2|EFTS_LAWIP	elongation factor ts
+sp|Q1XDG9|PETG_PYRYE	cytochrome b6 f complex subunit
+sp|Q21190|UNC1_CAEEL	stomatin protein
+sp|Q23088|UVSSA_CAEEL	uv stimulated scaffold protein a
+sp|Q2A784|AVLA1_WHEAT	avenin
+sp|Q2G1E1|HPTR_STAA8	transcriptional regulatory protein pdtar
+sp|Q2G3C3|SYL_NOVAD	leucine trna ligase
+sp|Q2GFN6|EFTU_EHRCR	elongation factor tu
+sp|Q2GPT6|CCDC_CHAGB	azaphilone biosynthesis cluster protein m
+sp|Q2JT08|GLGB_SYNJA	1 4 alpha glucan branching enzyme glgb
+sp|Q2KIS9|TSN8_BOVIN	cd81 antigen
+sp|Q2KS03|PKG2_ADE05	packaging protein
+sp|Q2MI96|NDHK_SOLLC	nad p h quinone oxidoreductase subunit k chloroplastic
+sp|Q2NI86|PUR2_METST	phosphoribosylamine glycine ligase
+sp|Q2P7B9|FABH_XANOM	beta ketoacyl acyl carrier protein synthase iii
+sp|Q2SIN2|KDSB_HAHCH	3 deoxy manno octulosonate cytidylyltransferase
+sp|Q2SR35|SYK_MYCCT	lysine trna ligase
+sp|Q2SVN0|SSUB_BURTA	aliphatic sulfonates import atp binding protein ssub
+sp|Q2TBU2|TMX2_BOVIN	thioredoxin transmembrane protein 2 a
+sp|Q2UIE6|EGLX_ASPOR	endo 4 beta glucanase xgea
+sp|Q2VL56|PAX9_SAGOE	paired box protein pax 2a
+sp|Q2YYL6|RL15_STAAB	large ribosomal subunit protein ul15
+sp|Q30PN6|FABH_SULDN	beta ketoacyl acyl carrier protein synthase iii
+sp|Q30US7|COBT_OLEA2	nicotinate nucleotide dimethylbenzimidazole phosphoribosyltransferase
+sp|Q31KE8|PSTB_SYNE7	phosphate import atp binding protein pstb
+sp|Q36665|RT12_PINSY	small ribosomal subunit protein us12m
+sp|Q39513|FATB_CUPHO	oleoyl acyl carrier protein thioesterase 1 chloroplastic
+sp|Q39724|RL10_EUGGR	large ribosomal subunit protein ul16
+sp|Q397E7|PPNP_BURL3	pyrimidine purine nucleoside phosphorylase
+sp|Q39BS5|PHNW2_BURL3	2 aminoethylphosphonate pyruvate transaminase
+sp|Q3A2U7|MNTP_SYNC1	manganese exporter mntp
+sp|Q3AEZ3|ERA_CARHZ	gtpase era
+sp|Q3AG04|RLMH_CARHZ	ribosomal rna large subunit methyltransferase h
+sp|Q3AWF0|PSBT_SYNS9	photosystem ii reaction center protein t
+sp|Q3B287|HIS4_CHLL3	1 5 phosphoribosyl phosphoribosylamino methylideneamino imidazole carboxamide isomerase
+sp|Q3BQ83|SUCC_XANE5	succinate coa ligase adp forming subunit beta
+sp|Q3BUD7|EFPL_XANE5	elongation factor protein efpl
+sp|Q3C1A6|GAPN_STREI	nadp dependent glyceraldehyde phosphate dehydrogenase
+sp|Q3J4D4|GCSP_CERS4	glycine dehydrogenase decarboxylating
+sp|Q3J830|NUOC_NITOC	nadh quinone oxidoreductase subunit c
+sp|Q3JDR1|LOLB_NITOC	outer membrane lipoprotein lolb
+sp|Q3JDR7|MINE_NITOC	cell division topological specificity factor
+sp|Q3KM16|RS21_CHLTA	small ribosomal subunit protein bs21
+sp|Q3KM82|NQRD_CHLTA	na translocating nadh quinone reductase subunit d
+sp|Q3SKY5|TRHO_THIDA	trna uridine 34 hydroxylase
+sp|Q3SX64|CMA1D_HUMAN	ciliary microtubule associated protein 1c
+sp|Q3T1I3|USBP1_RAT	harmonin binding protein ushbp
+sp|Q3T4C0|COX2_ZANCU	cytochrome c oxidase subunit
+sp|Q3UHB1|NT5D3_MOUSE	5 nucleotidase domain containing protein
+sp|Q3UM83|KLRG2_MOUSE	oxidized low density lipoprotein receptor
+sp|Q3ZWB4|PLSY1_DEHMC	glycerol phosphate acyltransferase
+sp|Q3ZXY0|RL7_DEHMC	large ribosomal subunit protein bl12
+sp|Q41254|RAC9_GOSHI	rac gtp binding protein arac
+sp|Q44620|OMP2A_BRUAB	porin omp2b
+sp|Q45221|Y2149_BRADU	kolavenyl diphosphate synthase
+sp|Q45W86|OL112_ARAHY	oleosin 2
+sp|Q46IS5|RS5_PROMT	small ribosomal subunit protein us5
+sp|Q47BR3|RLMN_DECAR	dual specificity rna methyltransferase rlmn
+sp|Q47ZS5|SYFB_COLP3	phenylalanine trna ligase beta subunit
+sp|Q48709|NRDI_LACLM	protein nrdi
+sp|Q4A8I3|RL5_MESH7	large ribosomal subunit protein ul5
+sp|Q4G394|YCF3_EMIHU	photosystem i assembly protein ycf
+sp|Q4JA33|GGR_SULAC	digeranylgeranylglycerophospholipid reductase
+sp|Q4JUN0|GATB_CORJK	aspartyl glutamyl trna asn gln amidotransferase subunit b
+sp|Q4QM57|MOBA_HAEI8	molybdenum cofactor guanylyltransferase
+sp|Q4QMR0|TSAC_HAEI8	threonylcarbamoyl amp synthase
+sp|Q4QQM5|MIGA1_MOUSE	mitoguardin
+sp|Q4R4Q4|MSMO1_MACFA	methylsterol monooxygenase
+sp|Q4UMV1|RSMA_RICFE	ribosomal rna small subunit methyltransferase a
+sp|Q4V8G7|CENPU_RAT	centromere protein u
+sp|Q4VT31|GPA6_CAEBR	guanine nucleotide binding protein g o subunit alpha
+sp|Q4W9R0|PPTB_ASPFU	holo acyl carrier protein synthase
+sp|Q4WGB7|MSH3_ASPFU	dna mismatch repair protein msh
+sp|Q4ZQC6|MSRB_PSEU2	peptide methionine sulfoxide reductase msrb
+sp|Q54699|HYLP2_BPH45	hyaluronoglucosaminidase
+sp|Q55724|DUS1_SYNY3	trna dihydrouridine synthase b
+sp|Q55EY8|UBE2W_DICDI	ubiquitin conjugating enzyme e2 w
+sp|Q55GG6|ERCC1_DICDI	mating type switching protein swi
+sp|Q56Z59|PATL3_ARATH	sec protein
+sp|Q577X5|Y2948_BRUAB	oligopeptide binding protein yeja
+sp|Q57AM9|AROB_BRUAB	3 dehydroquinate synthase
+sp|Q57DN0|SYR_BRUAB	arginine trna ligase
+sp|Q588Y6|5HT1B_FELCA	5 hydroxytryptamine receptor 1d
+sp|Q58FF6|H90B4_HUMAN	heat shock protein hsp 90 alpha
+sp|Q59636|NDK_PSEAE	nucleoside diphosphate kinase
+sp|Q5AR48|ASQE_ASPN4	3 oxoacyl acyl carrier protein reductase fabg
+sp|Q5DRC2|PCDG1_PANTR	protocadherin gamma a4
+sp|Q5F3A4|RELL1_CHICK	tumor necrosis factor receptor superfamily member 19l
+sp|Q5FJG5|FOLD_LACAC	bifunctional protein fold
+sp|Q5FTY7|RS19_GLUOX	small ribosomal subunit protein us19
+sp|Q5GSA3|GRPE_WOLTR	grpe protein mitochondrial
+sp|Q5GVR6|LIPB_XANOR	octanoyltransferase
+sp|Q5GWC1|SURA_XANOR	chaperone sura
+sp|Q5H054|SMC_XANOR	chromosome partition protein smc
+sp|Q5HIF5|PDXS_STAAC	pyridoxal 5 phosphate synthase subunit pdxs
+sp|Q5HM67|GLMM_STAEQ	phosphoglucosamine mutase
+sp|Q5HME5|ALR_STAEQ	alanine racemase
+sp|Q5HMF5|ILVA_STAEQ	l threonine dehydratase biosynthetic ilva
+sp|Q5IGR8|EXT1A_DANRE	exostosin
+sp|Q5JGK6|RF1_THEKO	peptide chain release factor subunit
+sp|Q5KJ55|NNRE_CRYD1	nad p h hydrate epimerase
+sp|Q5KXV3|HIS8_GEOKA	histidinol phosphate aminotransferase
+sp|Q5LR94|PGK_RUEPO	phosphoglycerate kinase
+sp|Q5MZ56|CMPA_SYNP6	nitrate nitrite binding protein nrta
+sp|Q5NLA8|SYV_ZYMMO	valine trna ligase
+sp|Q5NVC7|RNF34_PONAB	e3 ubiquitin protein ligase rififylin
+sp|Q5PQT3|GLYAT_RAT	glycine n acyltransferase protein keg
+sp|Q5PR98|NDRG2_DANRE	protein ndrg
+sp|Q5QVR5|PANB_IDILO	3 methyl oxobutanoate hydroxymethyltransferase
+sp|Q5R408|NFL_PONAB	desmin
+sp|Q5R9A1|S35B2_PONAB	solute carrier family member b1
+sp|Q5RC94|NBR1_PONAB	next to brca gene protein
+sp|Q5RDR5|BRNP2_PONAB	bmp retinoic acid inducible neural specific protein
+sp|Q5REY9|MIOX_PONAB	inositol oxygenase
+sp|Q5RFN0|ARL15_PONAB	adp ribosylation factor protein
+sp|Q5T2E6|ARMD3_HUMAN	armadillo helical domain containing protein
+sp|Q5TM66|PPR18_MACMU	taperin
+sp|Q5TM70|FLOT1_MACMU	flotillin protein
+sp|Q5TM83|NANOG_MUSMM	brain specific homeobox protein
+sp|Q5U2T3|SPS2L_RAT	spermatogenesis associated serine rich protein
+sp|Q5U3T3|CNEPB_DANRE	ctd nuclear envelope phosphatase
+sp|Q5UP35|YL165_MIMIV	unknown protein
+sp|Q5UQI4|DHCR7_MIMIV	delta 14 sterol reductase lbr
+sp|Q5VVH5|IKBP1_HUMAN	interleukin receptor associated kinase 1 binding protein
+sp|Q5WZI9|RS11_LEGPL	small ribosomal subunit protein us11
+sp|Q5XGR4|TM2D2_XENLA	tm2 domain containing protein 13
+sp|Q5ZJY5|SMC5_CHICK	structural maintenance of chromosomes protein
+sp|Q5ZKH3|EED_CHICK	polycomb group protein fie
+sp|Q5ZT56|GPDA_LEGPH	glycerol phosphate dehydrogenase nad p
+sp|Q608N5|LNT_METCA	apolipoprotein n acyltransferase
+sp|Q61414|K1C15_MOUSE	keratin type i cytoskeletal
+sp|Q61818|RAI1_MOUSE	transcription factor
+sp|Q63639|AL1A2_RAT	aldehyde dehydrogenase 1a1
+sp|Q63UT6|NDK_BURPS	nucleoside diphosphate kinase
+sp|Q63Y16|ACEK_BURPS	isocitrate dehydrogenase kinase phosphatase
+sp|Q64604|PTPRF_RAT	receptor type tyrosine protein phosphatase s
+sp|Q64XM2|PAND_BACFR	aspartate 1 decarboxylase
+sp|Q65JZ6|TMCAL_BACLD	trna met cytidine acetate ligase
+sp|Q65S95|QUEA_MANSM	s adenosylmethionine trna ribosyltransferase isomerase
+sp|Q66HC4|PHOP2_RAT	pyridoxal phosphate phosphatase phospho
+sp|Q67KI0|HIS6_SYMTH	imidazole glycerol phosphate synthase subunit hisf
+sp|Q68F00|SMI7B_XENLA	small integral membrane protein
+sp|Q68XV6|EFTS_RICTY	elongation factor ts
+sp|Q69LA6|PDX11_ORYSJ	pyridoxal 5 phosphate synthase subunit pdxs
+sp|Q6B8Z0|ARGB_GRATL	acetylglutamate kinase
+sp|Q6C2E2|RPC3_YARLI	dna directed rna polymerase iii subunit rpc
+sp|Q6CA06|MMM12_YARLI	maintenance of mitochondrial morphology protein
+sp|Q6CF49|COX23_YARLI	cytochrome c oxidase assembly factor cox mitochondrial
+sp|Q6CIY7|SYM1_KLULA	mitochondrial inner membrane protein mpv
+sp|Q6CZS0|CYSG2_PECAS	siroheme synthase
+sp|Q6DGT7|NSE1_DANRE	non structural maintenance of chromosomes element
+sp|Q6FP74|CBK1_CANGA	serine threonine protein kinase cbk
+sp|Q6FQU6|SC132_CANGA	protein transport sec
+sp|Q6G670|ALF1_STAAS	fructose bisphosphate aldolase class
+sp|Q6GI21|FOLD_STAAR	bifunctional protein fold
+sp|Q6GI87|MECA_STAAR	adapter protein meca
+sp|Q6GJH2|GLMU_STAAR	bifunctional protein glmu
+sp|Q6GKT9|GYRA_STAAR	dna gyrase subunit a
+sp|Q6GPF3|CUL3B_XENLA	cullin 4a
+sp|Q6HI21|UPPP4_BACHK	undecaprenyl diphosphatase
+sp|Q6HK87|MTAD_BACHK	5 methylthioadenosine s adenosylhomocysteine deaminase
+sp|Q6IN84|MRM1_HUMAN	23s rrna guanosine o methyltransferase rlmb
+sp|Q6IRB2|HES1A_XENLA	transcription factor hes
+sp|Q6L3C7|RR12_SACHY	small ribosomal subunit protein us12cz us12cy
+sp|Q6LA55|YF49_SCHPO	protein fmp mitochondrial
+sp|Q6LSZ7|SYM_PHOPR	methionine trna ligase
+sp|Q6MDF9|RL28_PARUW	large ribosomal subunit protein bl28
+sp|Q6MG49|BAG6_RAT	large proline rich protein bag a
+sp|Q6NCY3|DNAJ_RHOPA	chaperone protein dnaj
+sp|Q6NRT6|DJC10_XENLA	protein disulfide isomerase a6
+sp|Q6P0N0|M18BP_HUMAN	mis binding protein
+sp|Q6P257|ERD22_XENTR	er lumen protein retaining receptor erd
+sp|Q6P2S7|TTC41_HUMAN	tetratricopeptide repeat protein
+sp|Q6PEC3|YIF1B_RAT	protein yif1b
+sp|Q6PEV3|WIPF2_MOUSE	was wasl interacting protein family member
+sp|Q6PF06|TM10B_HUMAN	trna guanine 9 n1 methyltransferase
+sp|Q6PFP6|NDOR1_DANRE	nadph dependent diflavin oxidoreductase
+sp|Q6T5B7|AGO3_BOVIN	protein argonaute
+sp|Q6UXZ0|TMIG1_HUMAN	transmembrane and immunoglobulin domain containing protein
+sp|Q6X632|GPR75_MOUSE	unknown protein
+sp|Q6Z8C8|CDKF4_ORYSJ	cyclin dependent kinase 3
+sp|Q70IB1|RNS10_SHEEP	inactive ribonuclease protein
+sp|Q70RW7|NU4LM_HYPAP	nadh ubiquinone oxidoreductase chain 4l
+sp|Q71VT6|SERC_LISMF	phosphoserine aminotransferase
+sp|Q71YA9|MGSA_LISMF	methylglyoxal synthase
+sp|Q724L7|SP5G1_LISMF	unknown protein
+sp|Q72GU0|RLMH_THET2	ribosomal rna large subunit methyltransferase h
+sp|Q748D3|MRAY_GEOSL	phospho n acetylmuramoyl pentapeptide transferase
+sp|Q755C5|MRH4_EREGS	atp dependent rna helicase mrh mitochondrial
+sp|Q75CH3|ATG1_EREGS	serine threonine protein kinase atg
+sp|Q75LH6|SPL6_ORYSJ	squamosa promoter binding protein
+sp|Q76LW2|H6ST2_CHICK	heparan sulfate 6 o sulfotransferase 1 b
+sp|Q78JN3|ECI3_MOUSE	enoyl coa hydratase mitochondrial
+sp|Q78T81|EEIG1_MOUSE	eeig family member
+sp|Q7A1B1|OTRF1_STAAW	peptidoglycan o acetyltransferase oata
+sp|Q7MNY3|HLDE_VIBVY	bifunctional protein hlde
+sp|Q7MPH4|RS8_VIBVY	small ribosomal subunit protein us8
+sp|Q7N0L3|CLPP_PHOLL	atp dependent clp protease proteolytic subunit
+sp|Q7NSG1|GUAA_CHRVO	gmp synthase glutamine hydrolyzing
+sp|Q7QH62|MED4_ANOGA	mediator of rna polymerase ii transcription subunit
+sp|Q7TPR4|ACTN1_MOUSE	alpha actinin sarcomeric
+sp|Q7TZB9|Y1934_MYCBO	macro domain containing protein 3
+sp|Q7UFR2|UVRB_RHOBA	uvrabc system protein b
+sp|Q7V4T7|ISPH_PROMM	4 hydroxy methylbut enyl diphosphate reductase
+sp|Q7V626|NU2C_PROMM	nad p h quinone oxidoreductase subunit 2
+sp|Q7W154|COAD_BORPA	phosphopantetheine adenylyltransferase
+sp|Q7W1C6|GCST_BORPA	aminomethyltransferase
+sp|Q7WA49|FABZ_BORPA	3 hydroxyacyl acyl carrier protein dehydratase fabz
+sp|Q7WFC0|DARP_BORBR	dual action ribosomal maturation protein darp
+sp|Q7WZ28|PGK_MESH2	phosphoglycerate kinase
+sp|Q7YEV0|RMAR_MONSE	small ribosomal subunit protein us3m fragments
+sp|Q7YQK9|TSN7_PONPY	cd81 antigen
+sp|Q7Z028|O16D_CONVX	omega conotoxin txmklt
+sp|Q7Z695|ADCK2_HUMAN	abc family protein ypl109c mitochondrial
+sp|Q7ZVJ6|QTRT2_DANRE	queuine trna ribosyltransferase accessory subunit
+sp|Q81JA5|RSMA_BACCR	ribosomal rna small subunit methyltransferase a
+sp|Q81JI2|RS6_BACAN	small ribosomal subunit protein bs6
+sp|Q81WM7|RS15_BACAN	small ribosomal subunit protein us15
+sp|Q82H75|MOAC_STRAW	cyclic pyranopterin monophosphate synthase
+sp|Q82K95|RIMO_STRAW	ribosomal protein us12 methylthiotransferase rimo
+sp|Q83GW6|RS14_TROWT	small ribosomal subunit protein us14
+sp|Q852Q1|OSK4_ORYSJ	5 amp activated protein kinase catalytic subunit alpha
+sp|Q85435|P7_RDVF	protein p7
+sp|Q85FY3|PETG_CYAM1	cytochrome b6 f complex subunit
+sp|Q87QP4|FTSK_VIBPA	dna translocase ftsk
+sp|Q87TY7|CLSA_PSESM	cardiolipin synthase a
+sp|Q87XJ9|METE_PSESM	5 methyltetrahydropteroyltriglutamate homocysteine methyltransferase
+sp|Q88890|REN_TPCTV	replication enhancer protein
+sp|Q89AQ0|FTSI_BUCBP	peptidoglycan d transpeptidase ftsi
+sp|Q8AVQ3|143BB_XENLA	protein beta alpha
+sp|Q8BGK6|YLAT2_MOUSE	large neutral amino acids transporter small subunit
+sp|Q8BKN6|HS3SA_MOUSE	heparan sulfate glucosamine 3 o sulfotransferase
+sp|Q8BY87|UBP47_MOUSE	ubiquitin carboxyl terminal hydrolase
+sp|Q8C5T4|MORN3_MOUSE	morn repeat containing protein
+sp|Q8CJI3|S12A8_RAT	solute carrier family member
+sp|Q8CXK7|PUR9_OCEIH	bifunctional purine biosynthesis protein purh
+sp|Q8D8B2|TRPB_VIBVU	tryptophan synthase beta chain
+sp|Q8DVZ3|TGT_STRMU	queuine trna ribosyltransferase
+sp|Q8E4L8|CLPX_STRA3	atp dependent clp protease binding subunit clpx
+sp|Q8EJG1|UBID_SHEON	3 octaprenyl hydroxybenzoate carboxy lyase
+sp|Q8EPB3|THII_OCEIH	unknown protein
+sp|Q8EQ73|SP2AB_OCEIH	anti sigma f factor
+sp|Q8EQZ8|RIMM_OCEIH	ribosome maturation factor rimm
+sp|Q8FJZ8|DCUC_ECOL6	unknown protein
+sp|Q8G767|GATC_BIFLO	aspartyl glutamyl trna asn gln amidotransferase subunit c
+sp|Q8HXN7|CCNT1_PANTR	cyclin t1 1
+sp|Q8J1K2|H2B_ROSNE	histone h2b 1
+sp|Q8K1T5|LY65C_MOUSE	lymphocyte antigen complex locus protein g5c
+sp|Q8KTH8|RPOC_XANOR	dna directed rna polymerase subunit beta
+sp|Q8LEQ0|RLA13_ARATH	large ribosomal subunit protein p1
+sp|Q8N0Z8|PUSL1_HUMAN	trna pseudouridine synthase a
+sp|Q8N1H7|S6OS1_HUMAN	protein six6os1
+sp|Q8N5I9|NOPC1_HUMAN	nop protein chaperone
+sp|Q8NC26|ZN114_HUMAN	zinc finger protein
+sp|Q8NNJ7|COBS_CORGL	adenosylcobinamide gdp ribazoletransferase
+sp|Q8P2U4|VATD_STRP8	v type atp synthase subunit d
+sp|Q8R553|CSTN3_RAT	calsyntenin
+sp|Q8RAD1|NUSB_CALS4	transcription antitermination protein nusb
+sp|Q8RE26|SSB_FUSNN	single stranded dna binding protein
+sp|Q8RGV7|DER_FUSNN	gtpase der
+sp|Q8RXZ9|TDPC1_ARATH	mitochondrial thiamine pyrophosphate carrier
+sp|Q8TD84|DSCL1_HUMAN	cell adhesion molecule dscam
+sp|Q8TK00|CBIA_METAC	cobyrinate a c diamide synthase
+sp|Q8VE97|SRSF4_MOUSE	serine arginine rich splicing factor
+sp|Q8VEA7|TCTA_MOUSE	t cell leukemia translocation altered gene protein
+sp|Q8VF12|O5P70_MOUSE	olfactory receptor
+sp|Q8VII0|FRMD6_RAT	ferm domain containing protein
+sp|Q8W1Y0|SSC14_ARATH	sister chromatid cohesion protein
+sp|Q8Y8K2|SPRTL_LISMO	protein sprt
+sp|Q8YCZ1|Y3386_BRUME	upf protein
+sp|Q8YHZ8|URE12_BRUME	urease subunit alpha
+sp|Q8YJ04|THIQ_BRUME	thiamine import atp binding protein thiq
+sp|Q8YM70|SSRP_NOSS1	ssra binding protein
+sp|Q8ZEW6|Y2037_YERPE	unknown protein
+sp|Q8ZPK5|CLCB_SALTY	voltage gated clc type chloride channel clcb
+sp|Q90WT7|BLCAP_CARAU	apoptosis inducing factor blcap a
+sp|Q90YS0|RS4_ICTPU	small ribosomal subunit protein es4 y
+sp|Q91120|GTHB1_MORSA	gonadotropin subunit beta
+sp|Q927P1|TRUA_LISIN	trna pseudouridine synthase a
+sp|Q92A53|XERD_LISIN	tyrosine recombinase xerd
+sp|Q92IT7|DDL_RICCN	d alanine ligase
+sp|Q92IV4|RS9_RICCN	small ribosomal subunit protein us9
+sp|Q92LB4|OBG_RHIME	gtpase obg
+sp|Q92SH5|FMT_RHIME	methionyl trna formyltransferase
+sp|Q93TV7|HSP15_LEPIN	small heat shock protein c2
+sp|Q93ZH0|LYM1_ARATH	lysm domain containing gpi anchored protein lyp
+sp|Q947D2|PRAF1_ARATH	rcc domain containing protein
+sp|Q94V92|NU2M_VARTI	nadh ubiquinone oxidoreductase chain
+sp|Q95212|TPD52_RABIT	tumor protein d54
+sp|Q953I4|NU5M_PSEFG	nadh ubiquinone oxidoreductase chain
+sp|Q95P04|NFCP_GONTE	gfp non fluorescent chromoprotein fp595
+sp|Q95Y12|SET23_CAEEL	histone lysine n methyltransferase h3 specific suvh
+sp|Q96419|TRXH_FAGES	thioredoxin h type
+sp|Q96MC6|S71A1_HUMAN	tetracycline resistance protein class a
+sp|Q96MI6|PPM1M_HUMAN	protein phosphatase 2c
+sp|Q96S52|PIGS_HUMAN	gpi transamidase component
+sp|Q97AV6|SFSA_THEVO	sugar fermentation stimulation protein
+sp|Q97AZ4|TAL_THEVO	transaldolase
+sp|Q98EV5|ATPD_RHILO	atp synthase subunit delta
+sp|Q98GV5|TYPH_RHILO	thymidine phosphorylase
+sp|Q98SJ5|SIM1A_DANRE	hypoxia inducible factor 1 alpha
+sp|Q99MR6|SRRT_MOUSE	serrate rna effector molecule
+sp|Q99WA4|GLMU_STAAM	bifunctional protein glmu
+sp|Q99WW8|TARI1_STAAM	ribitol phosphate cytidylyltransferase
+sp|Q9A2X3|RLMH_CAUVC	ribosomal rna large subunit methyltransferase h
+sp|Q9AML4|PSTB_EDWTA	phosphate import atp binding protein pstb
+sp|Q9BQD7|ANKMT_HUMAN	atp synthase subunit c lysine n methyltransferase
+sp|Q9BRJ2|RM45_HUMAN	large ribosomal subunit protein ml45
+sp|Q9BVK6|TMED9_HUMAN	transmembrane emp domain containing protein eca
+sp|Q9CN12|ACCD_PASMU	acetyl coenzyme a carboxylase carboxyl transferase subunit beta
+sp|Q9CR11|YETS4_MOUSE	protein af 9
+sp|Q9D0I9|SYRC_MOUSE	arginine trna ligase cytoplasmic
+sp|Q9D7W5|MED8_MOUSE	mediator of rna polymerase ii transcription subunit 8 a
+sp|Q9D9D8|DUS21_MOUSE	dual specificity protein phosphatase 1
+sp|Q9D9R7|DMRTC_MOUSE	doublesex and mab transcription factor c1
+sp|Q9EPH0|S26A5_RAT	sulfate transporter
+sp|Q9FE38|POT3_ARATH	potassium transporter
+sp|Q9FEX1|CONG2_LUPAL	gamma conglutin
+sp|Q9FLN4|RK27_ARATH	large ribosomal subunit protein bl27
+sp|Q9FMT4|SNF12_ARATH	swi snf matrix associated actin dependent regulator of chromatin subfamily d member
+sp|Q9HJ84|GRPE_THEAC	protein grpe
+sp|Q9HRT7|RS27_HALSA	small ribosomal subunit protein es27
+sp|Q9I8H3|VATF_XENLA	v type proton atpase subunit f
+sp|Q9I946|PDGFC_CHICK	platelet derived growth factor c
+sp|Q9JIL2|CCL28_MOUSE	c motif chemokine
+sp|Q9JSS3|YACG_NEIMA	dna gyrase inhibitor yacg
+sp|Q9K187|LPTD_NEIMB	lps assembly protein lptd
+sp|Q9K623|BIOC_HALH5	malonyl acyl carrier protein o methyltransferase
+sp|Q9K8J5|RL21_HALH5	large ribosomal subunit protein bl21
+sp|Q9KKS5|NAGB_VIBCH	glucosamine phosphate deaminase
+sp|Q9L091|SPEE1_STRCO	polyamine aminopropyltransferase
+sp|Q9L1J9|CHPD_STRCO	chaplin a
+sp|Q9LFJ8|U78D2_ARATH	anthocyanidin 3 o glucosyltransferase
+sp|Q9LHS8|LBD33_ARATH	lob domain containing protein
+sp|Q9LP77|Y1848_ARATH	inactive leucine rich repeat receptor serine threonine protein kinase
+sp|Q9MDF2|CYB_OREGU	cytochrome b
+sp|Q9NUU6|OTULL_HUMAN	inactive ubiquitin thioesterase otulinl
+sp|Q9PBK3|PSTS_XYLFA	phosphate binding protein psts
+sp|Q9PJ98|ILVD_CAMJE	dihydroxy acid dehydratase
+sp|Q9PJY3|PMPA_CHLMU	unknown protein
+sp|Q9PQF2|DNAK_UREPA	chaperone protein dnak
+sp|Q9PTQ7|DMRT1_CHICK	doublesex and mab transcription factor a2
+sp|Q9R060|NUBP1_MOUSE	cytosolic fe s cluster assembly factor nbp
+sp|Q9RTU4|TDH_DEIRA	l threonine 3 dehydrogenase
+sp|Q9SJW9|CDT1A_ARATH	cdt protein b
+sp|Q9SP35|TI172_ARATH	mitochondrial import inner membrane translocase subunit tim a
+sp|Q9SXC9|MNS5_ARATH	mannosyl oligosaccharide 1 2 alpha mannosidase ia
+sp|Q9U308|JAC1_CAEEL	plakophilin
+sp|Q9UHJ9|PGAP2_HUMAN	post gpi attachment to proteins factor
+sp|Q9URW7|VPS17_SCHPO	vacuolar protein sorting associated
+sp|Q9UYJ4|PFDB_PYRAB	prefoldin subunit beta
+sp|Q9V1V1|RL6_PYRAB	large ribosomal subunit protein ul6
+sp|Q9V288|ENGB_PYRAB	unknown protein
+sp|Q9V9P3|TI50A_DROME	mitochondrial import inner membrane translocase subunit tim
+sp|Q9VTC4|GALL2_DROME	cytosolic iron sulfur assembly component 2a
+sp|Q9WXX0|RBSA1_THEMA	ribose import atp binding protein rbsa
+sp|Q9XEF0|BH051_ARATH	transcription factor bhlh
+sp|Q9XF37|PROF_APIGR	profilin
+sp|Q9XVI9|MLC5_CAEEL	myosin light chain 1 3 skeletal muscle
+sp|Q9YA67|RS17E_AERPE	small ribosomal subunit protein es17
+sp|Q9YHZ6|CDC45_XENLA	cell division control protein
+sp|Q9Z1D8|ZKSC5_MOUSE	zinc finger protein with krab and scan domains
+sp|Q9Z2L9|NDRG4_RAT	protein ndrg
+sp|Q9ZBH0|Y6443_STRCO	unknown protein
+sp|Q9ZBL5|THIE_MYCLE	thiamine phosphate synthase
+sp|Q9ZDG4|FABI_RICPR	enoyl acyl carrier protein reductase nadh fabi
+sp|Q9ZI38|RL6_AQUPY	large ribosomal subunit protein ul6
+sp|Q9ZL47|HPAA_HELPJ	unknown protein
+sp|Q9ZVS8|Y1327_ARATH	metal transporter cnnm
+sp|S0E3D0|GA2_GIBF5	cytochrome p450 monooxygenase
+sp|U3UBT3|PLS6_PHYSA	phylloseptin
+sp|V6CJ04|BICD_CAEEL	protein bicaudal d
+sp|W8X5L3|CTME_CASD6	chloroacetanilide n alkylformylase 1 ferredoxin component

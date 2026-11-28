@@ -1,0 +1,1001 @@
+query_id	reference_title	prot_scriber_hrd	n_hits	F1	precision	recall	best_hit_title_F1
+sp|Q78JN3|ECI3_MOUSE	Enoyl-CoA delta isomerase 3, peroxisomal	enoyl coa hydratase mitochondrial	24	0.4444	0.5000	0.4000	0.8889
+sp|Q0D0F3|ARO1_ASPTN	Pentafunctional AROM polypeptide	pentafunctional arom polypeptide	24	1.0000	1.0000	1.0000	1.0000
+sp|Q3UHB1|NT5D3_MOUSE	5'-nucleotidase domain-containing protein 3	5 nucleotidase domain containing protein	6	1.0000	1.0000	1.0000	1.0000
+sp|P00537|MOS_MSVMM	Serine/threonine-protein kinase-transforming protein mos	oncogene serine threonine protein kinase mos	19	0.8000	0.8000	0.8000	0.8889
+sp|B7MNN2|LSPA_ECO81	Lipoprotein signal peptidase		0	0.0000	0.0000	0.0000	0.0000
+sp|Q89AQ0|FTSI_BUCBP	Peptidoglycan D,D-transpeptidase FtsI	peptidoglycan d transpeptidase ftsi	15	1.0000	1.0000	1.0000	1.0000
+sp|B1LZ51|DNAK_METRJ	Chaperone protein DnaK	chaperone protein dnak	19	1.0000	1.0000	1.0000	1.0000
+sp|O34694|YTAB_BACSU	Uncharacterized membrane protein YtaB	tryptophan rich protein tspo	1	0.0000	0.0000	0.0000	0.0000
+sp|Q6CZS0|CYSG2_PECAS	Siroheme synthase 2	siroheme synthase	24	1.0000	1.0000	1.0000	1.0000
+sp|A7HNS2|RUVC_FERNB	Crossover junction endodeoxyribonuclease RuvC	crossover junction endodeoxyribonuclease ruvc	24	1.0000	1.0000	1.0000	1.0000
+sp|Q75CH3|ATG1_EREGS	Serine/threonine-protein kinase ATG1	serine threonine protein kinase atg	24	0.7500	0.7500	0.7500	1.0000
+sp|Q5AR48|ASQE_ASPN4	Short chain dehydrogenase asqE	3 oxoacyl acyl carrier protein reductase fabg	24	0.0000	0.0000	0.0000	0.7500
+sp|A7FNH2|DCUP_YERP3	Uroporphyrinogen decarboxylase	uroporphyrinogen decarboxylase	4	1.0000	1.0000	1.0000	1.0000
+sp|Q608N5|LNT_METCA	Apolipoprotein N-acyltransferase	apolipoprotein n acyltransferase	24	1.0000	1.0000	1.0000	1.0000
+sp|Q7QH62|MED4_ANOGA	Mediator of RNA polymerase II transcription subunit 4	mediator of rna polymerase ii transcription subunit	9	1.0000	1.0000	1.0000	1.0000
+sp|C4R192|VPS10_KOMPG	Vacuolar protein sorting/targeting protein 10	vacuolar protein	24	0.5000	1.0000	0.3333	1.0000
+sp|B4RHV8|AROC_PHEZH	Chorismate synthase	chorismate synthase	24	1.0000	1.0000	1.0000	1.0000
+sp|B0K3T5|IXTPA_THEPX	dITP/XTP pyrophosphatase	ditp xtp pyrophosphatase	23	1.0000	1.0000	1.0000	1.0000
+sp|O07937|YRAK_BACSU	Uncharacterized hydrolase YraK		0	0.0000	0.0000	0.0000	0.0000
+sp|P21328|RTJK_DROME	RNA-directed DNA polymerase from mobile element jockey	rna directed dna polymerase from mobile element jockey	3	1.0000	1.0000	1.0000	1.0000
+sp|Q9K187|LPTD_NEIMB	LPS-assembly protein LptD	lps assembly protein lptd	22	1.0000	1.0000	1.0000	1.0000
+sp|B4EBD1|SYDND_BURCJ	Aspartate--tRNA(Asp/Asn) ligase	aspartate trna asp asn ligase	4	1.0000	1.0000	1.0000	1.0000
+sp|P20824|NUC1_NEUCR	Phosphorus acquisition-controlling protein	basic helix loop transcription factor	2	0.0000	0.0000	0.0000	0.8571
+sp|Q63Y16|ACEK_BURPS	Isocitrate dehydrogenase kinase/phosphatase	isocitrate dehydrogenase kinase phosphatase	16	1.0000	1.0000	1.0000	1.0000
+sp|Q6X632|GPR75_MOUSE	Probable G protein-coupled receptor 75		1	0.0000	0.0000	0.0000	1.0000
+sp|Q8CJI3|S12A8_RAT	Solute carrier family 12 member 8	solute carrier family member	24	1.0000	1.0000	1.0000	1.0000
+sp|P25414|RBL_AEGTA	Ribulose bisphosphate carboxylase large chain (Fragment)		0	0.0000	0.0000	0.0000	0.0000
+sp|Q953I4|NU5M_PSEFG	NADH-ubiquinone oxidoreductase chain 5	nadh ubiquinone oxidoreductase chain	24	1.0000	1.0000	1.0000	1.0000
+sp|B6EHX0|GLYA_ALISL	Serine hydroxymethyltransferase	serine hydroxymethyltransferase	21	1.0000	1.0000	1.0000	1.0000
+sp|A6U825|LFTR_SINMW	Leucyl/phenylalanyl-tRNA--protein transferase	leucyl phenylalanyl trna protein transferase	23	1.0000	1.0000	1.0000	1.0000
+sp|O25356|QUEC_HELPY	7-cyano-7-deazaguanine synthase	7 cyano deazaguanine synthase	18	1.0000	1.0000	1.0000	1.0000
+sp|A2S565|DNAK_BURM9	Chaperone protein DnaK	chaperone protein dnak	3	1.0000	1.0000	1.0000	1.0000
+sp|B4GXC2|DCLK_DROPE	Serine/threonine-protein kinase GL21140	serine threonine protein kinase dclk	23	0.7500	0.7500	0.7500	0.7500
+sp|B9KFG6|RL7_CAMLR	Large ribosomal subunit protein bL12	large ribosomal subunit protein bl12	23	1.0000	1.0000	1.0000	1.0000
+sp|B7JC34|DER_ACIF2	GTPase Der	gtpase der	23	1.0000	1.0000	1.0000	1.0000
+sp|A8AZK6|RL15_STRGC	Large ribosomal subunit protein uL15	large ribosomal subunit protein ul15	23	1.0000	1.0000	1.0000	1.0000
+sp|B6IZ01|RECO_COXB2	DNA repair protein RecO	dna repair protein reco	20	1.0000	1.0000	1.0000	1.0000
+sp|Q2MI96|NDHK_SOLLC	NAD(P)H-quinone oxidoreductase subunit K, chloroplastic	nad p h quinone oxidoreductase subunit k chloroplastic	4	1.0000	1.0000	1.0000	1.0000
+sp|Q9XEF0|BH051_ARATH	Transcription factor bHLH51	transcription factor aba inducible bhlh	13	0.5000	0.4000	0.6667	0.6667
+sp|Q5NLA8|SYV_ZYMMO	Valine--tRNA ligase	valine trna ligase	24	1.0000	1.0000	1.0000	1.0000
+sp|O14038|YEY5_SCHPO	Uncharacterized protein C2C4.05	er derived vesicles protein erv	2	0.0000	0.0000	0.0000	0.0000
+sp|B0T0R1|F16PA_CAUSK	Fructose-1,6-bisphosphatase class 1	fructose bisphosphatase class	24	1.0000	1.0000	1.0000	1.0000
+sp|Q4A8I3|RL5_MESH7	Large ribosomal subunit protein uL5	large ribosomal subunit protein ul5	22	1.0000	1.0000	1.0000	1.0000
+sp|P0DRE8|CRY3_TITOB	Cryptide Pep-3		0	0.0000	0.0000	0.0000	0.0000
+sp|Q56Z59|PATL3_ARATH	Patellin-3	sec protein	18	0.0000	0.0000	0.0000	1.0000
+sp|A8MHC5|RL19_ALKOO	Large ribosomal subunit protein bL19	large ribosomal subunit protein bl19	24	1.0000	1.0000	1.0000	1.0000
+sp|P63513|ILVE_STAAW	Probable branched-chain-amino-acid aminotransferase	branched chain amino acid aminotransferase 1	19	1.0000	1.0000	1.0000	1.0000
+sp|Q5MZ56|CMPA_SYNP6	Bicarbonate-binding protein CmpA	nitrate atp binding protein	7	0.3333	0.3333	0.3333	1.0000
+sp|Q13873|BMPR2_HUMAN	Bone morphogenetic protein receptor type-2	activin receptor type 2a	23	0.5000	0.5000	0.5000	0.8889
+sp|P25491|MAS5_YEAST	Mitochondrial protein import protein MAS5	dnaj subfamily a member	24	0.0000	0.0000	0.0000	1.0000
+sp|Q85435|P7_RDVF	Protein P7	protein p7	3	1.0000	1.0000	1.0000	1.0000
+sp|P0DA49|CSPA_STRPQ	Major cold shock protein	cold shock protein cspa	20	0.6667	0.6667	0.6667	0.8000
+sp|Q9D7W5|MED8_MOUSE	Mediator of RNA polymerase II transcription subunit 8	mediator of rna polymerase ii transcription subunit 8	9	1.0000	1.0000	1.0000	1.0000
+sp|Q02V80|DNAA_PSEAB	Chromosomal replication initiator protein DnaA	chromosomal replication initiator protein dnaa	22	1.0000	1.0000	1.0000	1.0000
+sp|Q048U5|RL7_LACDB	Large ribosomal subunit protein bL12	large ribosomal subunit protein bl12	23	1.0000	1.0000	1.0000	1.0000
+sp|A4GYW9|NU6C_POPTR	NAD(P)H-quinone oxidoreductase subunit 6, chloroplastic	nad p h quinone oxidoreductase subunit 6 chloroplastic	21	1.0000	1.0000	1.0000	1.0000
+sp|A7ZHB5|SYI_ECO24	Isoleucine--tRNA ligase		0	0.0000	0.0000	0.0000	0.0000
+sp|Q057A9|RL22_BUCCC	Large ribosomal subunit protein uL22	large ribosomal subunit protein ul22	24	1.0000	1.0000	1.0000	1.0000
+sp|P70619|GSHR_RAT	Glutathione reductase (Fragment)	glutathione reductase	23	1.0000	1.0000	1.0000	1.0000
+sp|A4IZT1|RL2_FRATW	Large ribosomal subunit protein uL2	large ribosomal subunit protein ul2	16	1.0000	1.0000	1.0000	1.0000
+sp|Q39724|RL10_EUGGR	Large ribosomal subunit protein uL16	large ribosomal subunit protein	24	0.8571	1.0000	0.7500	1.0000
+sp|Q15334|L2GL1_HUMAN	Lethal(2) giant larvae protein homolog 1	syntaxin binding protein	12	0.0000	0.0000	0.0000	1.0000
+sp|Q95P04|NFCP_GONTE	GFP-like non-fluorescent chromoprotein	gfp non fluorescent chromoprotein	8	1.0000	1.0000	1.0000	1.0000
+sp|B0RRP8|COAD_XANCB	Phosphopantetheine adenylyltransferase	phosphopantetheine adenylyltransferase	17	1.0000	1.0000	1.0000	1.0000
+sp|Q6IRB2|HES1A_XENLA	Transcription factor HES-1-A	transcription factor hes	22	0.8571	1.0000	0.7500	1.0000
+sp|B2TD41|YCGR2_PARPJ	Flagellar brake protein YcgR 2	flagellar brake protein ycgr	11	1.0000	1.0000	1.0000	1.0000
+sp|Q02198|MORA_PSEPU	Morphine 6-dehydrogenase	aldo keto reductase	24	0.0000	0.0000	0.0000	0.0000
+sp|Q91120|GTHB1_MORSA	Gonadotropin subunit beta-1	gonadotropin subunit beta	3	1.0000	1.0000	1.0000	1.0000
+sp|Q99WW8|TARI1_STAAM	Ribitol-5-phosphate cytidylyltransferase 1	ribitol phosphate cytidylyltransferase	16	1.0000	1.0000	1.0000	1.0000
+sp|Q9V1V1|RL6_PYRAB	Large ribosomal subunit protein uL6	large ribosomal subunit protein ul6	23	1.0000	1.0000	1.0000	1.0000
+sp|P14743|NMT_YEAST	Glycylpeptide N-tetradecanoyltransferase	glycylpeptide n tetradecanoyltransferase	24	1.0000	1.0000	1.0000	1.0000
+sp|P09186|LOX3_SOYBN	Seed linoleate 9S-lipoxygenase-3	linoleate 9s lipoxygenase	24	0.8571	1.0000	0.7500	1.0000
+sp|Q31KE8|PSTB_SYNE7	Phosphate import ATP-binding protein PstB	phosphate import atp binding protein pstb	23	1.0000	1.0000	1.0000	1.0000
+sp|Q2GPT6|CCDC_CHAGB	Acetyltransferase ccdC	azaphilone biosynthesis cluster protein m	2	0.0000	0.0000	0.0000	0.4000
+sp|P9WII1|MAZF2_MYCTU	Probable endoribonuclease MazF2		0	0.0000	0.0000	0.0000	0.0000
+sp|A5DWA7|ATG5_LODEL	Autophagy protein 5	autophagy protein	24	1.0000	1.0000	1.0000	1.0000
+sp|P29234|PRL_NEOVI	Prolactin	prolactin	18	1.0000	1.0000	1.0000	1.0000
+sp|B1I1M4|RS13_DESAP	Small ribosomal subunit protein uS13	small ribosomal subunit protein us13	24	1.0000	1.0000	1.0000	1.0000
+sp|Q0RG46|NHAA3_FRAAA	Na(+)/H(+) antiporter NhaA 3	na h antiporter nhaa	24	0.8889	1.0000	0.8000	1.0000
+sp|Q8ZPK5|CLCB_SALTY	Voltage-gated ClC-type chloride channel ClcB	voltage gated clc type chloride channel clcb	22	1.0000	1.0000	1.0000	1.0000
+sp|B3EY83|LCN12_RAT	Epididymal-specific lipocalin-12	epididymal specific lipocalin	3	1.0000	1.0000	1.0000	1.0000
+sp|Q947D2|PRAF1_ARATH	PH, RCC1 and FYVE domains-containing protein 1	rcc domain containing protein	24	0.0000	0.0000	0.0000	0.4000
+sp|Q5M4M2|LEPA_STRT2	Elongation factor 4		0	0.0000	0.0000	0.0000	0.0000
+sp|Q23088|UVSSA_CAEEL	UV-stimulated scaffold protein A homolog	uv stimulated scaffold protein a	3	1.0000	1.0000	1.0000	1.0000
+sp|Q6L3C7|RR12_SACHY	Small ribosomal subunit protein uS12c	small ribosomal subunit protein	11	0.8571	1.0000	0.7500	0.7500
+sp|P52833|SYT_PSESY	Threonine--tRNA ligase (Fragment)	threonine trna ligase	19	1.0000	1.0000	1.0000	1.0000
+sp|Q9VTC4|GALL2_DROME	MIP18 family protein galla-2	cytosolic iron sulfur assembly component	14	0.0000	0.0000	0.0000	1.0000
+sp|Q63UT6|NDK_BURPS	Nucleoside diphosphate kinase	nucleoside diphosphate kinase	6	1.0000	1.0000	1.0000	1.0000
+sp|Q87QP4|FTSK_VIBPA	DNA translocase FtsK	dna translocase ftsk	24	1.0000	1.0000	1.0000	1.0000
+sp|B2K4E3|MRAY_YERPB	Phospho-N-acetylmuramoyl-pentapeptide-transferase	phospho n acetylmuramoyl pentapeptide transferase	2	1.0000	1.0000	1.0000	1.0000
+sp|Q0SAH0|YIDD_RHOJR	Putative membrane protein insertion efficiency factor		23	0.0000	0.0000	0.0000	1.0000
+sp|Q5RC94|NBR1_PONAB	Next to BRCA1 gene 1 protein	next to brca gene protein	4	0.6667	0.6667	0.6667	1.0000
+sp|A2RHJ5|SECA_LACLM	Protein translocase subunit SecA	protein translocase subunit seca	22	1.0000	1.0000	1.0000	1.0000
+sp|A9M5M6|RS11_BRUC2	Small ribosomal subunit protein uS11		0	0.0000	0.0000	0.0000	0.0000
+sp|C1AG19|RL19_MYCBT	Large ribosomal subunit protein bL19	large ribosomal subunit protein bl19	8	1.0000	1.0000	1.0000	1.0000
+sp|A9GIS9|LON3_SORC5	Lon protease 3	lon protease	24	1.0000	1.0000	1.0000	1.0000
+sp|Q8VII0|FRMD6_RAT	FERM domain-containing protein 6 (Fragment)	band protein	8	0.0000	0.0000	0.0000	1.0000
+sp|A5I0Y0|XPT2_CLOBH	Xanthine phosphoribosyltransferase 2	xanthine phosphoribosyltransferase	22	1.0000	1.0000	1.0000	1.0000
+sp|Q21190|UNC1_CAEEL	Protein unc-1	stomatin protein	24	0.0000	0.0000	0.0000	0.0000
+sp|A6L8U3|DAPF_PARD8	Diaminopimelate epimerase	diaminopimelate epimerase	24	1.0000	1.0000	1.0000	1.0000
+sp|Q5RDR5|BRNP2_PONAB	BMP/retinoic acid-inducible neural-specific protein 2	bmp retinoic acid inducible neural specific protein	8	1.0000	1.0000	1.0000	1.0000
+sp|B2RMK4|DXS_PORG3	1-deoxy-D-xylulose-5-phosphate synthase	1 deoxy d xylulose phosphate synthase	23	1.0000	1.0000	1.0000	1.0000
+sp|Q6GJH2|GLMU_STAAR	Bifunctional protein GlmU	bifunctional protein glmu	16	1.0000	1.0000	1.0000	1.0000
+sp|P03517|GP_PTPV	Envelopment polyprotein	envelopment polyprotein	2	1.0000	1.0000	1.0000	1.0000
+sp|B2TXL5|RUVC_SHIB3	Crossover junction endodeoxyribonuclease RuvC		0	0.0000	0.0000	0.0000	0.0000
+sp|O54783|CHKB_RAT	Choline/ethanolamine kinase	choline ethanolamine kinase	15	1.0000	1.0000	1.0000	1.0000
+sp|Q7YEV0|RMAR_MONSE	Small ribosomal subunit protein uS3m	small ribosomal subunit protein	6	0.8571	1.0000	0.7500	1.0000
+sp|A9N824|RLMC_SALPB	23S rRNA (uracil(747)-C(5))-methyltransferase RlmC	23s rrna uracil 747 c 5 methyltransferase rlmc	12	1.0000	1.0000	1.0000	1.0000
+sp|Q9ZBL5|THIE_MYCLE	Thiamine-phosphate synthase	thiamine phosphate synthase	23	1.0000	1.0000	1.0000	1.0000
+sp|A0PM88|Y817_MYCUA	Putative S-adenosyl-L-methionine-dependent methyltransferase MUL_0817		23	0.0000	0.0000	0.0000	0.8571
+sp|B4U606|MTND_HYDS0	Acireductone dioxygenase	acireductone dioxygenase	24	1.0000	1.0000	1.0000	1.0000
+sp|P40636|ADW5_ALLMI	SRY-related protein ADW5 (Fragment)	transcription factor sox	16	0.0000	0.0000	0.0000	0.5000
+sp|Q1MRE2|EFTS_LAWIP	Elongation factor Ts	elongation factor ts	24	1.0000	1.0000	1.0000	1.0000
+sp|A0A385XJL2|YGDT_ECOLI	Protein YgdT		0	0.0000	0.0000	0.0000	0.0000
+sp|Q04940|NEUG_RAT	Neurogranin	neurogranin	1	1.0000	1.0000	1.0000	1.0000
+sp|P58348|RBL1_RHIME	Ribulose bisphosphate carboxylase large chain		18	0.0000	0.0000	0.0000	1.0000
+sp|Q07564|ECPC_EIKCO	Fimbrial protein EcpC	type iv major fimbrial protein fima	24	0.2857	0.2000	0.5000	0.6667
+sp|C3W5S0|PA_I09A0	Polymerase acidic protein		0	0.0000	0.0000	0.0000	0.0000
+sp|Q07WF8|SLMA_SHEFN	Nucleoid occlusion factor SlmA	nucleoid occlusion factor slma	23	1.0000	1.0000	1.0000	1.0000
+sp|Q5ZT56|GPDA_LEGPH	Glycerol-3-phosphate dehydrogenase [NAD(P)+]	glycerol phosphate dehydrogenase nad p	21	0.7273	0.8000	0.6667	1.0000
+sp|C1CFN0|SYI_STRZJ	Isoleucine--tRNA ligase	isoleucine trna ligase	12	1.0000	1.0000	1.0000	1.0000
+sp|B7NLF8|AAEB_ECO7I	p-hydroxybenzoic acid efflux pump subunit AaeB		0	0.0000	0.0000	0.0000	0.0000
+sp|F4HQM3|NCER1_ARATH	Neutral ceramidase 1	neutral ceramidase	14	1.0000	1.0000	1.0000	1.0000
+sp|Q9I8H3|VATF_XENLA	V-type proton ATPase subunit F (Fragment)	a type subunit f	23	0.6000	0.7500	0.5000	1.0000
+sp|Q9ZL47|HPAA_HELPJ	Neuraminyllactose-binding hemagglutinin		1	0.0000	0.0000	0.0000	1.0000
+sp|Q6PEV3|WIPF2_MOUSE	WAS/WASL-interacting protein family member 2	was wasl interacting protein family member	8	1.0000	1.0000	1.0000	1.0000
+sp|B6JVP0|DRE2_SCHJY	Fe-S cluster assembly protein dre2	fe s cluster assembly protein dre	24	0.8000	0.8000	0.8000	1.0000
+sp|Q07744|PEPO_LACLA	Neutral endopeptidase	endothelin converting enzyme	22	0.0000	0.0000	0.0000	1.0000
+sp|Q9W3W5|WIF1_DROME	Protein shifted		0	0.0000	0.0000	0.0000	0.0000
+sp|Q9U308|JAC1_CAEEL	Juxtamembrane domain-associated catenin	plakophilin	21	0.0000	0.0000	0.0000	0.5000
+sp|Q99WA4|GLMU_STAAM	Bifunctional protein GlmU	bifunctional protein glmu	16	1.0000	1.0000	1.0000	1.0000
+sp|B8JDK8|RL34_ANAD2	Large ribosomal subunit protein bL34	large ribosomal subunit protein bl34	22	1.0000	1.0000	1.0000	1.0000
+sp|Q9HJ84|GRPE_THEAC	Protein GrpE	protein grpe	24	1.0000	1.0000	1.0000	1.0000
+sp|B5EZZ9|YIHY_SALA4	UPF0761 membrane protein YihY		0	0.0000	0.0000	0.0000	0.0000
+sp|Q55FM1|Y9737_DICDI	Putative uncharacterized protein DDB_G0268046		0	0.0000	0.0000	0.0000	0.0000
+sp|P28726|1A_PSVJ	Replication protein 1a	replication protein 1a	17	1.0000	1.0000	1.0000	1.0000
+sp|Q9AML4|PSTB_EDWTA	Phosphate import ATP-binding protein PstB	phosphate import atp binding protein pstb	6	1.0000	1.0000	1.0000	1.0000
+sp|A3QGT2|TYPH_SHELP	Thymidine phosphorylase	thymidine phosphorylase	21	1.0000	1.0000	1.0000	1.0000
+sp|P0DTG3|APOC1_CYNBR	Apolipoprotein C-I	apolipoprotein c i	24	1.0000	1.0000	1.0000	1.0000
+sp|Q5ZKH3|EED_CHICK	Polycomb protein EED	polycomb group protein fie	11	0.4000	0.3333	0.5000	0.5000
+sp|A8GYW6|RL1_SHEPA	Large ribosomal subunit protein uL1	large ribosomal subunit protein ul1	10	1.0000	1.0000	1.0000	1.0000
+sp|U3UBT3|PLS6_PHYSA	Phylloseptin-S6	phylloseptin	20	0.6667	1.0000	0.5000	0.5000
+sp|Q5REY9|MIOX_PONAB	Inositol oxygenase	inositol oxygenase	9	1.0000	1.0000	1.0000	1.0000
+sp|Q9YHZ6|CDC45_XENLA	Cell division control protein 45 homolog	cell division control protein	5	1.0000	1.0000	1.0000	1.0000
+sp|P60698|MNHG1_STAAU	Na(+)/H(+) antiporter subunit G1	upf protein	8	0.0000	0.0000	0.0000	1.0000
+sp|P0DRF6|CRY11_TITOB	Cryptide Pep-11		0	0.0000	0.0000	0.0000	0.0000
+sp|P00036|CYC_LUCCU	Cytochrome c	cytochrome c	20	1.0000	1.0000	1.0000	1.0000
+sp|Q6P2S7|TTC41_HUMAN	Putative tetratricopeptide repeat protein 41	tetratricopeptide repeat protein	2	1.0000	1.0000	1.0000	1.0000
+sp|A7ZED5|CMOA_CAMC1	Carboxy-S-adenosyl-L-methionine synthase	carboxy s adenosyl l methionine synthase	24	1.0000	1.0000	1.0000	1.0000
+sp|P75769|YBHM_ECOLI	Uncharacterized protein YbhM		0	0.0000	0.0000	0.0000	0.0000
+sp|A1JMS5|FABA_YERE8	3-hydroxydecanoyl-[acyl-carrier-protein] dehydratase	3 hydroxydecanoyl acyl carrier protein dehydratase	15	0.6667	0.7500	0.6000	1.0000
+sp|Q39513|FATB_CUPHO	Palmitoyl-acyl carrier protein thioesterase, chloroplastic	oleoyl acyl carrier protein thioesterase 1 chloroplastic	9	0.8000	0.8000	0.8000	1.0000
+sp|Q95212|TPD52_RABIT	Tumor protein D52	tumor protein d54	10	0.5000	0.5000	0.5000	1.0000
+sp|P22118|GYRB_NEIGO	Antibiotic resistant DNA gyrase subunit B	dna gyrase subunit b	23	0.8000	1.0000	0.6667	0.8000
+sp|Q0BZX9|NDK_HYPNA	Nucleoside diphosphate kinase	nucleoside diphosphate kinase	24	1.0000	1.0000	1.0000	1.0000
+sp|Q9ZBH0|Y6443_STRCO	Putative S-adenosyl-L-methionine-dependent methyltransferase SCO6443		24	0.0000	0.0000	0.0000	0.8571
+sp|Q5R9A1|S35B2_PONAB	Adenosine 3'-phospho 5'-phosphosulfate transporter 1	solute carrier family member b1	22	0.0000	0.0000	0.0000	1.0000
+sp|O88803|LECT2_MOUSE	Leukocyte cell-derived chemotaxin-2	myeloid protein	3	0.0000	0.0000	0.0000	1.0000
+sp|B6I4K3|YIHI_ECOSE	Der GTPase-activating protein YihI	der gtpase activating protein yihi	4	1.0000	1.0000	1.0000	1.0000
+sp|E4Z7G0|KASSO_HYLMA	Kassorin-M	temporin	23	0.0000	0.0000	0.0000	0.5000
+sp|Q9FE38|POT3_ARATH	Potassium transporter 3	potassium transporter	24	1.0000	1.0000	1.0000	1.0000
+sp|B4SBU6|RS10_PELPB	Small ribosomal subunit protein uS10	small ribosomal subunit protein us10	15	1.0000	1.0000	1.0000	1.0000
+sp|A2S4Z0|RL33_BURM9	Large ribosomal subunit protein bL33		0	0.0000	0.0000	0.0000	0.0000
+sp|Q8EQ73|SP2AB_OCEIH	Anti-sigma F factor	anti sigma f factor	24	1.0000	1.0000	1.0000	1.0000
+sp|Q9LP77|Y1848_ARATH	Probable inactive receptor kinase At1g48480	inactive leucine rich repeat receptor protein kinase	24	0.6000	0.5000	0.7500	0.7500
+sp|Q47ZS5|SYFB_COLP3	Phenylalanine--tRNA ligase beta subunit	phenylalanine trna ligase beta subunit	24	1.0000	1.0000	1.0000	1.0000
+sp|Q55GG6|ERCC1_DICDI	DNA excision repair protein ERCC-1	mating type switching protein swi	1	0.0000	0.0000	0.0000	0.0000
+sp|B1Y2I5|MSCL_LEPCP	Large-conductance mechanosensitive channel	large conductance mechanosensitive channel	24	1.0000	1.0000	1.0000	1.0000
+sp|Q8K1T5|LY65C_MOUSE	Lymphocyte antigen 6 complex locus protein G5c	lymphocyte antigen complex locus protein g5c	4	1.0000	1.0000	1.0000	1.0000
+sp|Q9L1J9|CHPD_STRCO	Chaplin-D	chaplin	7	0.6667	1.0000	0.5000	0.5000
+sp|Q41254|RAC9_GOSHI	Rac-like GTP-binding protein RAC9	rac gtp binding protein arac	23	0.7500	0.7500	0.7500	0.8571
+sp|Q9J5G4|ARBH_FOWPN	Apoptosis regulator Bcl-2 homolog		0	0.0000	0.0000	0.0000	0.0000
+sp|P81511|MCPI_HIRME	Metallocarboxypeptidase inhibitor		0	0.0000	0.0000	0.0000	0.0000
+sp|P0A1W1|LPPY_SALTI	pyr operon leader peptide	pyr operon leader peptide	4	1.0000	1.0000	1.0000	1.0000
+sp|O22718|ACLA2_ARATH	ATP-citrate synthase alpha chain protein 2	atp citrate synthase protein	11	0.7500	1.0000	0.6000	1.0000
+sp|B1X968|COAD_ECODH	Phosphopantetheine adenylyltransferase		0	0.0000	0.0000	0.0000	0.0000
+sp|Q9SJW9|CDT1A_ARATH	CDT1-like protein a, chloroplastic	cdt protein b	1	0.0000	0.0000	0.0000	0.4000
+sp|P27663|MATRX_VHSV0	Matrix protein (Fragment)		0	0.0000	0.0000	0.0000	0.0000
+sp|Q7N0L3|CLPP_PHOLL	ATP-dependent Clp protease proteolytic subunit	atp dependent clp protease proteolytic subunit	22	1.0000	1.0000	1.0000	1.0000
+sp|G0S196|ATC5_THET3	Phospholipid-transporting ATPase DNF1	phospholipid transporting atpase ic	24	0.7500	0.7500	0.7500	1.0000
+sp|P85701|PVK1_VALAU	Periviscerokinin-1		0	0.0000	0.0000	0.0000	0.0000
+sp|Q7W154|COAD_BORPA	Phosphopantetheine adenylyltransferase	phosphopantetheine adenylyltransferase	20	1.0000	1.0000	1.0000	1.0000
+sp|Q9ZVS8|Y1327_ARATH	Putative DUF21 domain-containing protein At1g03270	metal transporter cnnm	21	0.0000	0.0000	0.0000	0.5000
+sp|B1WU96|MIAB_CROS5	tRNA-2-methylthio-N(6)-dimethylallyladenosine synthase	trna methylthio n 6 dimethylallyladenosine synthase	23	1.0000	1.0000	1.0000	1.0000
+sp|A1JIJ0|NUDC_YERE8	NAD-capped RNA hydrolase NudC	nad capped rna hydrolase nudc	15	1.0000	1.0000	1.0000	1.0000
+sp|Q9I0E0|TSE2_PSEAE	Toxin Tse2		0	0.0000	0.0000	0.0000	0.0000
+sp|B7MNS9|LEUD_ECO81	3-isopropylmalate dehydratase small subunit		0	0.0000	0.0000	0.0000	0.0000
+sp|Q6PEC3|YIF1B_RAT	Protein YIF1B	protein yif1b	11	1.0000	1.0000	1.0000	1.0000
+sp|C3LQP6|FIS_VIBCM	DNA-binding protein Fis	dna binding protein fis	16	1.0000	1.0000	1.0000	1.0000
+sp|Q5XGR4|TM2D2_XENLA	TM2 domain-containing protein 2	tm2 domain containing protein c02f5 13	15	0.6667	0.5000	1.0000	1.0000
+sp|Q9SXC9|MNS5_ARATH	Alpha-mannosidase I MNS5	mannosyl oligosaccharide 1 2 alpha mannosidase	24	0.5000	0.5000	0.5000	0.7500
+sp|Q65JZ6|TMCAL_BACLD	tRNA(Met) cytidine acetate ligase	trna met cytidine acetate ligase	24	1.0000	1.0000	1.0000	1.0000
+sp|B8ZUR8|RS20_MYCLB	Small ribosomal subunit protein bS20	small ribosomal subunit protein bs20	21	1.0000	1.0000	1.0000	1.0000
+sp|Q5VVH5|IKBP1_HUMAN	Interleukin-1 receptor-associated kinase 1-binding protein 1	interleukin receptor associated kinase 1 binding protein	4	1.0000	1.0000	1.0000	1.0000
+sp|Q92IT7|DDL_RICCN	D-alanine--D-alanine ligase	d alanine ligase	18	1.0000	1.0000	1.0000	1.0000
+sp|Q8RGV7|DER_FUSNN	GTPase Der	gtpase der	24	1.0000	1.0000	1.0000	1.0000
+sp|Q71VT6|SERC_LISMF	Phosphoserine aminotransferase	phosphoserine aminotransferase	22	1.0000	1.0000	1.0000	1.0000
+sp|Q9FLN4|RK27_ARATH	Large ribosomal subunit protein bL27c	large ribosomal subunit protein	24	0.8571	1.0000	0.7500	1.0000
+sp|Q96MC6|S71A1_HUMAN	Solute carrier family 71 member 1	tetracycline resistance protein class	10	0.0000	0.0000	0.0000	1.0000
+sp|C4XLK2|RS4_SOLM1	Small ribosomal subunit protein uS4	small ribosomal subunit protein us4	24	1.0000	1.0000	1.0000	1.0000
+sp|Q8DVZ3|TGT_STRMU	Queuine tRNA-ribosyltransferase	queuine trna ribosyltransferase	20	1.0000	1.0000	1.0000	1.0000
+sp|Q8TK00|CBIA_METAC	Cobyrinate a,c-diamide synthase	cobyrinate a c diamide synthase	24	1.0000	1.0000	1.0000	1.0000
+sp|P39071|DHBA_BACSU	2,3-dihydro-2,3-dihydroxybenzoate dehydrogenase	dehydrogenase reductase sdr family member	24	0.3333	0.3333	0.3333	1.0000
+sp|A0A2B4RP11|CGLR1_STYPI	Cyclic GMP-AMP synthase-like receptor 1	protein mab 2	19	0.0000	0.0000	0.0000	1.0000
+sp|Q81WM7|RS15_BACAN	Small ribosomal subunit protein uS15	small ribosomal subunit protein us15	11	1.0000	1.0000	1.0000	1.0000
+sp|Q0WW84|RB47B_ARATH	Polyadenylate-binding protein RBP47B	polyadenylate binding protein rbp	24	0.6667	0.6667	0.6667	1.0000
+sp|B9L006|DXR_THERP	1-deoxy-D-xylulose 5-phosphate reductoisomerase	1 deoxy d xylulose 5 phosphate reductoisomerase	24	1.0000	1.0000	1.0000	1.0000
+sp|Q4R4Q4|MSMO1_MACFA	Methylsterol monooxygenase 1	methylsterol monooxygenase	21	1.0000	1.0000	1.0000	1.0000
+sp|Q7UB34|ILVC_SHIFL	Ketol-acid reductoisomerase (NADP(+))		0	0.0000	0.0000	0.0000	0.0000
+sp|A1KUD0|IHFB_NEIMF	Integration host factor subunit beta	integration host factor subunit beta	21	1.0000	1.0000	1.0000	1.0000
+sp|Q6LA55|YF49_SCHPO	UPF0648 protein C3H5.09c	protein fmp mitochondrial	2	0.0000	0.0000	0.0000	0.0000
+sp|A5EWG6|SYC_DICNV	Cysteine--tRNA ligase	cysteine trna ligase	24	1.0000	1.0000	1.0000	1.0000
+sp|Q8P3K1|FUCM_XANCP	L-fucose mutarotase		0	0.0000	0.0000	0.0000	0.0000
+sp|Q1J1K4|RUVC_DEIGD	Crossover junction endodeoxyribonuclease RuvC	crossover junction endodeoxyribonuclease ruvc	23	1.0000	1.0000	1.0000	1.0000
+sp|B1WAS2|HUNK_XENTR	Hormonally up-regulated neu tumor-associated kinase homolog	serine threonine protein kinase mark	22	0.2000	0.2500	0.1667	1.0000
+sp|A8ADC6|NUDK_CITK8	GDP-mannose pyrophosphatase	gdp mannose pyrophosphatase	21	1.0000	1.0000	1.0000	1.0000
+sp|C3PLM6|TATA_RICAE	Sec-independent protein translocase protein TatA	sec independent protein translocase tata	13	1.0000	1.0000	1.0000	1.0000
+sp|Q6HK87|MTAD_BACHK	5-methylthioadenosine/S-adenosylhomocysteine deaminase	5 deaminase	12	0.4000	1.0000	0.2500	1.0000
+sp|Q3T4C0|COX2_ZANCU	Cytochrome c oxidase subunit 2	cytochrome c oxidase subunit	24	1.0000	1.0000	1.0000	1.0000
+sp|Q8YM70|SSRP_NOSS1	SsrA-binding protein	ssra binding protein	22	1.0000	1.0000	1.0000	1.0000
+sp|Q10024|DGK5_CAEEL	Putative diacylglycerol kinase K06A1.6	diacylglycerol kinase alpha	24	0.6667	0.6667	0.6667	0.8000
+sp|P10286|CALCA_CHICK	Calcitonin gene-related peptide 1	calcitonin gene peptide	23	1.0000	1.0000	1.0000	1.0000
+sp|Q5UP35|YL165_MIMIV	Putative F-box protein L165		4	0.0000	0.0000	0.0000	0.6667
+sp|P63486|ALLA_ECO57	Ureidoglycolate lyase		0	0.0000	0.0000	0.0000	0.0000
+sp|A9HY51|DCUP_BORPD	Uroporphyrinogen decarboxylase	uroporphyrinogen decarboxylase	24	1.0000	1.0000	1.0000	1.0000
+sp|P40652|MG43_TARMA	SRY-related protein MG43 (Fragment)	transcription factor sox	16	0.0000	0.0000	0.0000	0.5000
+sp|Q76LW2|H6ST2_CHICK	Heparan-sulfate 6-O-sulfotransferase 2	heparan sulfate 6 o sulfotransferase 1	12	1.0000	1.0000	1.0000	1.0000
+sp|B5BGY2|RS19_SALPK	Small ribosomal subunit protein uS19		0	0.0000	0.0000	0.0000	0.0000
+sp|Q7YQK9|TSN7_PONPY	Tetraspanin-7	cd81 antigen	19	0.0000	0.0000	0.0000	1.0000
+sp|Q8D8B2|TRPB_VIBVU	Tryptophan synthase beta chain	tryptophan synthase beta chain	14	1.0000	1.0000	1.0000	1.0000
+sp|A5UD83|LEUC_HAEIE	3-isopropylmalate dehydratase large subunit	3 isopropylmalate dehydratase large subunit	20	1.0000	1.0000	1.0000	1.0000
+sp|B8D827|RS13_BUCAT	Small ribosomal subunit protein uS13	small ribosomal subunit protein us13	22	1.0000	1.0000	1.0000	1.0000
+sp|A6UQY1|CDPAS_METVS	CDP-archaeol synthase	cdp archaeol synthase	24	1.0000	1.0000	1.0000	1.0000
+sp|Q12624|GUN3_MYCTR	Endoglucanase 3	endo beta glucanase a	24	0.0000	0.0000	0.0000	1.0000
+sp|Q9ZI38|RL6_AQUPY	Large ribosomal subunit protein uL6	large ribosomal subunit protein ul6	23	1.0000	1.0000	1.0000	1.0000
+sp|Q588Y6|5HT1B_FELCA	5-hydroxytryptamine receptor 1B	5 hydroxytryptamine receptor	13	0.8000	1.0000	0.6667	1.0000
+sp|Q6C2E2|RPC3_YARLI	DNA-directed RNA polymerase III subunit RPC3	dna directed rna polymerase iii subunit rpc	20	0.8571	0.8571	0.8571	1.0000
+sp|C3K1L8|NDK_PSEFS	Nucleoside diphosphate kinase	nucleoside diphosphate kinase	14	1.0000	1.0000	1.0000	1.0000
+sp|Q6CIY7|SYM1_KLULA	Protein SYM1	protein sym	10	0.0000	0.0000	0.0000	1.0000
+sp|Q44620|OMP2A_BRUAB	Porin Omp2a	porin omp2b	21	0.5000	0.5000	0.5000	1.0000
+sp|Q9EPH0|S26A5_RAT	Prestin	sulfate transporter	20	0.0000	0.0000	0.0000	1.0000
+sp|B4I7J9|TULP_DROSE	Protein king tubby	protein tubby	19	0.6667	1.0000	0.5000	1.0000
+sp|Q12438|GLRX6_YEAST	Monothiol glutaredoxin-6		2	0.0000	0.0000	0.0000	1.0000
+sp|B1XG19|IHFA_ECODH	Integration host factor subunit alpha		0	0.0000	0.0000	0.0000	0.0000
+sp|A6H098|PDXH_FLAPJ	Pyridoxine/pyridoxamine 5'-phosphate oxidase	pyridoxine pyridoxamine 5 phosphate oxidase	24	1.0000	1.0000	1.0000	1.0000
+sp|Q5GVR6|LIPB_XANOR	Octanoyltransferase	octanoyltransferase	21	1.0000	1.0000	1.0000	1.0000
+sp|Q6Z8C8|CDKF4_ORYSJ	Cyclin-dependent kinase F-4	cyclin dependent kinase 3	24	0.8571	1.0000	0.7500	1.0000
+sp|Q99318|YO318_YEAST	Putative uncharacterized protein YOR318C		0	0.0000	0.0000	0.0000	0.0000
+sp|C0QKQ4|CH10_DESAH	Co-chaperonin GroES	co chaperonin groes	24	1.0000	1.0000	1.0000	1.0000
+sp|Q96MI6|PPM1M_HUMAN	Protein phosphatase 1M	protein phosphatase 2c	24	0.5000	0.5000	0.5000	1.0000
+sp|A6MM86|CCSA_BUXMI	Cytochrome c biogenesis protein CcsA	cytochrome c biogenesis protein ccsa	24	1.0000	1.0000	1.0000	1.0000
+sp|A6ZPB3|CAF20_YEAS7	Cap-associated protein CAF20	cap associated protein caf	5	0.5000	0.5000	0.5000	1.0000
+sp|Q5UQN5|TR443_MIMIV	Thioredoxin domain-containing protein R443		0	0.0000	0.0000	0.0000	0.0000
+sp|P01282|VIP_HUMAN	VIP peptides	vip peptides	10	1.0000	1.0000	1.0000	1.0000
+sp|B5R3H6|YAEH_SALEP	UPF0325 protein YaeH		0	0.0000	0.0000	0.0000	0.0000
+sp|O21880|GP12_BPLSK	Chaperone protein gp12		0	0.0000	0.0000	0.0000	0.0000
+sp|Q8HXN7|CCNT1_PANTR	Cyclin-T1	cyclin t1 1	18	1.0000	1.0000	1.0000	1.0000
+sp|Q108U2|WNT2_LOXAF	Protein Wnt-2		0	0.0000	0.0000	0.0000	0.0000
+sp|B6TAX2|CSPLN_MAIZE	CASP-like protein 5B2	casp protein 5a1	21	0.5000	0.5000	0.5000	1.0000
+sp|P81713|IBB3_WHEAT	Bowman-Birk type trypsin inhibitor		0	0.0000	0.0000	0.0000	0.0000
+sp|B1JHS0|CLPX_YERPY	ATP-dependent Clp protease ATP-binding subunit ClpX		0	0.0000	0.0000	0.0000	0.0000
+sp|A7Z7B2|CLPX_BACVZ	ATP-dependent Clp protease ATP-binding subunit ClpX	atp dependent clp protease binding subunit clpx	21	1.0000	1.0000	1.0000	1.0000
+sp|A4T0F0|METK_POLAQ	S-adenosylmethionine synthase	s adenosylmethionine synthase	23	1.0000	1.0000	1.0000	1.0000
+sp|B8DDV6|RS16_LISMH	Small ribosomal subunit protein bS16	small ribosomal subunit protein bs16	19	1.0000	1.0000	1.0000	1.0000
+sp|P08982|ENVZ_SALTY	Sensor histidine kinase EnvZ	sensor histidine kinase cpxa	10	0.7500	0.7500	0.7500	0.7500
+sp|Q748D3|MRAY_GEOSL	Phospho-N-acetylmuramoyl-pentapeptide-transferase	phospho n acetylmuramoyl pentapeptide transferase	23	1.0000	1.0000	1.0000	1.0000
+sp|I1RF55|AURO_GIBZE	FAD-linked oxidoreductase aurO	fad linked oxidoreductase pgmh	14	0.7500	0.7500	0.7500	0.8571
+sp|P81582|CUPC3_CANPG	Cuticle protein CP1246	cuticle protein	1	0.6667	1.0000	0.5000	0.5000
+sp|P23071|RT65_MYXXA	Retron Mx65 reverse transcriptase	retron ec78 reverse transcriptase	4	0.7500	0.7500	0.7500	0.7500
+sp|Q8YCZ1|Y3386_BRUME	UPF0309 protein BMEII0386	upf protein	15	0.0000	0.0000	0.0000	0.5000
+sp|A6T242|PROA_JANMA	Gamma-glutamyl phosphate reductase	gamma glutamyl phosphate reductase	23	1.0000	1.0000	1.0000	1.0000
+sp|B4TE58|NADK_SALHS	NAD kinase		0	0.0000	0.0000	0.0000	0.0000
+sp|Q2SIN2|KDSB_HAHCH	3-deoxy-manno-octulosonate cytidylyltransferase	3 deoxy manno octulosonate cytidylyltransferase	24	1.0000	1.0000	1.0000	1.0000
+sp|Q4W9R0|PPTB_ASPFU	4'-phosphopantetheinyl transferase B, mitochondrial	holo acyl carrier protein synthase	12	0.0000	0.0000	0.0000	0.0000
+sp|Q4QQM5|MIGA1_MOUSE	Mitoguardin 1	mitoguardin	9	1.0000	1.0000	1.0000	1.0000
+sp|Q5PR98|NDRG2_DANRE	Protein NDRG2	protein ndrg	24	0.0000	0.0000	0.0000	1.0000
+sp|P49502|RR14_TRICV	Small ribosomal subunit protein uS14c	small ribosomal subunit protein	24	0.8571	1.0000	0.7500	1.0000
+sp|P50727|FER_BACSU	Ferredoxin	ferredoxin	3	1.0000	1.0000	1.0000	1.0000
+sp|P47087|PEX39_YEAST	Peroxisomal biogenesis factor 39		0	0.0000	0.0000	0.0000	0.0000
+sp|P45840|SYR_MYCLE	Arginine--tRNA ligase	arginine trna ligase	23	1.0000	1.0000	1.0000	1.0000
+sp|Q0VN49|PROA_ALCBS	Gamma-glutamyl phosphate reductase	gamma glutamyl phosphate reductase	24	1.0000	1.0000	1.0000	1.0000
+sp|Q8NNJ7|COBS_CORGL	Adenosylcobinamide-GDP ribazoletransferase	adenosylcobinamide gdp ribazoletransferase	2	1.0000	1.0000	1.0000	1.0000
+sp|Q7TPR4|ACTN1_MOUSE	Alpha-actinin-1	alpha actinin	19	1.0000	1.0000	1.0000	1.0000
+sp|B1AI95|SYS_UREP2	Serine--tRNA ligase	serine trna ligase	22	1.0000	1.0000	1.0000	1.0000
+sp|B7NEM8|DLGD_ECOLU	2,3-diketo-L-gulonate reductase		0	0.0000	0.0000	0.0000	0.0000
+sp|B2IW30|COFH_NOSP7	5-amino-6-(D-ribitylamino)uracil--L-tyrosine 4-hydroxyphenyl transferase	5 amino d ribitylamino uracil l tyrosine 4	24	0.8571	1.0000	0.7500	1.0000
+sp|P0ADW7|YHCC_ECO57	Uncharacterized protein YhcC	trna methylthio n 6 dimethylallyladenosine synthase	3	0.0000	0.0000	0.0000	0.0000
+sp|Q3Z5T6|LEU1_SHISS	2-isopropylmalate synthase		0	0.0000	0.0000	0.0000	0.0000
+sp|P06013|VSI0_TRYBB	Variant surface glycoprotein ILTAT 1.2 (Fragment)	variant surface glycoprotein iltat	1	1.0000	1.0000	1.0000	1.0000
+sp|Q59636|NDK_PSEAE	Nucleoside diphosphate kinase	nucleoside diphosphate kinase	20	1.0000	1.0000	1.0000	1.0000
+sp|O86464|FIXT_RHIME	Transcriptional regulator protein FixT		0	0.0000	0.0000	0.0000	0.0000
+sp|B5BJG9|RHAR_SALPK	HTH-type transcriptional activator RhaR	hth type transcriptional activator rhar	12	1.0000	1.0000	1.0000	1.0000
+sp|Q0K1W5|CLXL_CUPNH	2-carboxy-L-lyxonolactonase		0	0.0000	0.0000	0.0000	0.0000
+sp|C3MDF9|MOBA_SINFN	Molybdenum cofactor guanylyltransferase	molybdenum cofactor guanylyltransferase	22	1.0000	1.0000	1.0000	1.0000
+sp|B1MGE2|RL29_MYCA9	Large ribosomal subunit protein uL29	large ribosomal subunit protein ul29	24	1.0000	1.0000	1.0000	1.0000
+sp|Q45W86|OL112_ARAHY	Oleosin Ara h 11.0102	oleosin ara h	23	1.0000	1.0000	1.0000	1.0000
+sp|Q4VT31|GPA6_CAEBR	Guanine nucleotide-binding protein alpha-6 subunit	g protein alpha subunit	23	0.5000	0.6667	0.4000	0.8333
+sp|Q724L7|SP5G1_LISMF	Putative septation protein SpoVG 1		22	0.0000	0.0000	0.0000	1.0000
+sp|Q8ILR9|YPF17_PLAF7	Protein PF3D7_1417600		0	0.0000	0.0000	0.0000	0.0000
+sp|C0HKP2|PGLR4_XENRU	Peptide PGLa-R4	peptide pgla b2	1	0.6667	0.6667	0.6667	0.6667
+sp|A7H346|Y796_CAMJD	UPF0763 protein JJD26997_0796	upf protein	9	0.0000	0.0000	0.0000	0.5000
+sp|B1MX05|ACPS_LEUCK	Holo-[acyl-carrier-protein] synthase	holo acyl carrier protein synthase	24	0.6667	0.7500	0.6000	1.0000
+sp|Q85FY3|PETG_CYAM1	Cytochrome b6-f complex subunit 5	cytochrome b6 f complex subunit	24	1.0000	1.0000	1.0000	1.0000
+sp|C1A6H2|DNLJ_GEMAT	DNA ligase	dna ligase	24	1.0000	1.0000	1.0000	1.0000
+sp|Q5TM70|FLOT1_MACMU	Flotillin-1	flotillin protein	10	1.0000	1.0000	1.0000	1.0000
+sp|A8Y9H4|NDHK_LOLPR	NAD(P)H-quinone oxidoreductase subunit K, chloroplastic	nad p h quinone oxidoreductase subunit k chloroplastic	12	1.0000	1.0000	1.0000	1.0000
+sp|A8YUS2|EFTU_LACH4	Elongation factor Tu	elongation factor tu	19	1.0000	1.0000	1.0000	1.0000
+sp|Q8TD84|DSCL1_HUMAN	Cell adhesion molecule DSCAML1	cell adhesion molecule dscam	22	0.7500	0.7500	0.7500	0.7500
+sp|Q5PQT3|GLYAT_RAT	Glycine N-acyltransferase	glycine n acyltransferase protein	11	1.0000	1.0000	1.0000	1.0000
+sp|Q3KM82|NQRD_CHLTA	Na(+)-translocating NADH-quinone reductase subunit D	na translocating nadh quinone reductase subunit d	21	0.9333	1.0000	0.8750	1.0000
+sp|Q8RAD1|NUSB_CALS4	Transcription antitermination protein NusB	transcription antitermination protein nusb	24	1.0000	1.0000	1.0000	1.0000
+sp|Q9LHS8|LBD33_ARATH	LOB domain-containing protein 33	lob domain containing protein	24	1.0000	1.0000	1.0000	1.0000
+sp|A6T204|RECA_JANMA	Protein RecA	protein reca	22	1.0000	1.0000	1.0000	1.0000
+sp|A6X5I0|KDPC_BRUA4	Potassium-transporting ATPase KdpC subunit	potassium transporting atpase kdpc subunit	24	1.0000	1.0000	1.0000	1.0000
+sp|Q0G9G3|NDHH_LIRTU	NAD(P)H-quinone oxidoreductase subunit H, chloroplastic		0	0.0000	0.0000	0.0000	0.0000
+sp|Q9URW7|VPS17_SCHPO	Vacuolar protein sorting-associated protein 17	vacuolar protein sorting associated	1	1.0000	1.0000	1.0000	1.0000
+sp|A7MGA9|TYPH_CROS8	Thymidine phosphorylase	thymidine phosphorylase	24	1.0000	1.0000	1.0000	1.0000
+sp|C5MHJ2|MTNB_CANTT	Methylthioribulose-1-phosphate dehydratase	methylthioribulose phosphate dehydratase	23	1.0000	1.0000	1.0000	1.0000
+sp|O81919|CALR_BETVU	Calreticulin	calreticulin	24	1.0000	1.0000	1.0000	1.0000
+sp|B7GZ86|DCD_ACIB3	dCTP deaminase	dctp deaminase	18	1.0000	1.0000	1.0000	1.0000
+sp|Q8N1H7|S6OS1_HUMAN	Protein SIX6OS1	protein six6os1	1	1.0000	1.0000	1.0000	1.0000
+sp|Q94V92|NU2M_VARTI	NADH-ubiquinone oxidoreductase chain 2	nadh ubiquinone oxidoreductase chain	24	1.0000	1.0000	1.0000	1.0000
+sp|A1U4B2|BIOB_MARN8	Biotin synthase	biotin synthase	24	1.0000	1.0000	1.0000	1.0000
+sp|B4TGR5|AAS_SALHS	Bifunctional protein Aas		0	0.0000	0.0000	0.0000	0.0000
+sp|B2RME4|PYRF_PORG3	Orotidine 5'-phosphate decarboxylase	orotidine 5 phosphate decarboxylase	23	1.0000	1.0000	1.0000	1.0000
+sp|F9XMX6|FER4_ZYMTI	Enoyl-CoA isomerase/hydratase MYCGRDRAFT_76805	enoyl coa hydratase domain containing protein 2 mitochondrial	24	0.6667	0.7500	0.6000	0.8000
+sp|Q5TM83|NANOG_MUSMM	Homeobox protein NANOG	brain specific homeobox protein	23	0.4000	0.3333	0.5000	1.0000
+sp|Q5GSA3|GRPE_WOLTR	Protein GrpE	grpe protein	24	1.0000	1.0000	1.0000	1.0000
+sp|Q8VE97|SRSF4_MOUSE	Serine/arginine-rich splicing factor 4	serine arginine rich splicing factor	23	1.0000	1.0000	1.0000	1.0000
+sp|Q06245|SEC10_YEAST	Exocyst complex component SEC10	exocyst complex component	3	0.8571	1.0000	0.7500	0.8571
+sp|P07031|ACYP2_CHICK	Acylphosphatase-2	acylphosphatase	22	1.0000	1.0000	1.0000	1.0000
+sp|Q78T81|EEIG1_MOUSE	Early estrogen-induced gene 1 protein	eeig family member	3	0.0000	0.0000	0.0000	1.0000
+sp|O79549|COX2_LYCSM	Cytochrome c oxidase subunit 2	cytochrome c oxidase subunit	24	1.0000	1.0000	1.0000	1.0000
+sp|A3MUU3|GGGPS_PYRCJ	Geranylgeranylglyceryl phosphate synthase	geranylgeranylglyceryl phosphate synthase	24	1.0000	1.0000	1.0000	1.0000
+sp|A8PD13|YTM1_COPC7	Ribosome biogenesis protein YTM1	ribosome biogenesis protein ytm	24	0.6667	0.6667	0.6667	1.0000
+sp|Q98EV5|ATPD_RHILO	ATP synthase subunit delta	atp synthase subunit delta	24	1.0000	1.0000	1.0000	1.0000
+sp|B7IT27|RL29_BACC2	Large ribosomal subunit protein uL29	large ribosomal subunit protein ul29	13	1.0000	1.0000	1.0000	1.0000
+sp|O24653|GDI2_ARATH	Guanosine nucleotide diphosphate dissociation inhibitor 2	rab gdp dissociation inhibitor alpha	23	0.4000	0.4000	0.4000	0.9091
+sp|B1Z181|SELD_BURA4	Selenide, water dikinase	selenide water dikinase	21	1.0000	1.0000	1.0000	1.0000
+sp|P76503|FADI_ECOLI	3-ketoacyl-CoA thiolase FadI		0	0.0000	0.0000	0.0000	0.0000
+sp|P38772|BCD1_YEAST	Box C/D snoRNA protein 1		0	0.0000	0.0000	0.0000	0.0000
+sp|Q3ZWB4|PLSY1_DEHMC	Glycerol-3-phosphate acyltransferase 1	glycerol phosphate acyltransferase	24	1.0000	1.0000	1.0000	1.0000
+sp|B1LBJ6|RL21_THESQ	Large ribosomal subunit protein bL21	large ribosomal subunit protein bl21	22	1.0000	1.0000	1.0000	1.0000
+sp|Q2A784|AVLA1_WHEAT	Avenin-like a1	avenin	21	0.6667	1.0000	0.5000	0.5000
+sp|O46160|RL14_LUMRU	Large ribosomal subunit protein eL14	large ribosomal subunit protein	14	0.8571	1.0000	0.7500	1.0000
+sp|P59852|LAGD_LACLL	Lactococcin-G-processing and transport ATP-binding protein LagD	leukotoxin translocation atp binding protein lktb	24	0.3333	0.4000	0.2857	0.7692
+sp|P28360|MSX1_HUMAN	Homeobox protein MSX-1	homeobox protein	10	0.6667	1.0000	0.5000	1.0000
+sp|Q9PQF2|DNAK_UREPA	Chaperone protein DnaK	chaperone protein dnak	22	1.0000	1.0000	1.0000	1.0000
+sp|A8Y9C3|RK14_LOLPR	Large ribosomal subunit protein uL14c	large ribosomal subunit protein ul14c	12	1.0000	1.0000	1.0000	1.0000
+sp|B3QBX6|RS19_RHOPT	Small ribosomal subunit protein uS19	small ribosomal subunit protein us19	13	1.0000	1.0000	1.0000	1.0000
+sp|B2FI02|GLPK_STRMK	Glycerol kinase	glycerol kinase	23	1.0000	1.0000	1.0000	1.0000
+sp|Q71YA9|MGSA_LISMF	Methylglyoxal synthase	methylglyoxal synthase	19	1.0000	1.0000	1.0000	1.0000
+sp|Q02EG1|GSH1_PSEAB	Glutamate--cysteine ligase	glutamate cysteine ligase	21	1.0000	1.0000	1.0000	1.0000
+sp|Q7MNY3|HLDE_VIBVY	Bifunctional protein HldE	bifunctional protein hlde	23	1.0000	1.0000	1.0000	1.0000
+sp|A5U9U8|RS6_HAEIE	Small ribosomal subunit protein bS6	small ribosomal subunit protein bs6	19	1.0000	1.0000	1.0000	1.0000
+sp|B1LLL2|ARNE_ECOSM	Probable 4-amino-4-deoxy-L-arabinose-phosphoundecaprenol flippase subunit ArnE		0	0.0000	0.0000	0.0000	0.0000
+sp|Q2G1E1|HPTR_STAA8	Transcriptional regulatory protein HptR	transcriptional regulatory protein pdtar	16	0.6667	0.6667	0.6667	0.6667
+sp|A8GD09|PYRC_SERP5	Dihydroorotase	dihydroorotase	24	1.0000	1.0000	1.0000	1.0000
+sp|Q46IS5|RS5_PROMT	Small ribosomal subunit protein uS5	small ribosomal subunit protein us5	10	1.0000	1.0000	1.0000	1.0000
+sp|Q4WGB7|MSH3_ASPFU	DNA mismatch repair protein msh3	dna mismatch repair protein msh	22	0.7500	0.7500	0.7500	1.0000
+sp|P0A4V0|NEUA_STRA3	N-acylneuraminate cytidylyltransferase	3 deoxy manno octulosonate cytidylyltransferase	8	0.2857	0.2500	0.3333	1.0000
+sp|P39773|GPMI_BACSU	2,3-bisphosphoglycerate-independent phosphoglycerate mutase	2 3 bisphosphoglycerate independent phosphoglycerate mutase	23	1.0000	1.0000	1.0000	1.0000
+sp|Q55724|DUS1_SYNY3	Probable tRNA-dihydrouridine synthase 1	trna dihydrouridine synthase b	24	0.8571	0.7500	1.0000	1.0000
+sp|Q3AG04|RLMH_CARHZ	Ribosomal RNA large subunit methyltransferase H	ribosomal rna large subunit methyltransferase h	24	1.0000	1.0000	1.0000	1.0000
+sp|B2Y1W0|ATPH_WELMI	ATP synthase subunit c, chloroplastic		0	0.0000	0.0000	0.0000	0.0000
+sp|Q0HHA0|TIG_SHESM	Trigger factor	trigger factor	15	1.0000	1.0000	1.0000	1.0000
+sp|P0CC10|LRC4B_RAT	Leucine-rich repeat-containing protein 4B	leucine rich repeat and fibronectin type iii domain containing protein	17	0.6000	0.5000	0.7500	0.8571
+sp|Q61414|K1C15_MOUSE	Keratin, type I cytoskeletal 15	keratin type i cytoskeletal	23	1.0000	1.0000	1.0000	1.0000
+sp|Q7KWT1|T185L_DICDI	Transmembrane protein 185-like		0	0.0000	0.0000	0.0000	0.0000
+sp|Q19821|RHOM1_CAEEL	Rhomboid-related protein 1	inactive rhomboid protein	10	0.6667	0.5000	1.0000	1.0000
+sp|Q96S52|PIGS_HUMAN	GPI-anchor transamidase component PIGS	gpi transamidase component	1	0.7500	1.0000	0.6000	0.6667
+sp|P99121|MAP1_STAAN	Methionine aminopeptidase	methionine aminopeptidase	18	1.0000	1.0000	1.0000	1.0000
+sp|P18842|LSHB_CANLF	Lutropin subunit beta (Fragment)	choriogonadotropin subunit beta	18	0.6667	0.6667	0.6667	1.0000
+sp|Q5RFN0|ARL15_PONAB	ADP-ribosylation factor-like protein 15	adp ribosylation factor protein	17	1.0000	1.0000	1.0000	1.0000
+sp|A0A0B5ABE6|INS1A_CONQU	Con-Ins Q1	con ins	21	0.8000	1.0000	0.6667	0.6667
+sp|B9W9A9|RRT5_CANDC	Regulator of rDNA transcription protein 5	regulator of rdna transcription protein	12	1.0000	1.0000	1.0000	1.0000
+sp|Q8CXK7|PUR9_OCEIH	Bifunctional purine biosynthesis protein PurH	bifunctional purine biosynthesis protein purh	24	1.0000	1.0000	1.0000	1.0000
+sp|A6TAY4|NUDL_KLEP7	Uncharacterized Nudix hydrolase NudL		23	0.0000	0.0000	0.0000	1.0000
+sp|B1LD00|CMOB_ECOSM	tRNA U34 carboxymethyltransferase		0	0.0000	0.0000	0.0000	0.0000
+sp|Q0KCS9|NUOB_CUPNH	NADH-quinone oxidoreductase subunit B		0	0.0000	0.0000	0.0000	0.0000
+sp|Q8EQZ8|RIMM_OCEIH	Ribosome maturation factor RimM	ribosome maturation factor rimm	24	1.0000	1.0000	1.0000	1.0000
+sp|C0HKP5|XPFR1_XENRU	Xenoposin precursor fragment R1	prolevitide	1	0.0000	0.0000	0.0000	0.0000
+sp|A6W369|RS11_MARMS	Small ribosomal subunit protein uS11	small ribosomal subunit protein us11	24	1.0000	1.0000	1.0000	1.0000
+sp|Q9CR11|YETS4_MOUSE	YEATS domain-containing protein 4	protein af 9	16	0.0000	0.0000	0.0000	0.0000
+sp|P03237|PYHD_NPVBM	Polyhedrin	polyhedrin	22	1.0000	1.0000	1.0000	1.0000
+sp|B7NDZ4|AROK_ECOLU	Shikimate kinase 1		0	0.0000	0.0000	0.0000	0.0000
+sp|Q2GFN6|EFTU_EHRCR	Elongation factor Tu	elongation factor tu	21	1.0000	1.0000	1.0000	1.0000
+sp|Q9KKS5|NAGB_VIBCH	Glucosamine-6-phosphate deaminase	glucosamine phosphate deaminase	17	1.0000	1.0000	1.0000	1.0000
+sp|P35993|HOX7P_XENLA	Homeobox protein XHOX-7.1' (Fragment)	homeobox protein	24	0.6667	1.0000	0.5000	1.0000
+sp|Q6PFP6|NDOR1_DANRE	NADPH-dependent diflavin oxidoreductase 1	nadph	24	0.4000	1.0000	0.2500	1.0000
+sp|B8ZR41|ATPG_MYCLB	ATP synthase gamma chain	atp synthase gamma chain	23	1.0000	1.0000	1.0000	1.0000
+sp|B1JXC6|DUT_BURO0	Deoxyuridine 5'-triphosphate nucleotidohydrolase	deoxyuridine 5 triphosphate nucleotidohydrolase	15	1.0000	1.0000	1.0000	1.0000
+sp|E7M099|SLD7_YEASV	Mitochondrial morphogenesis protein SLD7	mitochondrial morphogenesis protein sld	6	0.6667	0.6667	0.6667	1.0000
+sp|Q88890|REN_TPCTV	Replication enhancer protein	replication enhancer protein	14	1.0000	1.0000	1.0000	1.0000
+sp|Q397E7|PPNP_BURL3	Pyrimidine/purine nucleoside phosphorylase	pyrimidine purine nucleoside phosphorylase	16	1.0000	1.0000	1.0000	1.0000
+sp|Q9FMT4|SNF12_ARATH	SWI/SNF complex component SNF12 homolog	swi snf matrix associated actin dependent regulator of chromatin subfamily d member	7	0.3077	0.2500	0.4000	1.0000
+sp|P32273|Y06M_BPT4	Uncharacterized 12.2 kDa protein in e-segB intergenic region		0	0.0000	0.0000	0.0000	0.0000
+sp|B8I5N8|EFTU_RUMCH	Elongation factor Tu		24	0.0000	0.0000	0.0000	1.0000
+sp|Q8HXD5|RN220_MACFA	E3 ubiquitin-protein ligase RNF220		0	0.0000	0.0000	0.0000	0.0000
+sp|Q8ZDX2|IHFA_YERPE	Integration host factor subunit alpha		0	0.0000	0.0000	0.0000	0.0000
+sp|A6QG83|MURD_STAAE	UDP-N-acetylmuramoylalanine--D-glutamate ligase	udp n acetylmuramoylalanine d glutamate ligase	10	1.0000	1.0000	1.0000	1.0000
+sp|Q9K623|BIOC_HALH5	Malonyl-[acyl-carrier protein] O-methyltransferase	malonyl acyl carrier protein o methyltransferase	24	0.7273	0.8000	0.6667	1.0000
+sp|B1LLT7|SMRB_ECOSM	Ribosome rescue factor SmrB		0	0.0000	0.0000	0.0000	0.0000
+sp|P0DSN1|3SAN_NAJNG	Naniproin	cytotoxin	23	0.0000	0.0000	0.0000	0.0000
+sp|Q9X7L3|Y2378_RHIME	Uncharacterized protein R02378		0	0.0000	0.0000	0.0000	0.0000
+sp|B1LTW1|YIDC_METRJ	Membrane protein insertase YidC	membrane protein insertase yidc	24	1.0000	1.0000	1.0000	1.0000
+sp|A6WR25|ISPF_SHEB8	2-C-methyl-D-erythritol 2,4-cyclodiphosphate synthase	2 c methyl d erythritol 4 cyclodiphosphate synthase	21	1.0000	1.0000	1.0000	1.0000
+sp|Q9K8J5|RL21_HALH5	Large ribosomal subunit protein bL21	large ribosomal subunit protein bl21	24	1.0000	1.0000	1.0000	1.0000
+sp|Q95Y12|SET23_CAEEL	Probable histone-lysine N-methyltransferase set-23	histone lysine n methyltransferase h3 specific suvh	24	0.6667	0.5714	0.8000	1.0000
+sp|A0JP85|CNOT1_XENTR	CCR4-NOT transcription complex subunit 1	ccr not transcription complex subunit	4	0.8000	0.8000	0.8000	1.0000
+sp|Q8N0Z8|PUSL1_HUMAN	tRNA pseudouridine synthase-like 1		24	0.0000	0.0000	0.0000	1.0000
+sp|Q5TM66|PPR18_MACMU	Phostensin	taperin	5	0.0000	0.0000	0.0000	1.0000
+sp|A0JNF3|F149B_BOVIN	Primary cilium assembly protein FAM149B1	primary cilium assembly protein fam149b1	6	1.0000	1.0000	1.0000	1.0000
+sp|Q9UYJ4|PFDB_PYRAB	Prefoldin subunit beta	prefoldin subunit beta	14	1.0000	1.0000	1.0000	1.0000
+sp|B2RYI0|WDR91_RAT	WD repeat-containing protein 91	wd repeat containing protein	5	1.0000	1.0000	1.0000	1.0000
+sp|Q9PJY3|PMPA_CHLMU	Probable outer membrane protein PmpA		2	0.0000	0.0000	0.0000	1.0000
+sp|P0C0X0|RS28B_YEAST	Small ribosomal subunit protein eS28B	small ribosomal subunit protein es28	18	0.7500	0.7500	0.7500	1.0000
+sp|Q64604|PTPRF_RAT	Receptor-type tyrosine-protein phosphatase F	receptor type tyrosine protein phosphatase s	21	0.8000	0.8000	0.8000	1.0000
+sp|A8GT56|RS14_RICRS	Small ribosomal subunit protein uS14	small ribosomal subunit protein us14	18	1.0000	1.0000	1.0000	1.0000
+sp|Q9I946|PDGFC_CHICK	Platelet-derived growth factor C		9	0.0000	0.0000	0.0000	1.0000
+sp|A0KEL1|FADB_AERHH	Fatty acid oxidation complex subunit alpha	fatty acid oxidation complex subunit alpha	23	1.0000	1.0000	1.0000	1.0000
+sp|Q9PJ98|ILVD_CAMJE	Dihydroxy-acid dehydratase	dihydroxy acid dehydratase	20	1.0000	1.0000	1.0000	1.0000
+sp|A9WA87|RUVA_CHLAA	Holliday junction branch migration complex subunit RuvA	holliday junction branch migration complex subunit ruva	23	1.0000	1.0000	1.0000	1.0000
+sp|Q1IX87|RL6_DEIGD	Large ribosomal subunit protein uL6	large ribosomal subunit protein ul6	24	1.0000	1.0000	1.0000	1.0000
+sp|B8DNB4|HIS4_NITV9	1-(5-phosphoribosyl)-5-[(5-phosphoribosylamino)methylideneamino] imidazole-4-carboxamide isomerase	1 5 phosphoribosyl phosphoribosylamino methylideneamino imidazole carboxamide isomerase	24	0.7692	0.8333	0.7143	1.0000
+sp|O57173|PG045_VACCA	Apoptosis regulator OPG045	apoptosis regulator opg	2	0.6667	0.6667	0.6667	1.0000
+sp|Q5FTY7|RS19_GLUOX	Small ribosomal subunit protein uS19	small ribosomal subunit protein us19	23	1.0000	1.0000	1.0000	1.0000
+sp|Q8NC26|ZN114_HUMAN	Zinc finger protein 114	zinc finger protein	24	1.0000	1.0000	1.0000	1.0000
+sp|Q8AVQ3|143BB_XENLA	14-3-3 protein beta/alpha-B	protein beta alpha	21	0.8000	1.0000	0.6667	1.0000
+sp|B2JLS3|PHNW_PARP8	2-aminoethylphosphonate--pyruvate transaminase	2 aminoethylphosphonate pyruvate transaminase	24	1.0000	1.0000	1.0000	1.0000
+sp|Q88936|ORFC_WDSV	Protein ORF-C		0	0.0000	0.0000	0.0000	0.0000
+sp|P02943|LAMB_ECOLI	Maltoporin		0	0.0000	0.0000	0.0000	0.0000
+sp|A4SHK8|SELO_AERS4	Protein nucleotidyltransferase YdiU	protein nucleotidyltransferase ydiu	24	1.0000	1.0000	1.0000	1.0000
+sp|Q6EYH5|PSBT_NELLU	Photosystem II reaction center protein T		0	0.0000	0.0000	0.0000	0.0000
+sp|B7VR52|TDH_VIBA3	L-threonine 3-dehydrogenase	l threonine 3 dehydrogenase	14	1.0000	1.0000	1.0000	1.0000
+sp|Q99MR6|SRRT_MOUSE	Serrate RNA effector molecule homolog		19	0.0000	0.0000	0.0000	1.0000
+sp|Q8RE26|SSB_FUSNN	Single-stranded DNA-binding protein	single stranded dna binding protein	19	1.0000	1.0000	1.0000	1.0000
+sp|B8FMM4|LEUC_DESAL	3-isopropylmalate dehydratase large subunit	3 isopropylmalate dehydratase large subunit	24	1.0000	1.0000	1.0000	1.0000
+sp|Q9ZE93|Y052_RICPR	Uncharacterized protein RP052		0	0.0000	0.0000	0.0000	0.0000
+sp|Q9BVK6|TMED9_HUMAN	Transmembrane emp24 domain-containing protein 9	transmembrane emp domain containing protein	21	0.5000	0.5000	0.5000	1.0000
+sp|A3NSN6|HEM3_BURP0	Porphobilinogen deaminase	porphobilinogen deaminase	16	1.0000	1.0000	1.0000	1.0000
+sp|Q9MDF2|CYB_OREGU	Cytochrome b	cytochrome b	2	1.0000	1.0000	1.0000	1.0000
+sp|Q92LB4|OBG_RHIME	GTPase Obg	gtpase obg	22	1.0000	1.0000	1.0000	1.0000
+sp|O86242|Y149A_HAEIN	Uncharacterized protein HI_1498.1		1	0.0000	0.0000	0.0000	0.0000
+sp|P59389|PYRR2_LACPL	Bifunctional protein PyrR 2	bifunctional protein pyrr	24	1.0000	1.0000	1.0000	1.0000
+sp|A0Q8F6|DCUP_FRATN	Uroporphyrinogen decarboxylase	uroporphyrinogen decarboxylase	17	1.0000	1.0000	1.0000	1.0000
+sp|B7J1U8|METK_BORBZ	S-adenosylmethionine synthase	s adenosylmethionine synthase	21	1.0000	1.0000	1.0000	1.0000
+sp|C5BPV5|PNP_TERTT	Polyribonucleotide nucleotidyltransferase	polyribonucleotide nucleotidyltransferase	24	1.0000	1.0000	1.0000	1.0000
+sp|A0A075B6K5|LV39_HUMAN	Immunoglobulin lambda variable 3-9	immunoglobulin lambda variable	24	1.0000	1.0000	1.0000	1.0000
+sp|P0CO41|JHD1_CRYD3	JmjC domain-containing histone demethylation protein 1	histone lysine demethylase	23	0.3333	0.3333	0.3333	1.0000
+sp|Q3J4D4|GCSP_CERS4	Glycine dehydrogenase (decarboxylating)	glycine dehydrogenase decarboxylating	21	1.0000	1.0000	1.0000	1.0000
+sp|Q5T2E6|ARMD3_HUMAN	Armadillo-like helical domain-containing protein 3	armadillo helical domain containing protein	1	1.0000	1.0000	1.0000	1.0000
+sp|P10929|BP11_BPT4	Baseplate wedge protein gp11		0	0.0000	0.0000	0.0000	0.0000
+sp|Q8C5T4|MORN3_MOUSE	MORN repeat-containing protein 3	morn repeat containing protein	4	1.0000	1.0000	1.0000	1.0000
+sp|P84465|TPAN1_PANIM	Tetrapandin-1		0	0.0000	0.0000	0.0000	0.0000
+sp|Q30US7|COBT_OLEA2	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase	nicotinate nucleotide dimethylbenzimidazole phosphoribosyltransferase	24	1.0000	1.0000	1.0000	1.0000
+sp|A8GC37|SYM_SERP5	Methionine--tRNA ligase	methionine trna ligase	23	1.0000	1.0000	1.0000	1.0000
+sp|Q7MPH4|RS8_VIBVY	Small ribosomal subunit protein uS8	small ribosomal subunit protein us8	15	1.0000	1.0000	1.0000	1.0000
+sp|P21216|IPYR2_ARATH	Soluble inorganic pyrophosphatase 2	inorganic pyrophosphatase	24	0.8000	1.0000	0.6667	1.0000
+sp|B1LAW7|RLMN_THESQ	Probable dual-specificity RNA methyltransferase RlmN		22	0.0000	0.0000	0.0000	1.0000
+sp|B8D8M0|UPPP_BUCA5	Undecaprenyl-diphosphatase	undecaprenyl diphosphatase	22	1.0000	1.0000	1.0000	1.0000
+sp|Q5WZI9|RS11_LEGPL	Small ribosomal subunit protein uS11	small ribosomal subunit protein us11	21	1.0000	1.0000	1.0000	1.0000
+sp|Q82H75|MOAC_STRAW	Cyclic pyranopterin monophosphate synthase	cyclic pyranopterin monophosphate synthase	24	1.0000	1.0000	1.0000	1.0000
+sp|Q7W1C6|GCST_BORPA	Aminomethyltransferase	aminomethyltransferase	22	1.0000	1.0000	1.0000	1.0000
+sp|C3LPP8|ACCA_VIBCM	Acetyl-coenzyme A carboxylase carboxyl transferase subunit alpha	acetyl coenzyme a carboxylase carboxyl transferase subunit alpha	22	1.0000	1.0000	1.0000	1.0000
+sp|Q29ST3|DRRA_LEGPN	Multifunctional virulence effector protein DrrA		0	0.0000	0.0000	0.0000	0.0000
+sp|Q6FQU6|SC132_CANGA	Protein transport protein SEC13-2	protein sec	24	0.0000	0.0000	0.0000	1.0000
+sp|A5ICS0|LOLA_LEGPC	Outer-membrane lipoprotein carrier protein	outer membrane lipoprotein carrier protein	22	1.0000	1.0000	1.0000	1.0000
+sp|Q5KXV3|HIS8_GEOKA	Histidinol-phosphate aminotransferase	histidinol phosphate aminotransferase	24	1.0000	1.0000	1.0000	1.0000
+sp|Q7TZB9|Y1934_MYCBO	Uncharacterized protein Mb1934c	macro domain containing protein 3	19	0.0000	0.0000	0.0000	0.0000
+sp|Q8VEA7|TCTA_MOUSE	T-cell leukemia translocation-altered gene protein homolog	t cell leukemia translocation altered gene protein	4	1.0000	1.0000	1.0000	1.0000
+sp|P07451|CAH3_HUMAN	Carbonic anhydrase 3	carbonic anhydrase	22	1.0000	1.0000	1.0000	1.0000
+sp|Q4ZQC6|MSRB_PSEU2	Peptide methionine sulfoxide reductase MsrB	peptide methionine sulfoxide reductase msrb	23	1.0000	1.0000	1.0000	1.0000
+sp|A0A1D8PJ25|ERG4_CANAL	Delta(24(24(1)))-sterol reductase	delta 24 1 sterol reductase	14	1.0000	1.0000	1.0000	1.0000
+sp|A5UU62|SYP_ROSS1	Proline--tRNA ligase	proline trna ligase	23	1.0000	1.0000	1.0000	1.0000
+sp|A7MFQ2|FLGI_CROS8	Flagellar P-ring protein	flagellar p ring protein	24	1.0000	1.0000	1.0000	1.0000
+sp|P37463|TCUB_SALTY	FADH2:quinone oxidoreductase TcuB	fadh quinone oxidoreductase tcub	2	0.7500	0.7500	0.7500	1.0000
+sp|B5BL91|YAEH_SALPK	UPF0325 protein YaeH		0	0.0000	0.0000	0.0000	0.0000
+sp|Q9XF37|PROF_APIGR	Profilin	profilin	23	1.0000	1.0000	1.0000	1.0000
+sp|A7Z7F5|SSPI_BACVZ	Small, acid-soluble spore protein I	small acid soluble spore protein i	20	1.0000	1.0000	1.0000	1.0000
+sp|P0C748|VP5_DXV96	Protein VP5		0	0.0000	0.0000	0.0000	0.0000
+sp|Q1I180|SCX1_TITDI	Toxin Td1	beta mammal insect toxin	23	0.3333	0.2500	0.5000	0.5000
+sp|Q9Z1D8|ZKSC5_MOUSE	Zinc finger protein with KRAB and SCAN domains 5	zinc finger and scan protein	24	0.6667	1.0000	0.5000	1.0000
+sp|Q3BQ83|SUCC_XANE5	Succinate--CoA ligase [ADP-forming] subunit beta	succinate coa ligase adp forming subunit beta	15	0.7143	0.7143	0.7143	1.0000
+sp|Q0SX17|GPMB_SHIF8	Probable phosphoglycerate mutase GpmB		0	0.0000	0.0000	0.0000	0.0000
+sp|P15348|TOP2_DROME	DNA topoisomerase 2	dna topoisomerase 2 alpha	24	0.8000	0.6667	1.0000	1.0000
+sp|B5Z716|SYE2_HELPG	Glutamate--tRNA ligase 2	glutamate trna ligase	18	1.0000	1.0000	1.0000	1.0000
+sp|F4HYV5|NAC26_ARATH	NAC domain-containing protein 26	nac domain containing protein	24	1.0000	1.0000	1.0000	1.0000
+sp|Q755C5|MRH4_EREGS	ATP-dependent RNA helicase MRH4, mitochondrial	atp dependent rna helicase mrh mitochondrial	24	0.8333	0.8333	0.8333	1.0000
+sp|Q70RW7|NU4LM_HYPAP	NADH-ubiquinone oxidoreductase chain 4L	nadh ubiquinone oxidoreductase chain 4l	19	1.0000	1.0000	1.0000	1.0000
+sp|A8LJ26|Y2788_DINSH	UPF0173 metal-dependent hydrolase Dshi_2788	upf metal dependent hydrolase	24	0.6667	0.7500	0.6000	0.8000
+sp|Q4QMR0|TSAC_HAEI8	Threonylcarbamoyl-AMP synthase	threonylcarbamoyl amp synthase	21	1.0000	1.0000	1.0000	1.0000
+sp|Q3JDR7|MINE_NITOC	Cell division topological specificity factor	cell division topological specificity factor	24	1.0000	1.0000	1.0000	1.0000
+sp|Q45UF6|NSP1N_ROTJ1	Non-structural protein 1		0	0.0000	0.0000	0.0000	0.0000
+sp|Q75LH6|SPL6_ORYSJ	Squamosa promoter-binding-like protein 6	squamosa promoter binding protein	24	1.0000	1.0000	1.0000	1.0000
+sp|Q6ZR85|CQ107_HUMAN	Uncharacterized protein C17orf107		0	0.0000	0.0000	0.0000	0.0000
+sp|B7UP63|OPGG_ECO27	Glucans biosynthesis protein G		0	0.0000	0.0000	0.0000	0.0000
+sp|Q87XJ9|METE_PSESM	5-methyltetrahydropteroyltriglutamate--homocysteine methyltransferase	5 methyltetrahydropteroyltriglutamate homocysteine methyltransferase	24	1.0000	1.0000	1.0000	1.0000
+sp|B0Y4X9|NPIIB_ASPFC	Neutral protease 2 homolog AFUB_070680	neutral protease	22	0.8000	1.0000	0.6667	1.0000
+sp|Q7ZVJ6|QTRT2_DANRE	Queuine tRNA-ribosyltransferase accessory subunit 2	queuine trna ribosyltransferase accessory subunit	24	1.0000	1.0000	1.0000	1.0000
+sp|C1ASP6|PSA_RHOOB	Proteasome subunit alpha	proteasome subunit alpha	22	1.0000	1.0000	1.0000	1.0000
+sp|P41998|YKC7_CAEEL	Uncharacterized protein B0280.7		0	0.0000	0.0000	0.0000	0.0000
+sp|Q8R553|CSTN3_RAT	Calsyntenin-3	calsyntenin	10	1.0000	1.0000	1.0000	1.0000
+sp|Q11095|FRPR1_CAEEL	Probable G protein-coupled receptor frpr-1	fmrfamide receptor	1	0.3333	0.5000	0.2500	0.3333
+sp|Q2JT08|GLGB_SYNJA	1,4-alpha-glucan branching enzyme GlgB	1 4 alpha glucan branching enzyme glgb	23	1.0000	1.0000	1.0000	1.0000
+sp|A2R3N6|MDM10_ASPNC	Mitochondrial distribution and morphology protein 10	mitochondrial distribution and morphology protein	24	1.0000	1.0000	1.0000	1.0000
+sp|B1LJ30|RLMI_ECOSM	Ribosomal RNA large subunit methyltransferase I		0	0.0000	0.0000	0.0000	0.0000
+sp|A1SBT8|GLMU_SHEAM	Bifunctional protein GlmU	bifunctional protein glmu	24	1.0000	1.0000	1.0000	1.0000
+sp|B8CM41|LEUC_SHEPW	3-isopropylmalate dehydratase large subunit	3 isopropylmalate dehydratase large subunit	21	1.0000	1.0000	1.0000	1.0000
+sp|A0A0E0RQ52|CHS4_GIBZE	Chitin synthase 4	chitin synthase csmb	24	0.8000	0.6667	1.0000	1.0000
+sp|Q6DAE6|RS9_PECAS	Small ribosomal subunit protein uS9		0	0.0000	0.0000	0.0000	0.0000
+sp|Q3KM16|RS21_CHLTA	Small ribosomal subunit protein bS21	small ribosomal subunit protein	19	0.8571	1.0000	0.7500	1.0000
+sp|B5XZE1|PXPA_KLEV3	5-oxoprolinase subunit A	5 oxoprolinase subunit a	24	1.0000	1.0000	1.0000	1.0000
+sp|O68561|YOM2_PSEAE	UPF0125 protein PA4766	protein rnfh	22	0.0000	0.0000	0.0000	0.5000
+sp|Q00403|TF2B_HUMAN	Transcription initiation factor IIB	transcription initiation factor iib	18	1.0000	1.0000	1.0000	1.0000
+sp|Q81JA5|RSMA_BACCR	Ribosomal RNA small subunit methyltransferase A	ribosomal rna small subunit methyltransferase a	9	1.0000	1.0000	1.0000	1.0000
+sp|P30718|CH60_PSEAE	Chaperonin GroEL	chaperonin groel	12	1.0000	1.0000	1.0000	1.0000
+sp|Q3UM83|KLRG2_MOUSE	Killer cell lectin-like receptor subfamily G member 2	oxidized low density lipoprotein receptor	3	0.2000	0.2000	0.2000	1.0000
+sp|Q0T624|RUTC_SHIF8	3-aminoacrylate deaminase RutC		0	0.0000	0.0000	0.0000	0.0000
+sp|P0DF23|RNZ_STRPQ	Ribonuclease Z	ribonuclease z	13	1.0000	1.0000	1.0000	1.0000
+sp|P0DUY1|APOC2_MYOGA	Apolipoprotein C-II	apolipoprotein c ii	20	1.0000	1.0000	1.0000	1.0000
+sp|A6U850|RL7_SINMW	Large ribosomal subunit protein bL12	large ribosomal subunit protein bl12	15	1.0000	1.0000	1.0000	1.0000
+sp|P33788|TRAM8_ECOLX	Relaxosome protein TraM	relaxosome protein tram	5	1.0000	1.0000	1.0000	1.0000
+sp|Q9CN12|ACCD_PASMU	Acetyl-coenzyme A carboxylase carboxyl transferase subunit beta	acetyl coenzyme a carboxylase carboxyl transferase subunit beta	24	1.0000	1.0000	1.0000	1.0000
+sp|Q82K95|RIMO_STRAW	Ribosomal protein uS12 methylthiotransferase RimO	ribosomal protein us12 methylthiotransferase rimo	24	1.0000	1.0000	1.0000	1.0000
+sp|B8G1J0|PEPT_DESHD	Peptidase T	peptidase t	23	1.0000	1.0000	1.0000	1.0000
+sp|P68610|RP19_VACCC	DNA-directed RNA polymerase 19 kDa subunit	dna directed rna polymerase subunit	1	0.9091	1.0000	0.8333	1.0000
+sp|Q36665|RT12_PINSY	Small ribosomal subunit protein uS12m	small ribosomal subunit protein	20	0.8571	1.0000	0.7500	1.0000
+sp|P0DSH5|YICU_ECOLI	Protein YicU		0	0.0000	0.0000	0.0000	0.0000
+sp|P94577|YWOG_BACSU	Uncharacterized MFS-type transporter YwoG	multidrug resistance protein	1	0.0000	0.0000	0.0000	0.0000
+sp|A8GB20|LPTE_SERP5	LPS-assembly lipoprotein LptE	lps assembly lipoprotein lpte	24	1.0000	1.0000	1.0000	1.0000
+sp|P83560|TXMG4_GIGGI	Delta-hexatoxin-Mg1a	delta hexatoxin	5	0.8000	1.0000	0.6667	0.6667
+sp|P0CAW0|LON_CAUVC	Lon protease	lon protease	23	1.0000	1.0000	1.0000	1.0000
+sp|Q48709|NRDI_LACLM	Protein NrdI	protein nrdi	14	1.0000	1.0000	1.0000	1.0000
+sp|Q68F00|SMI7B_XENLA	Small integral membrane protein 7-B	protein	7	0.0000	0.0000	0.0000	0.8571
+sp|Q2KIS9|TSN8_BOVIN	Tetraspanin-8	cd81 antigen	24	0.0000	0.0000	0.0000	1.0000
+sp|A0A455R614|ASCR_ACREG	Ascofuranone/ascochlorin biosynthesis clusters transcription regulator		0	0.0000	0.0000	0.0000	0.0000
+sp|Q70IB1|RNS10_SHEEP	Inactive ribonuclease-like protein 10	inactive ribonuclease protein	5	1.0000	1.0000	1.0000	1.0000
+sp|Q65S95|QUEA_MANSM	S-adenosylmethionine:tRNA ribosyltransferase-isomerase	s adenosylmethionine trna ribosyltransferase isomerase	24	1.0000	1.0000	1.0000	1.0000
+sp|B2S0J0|RS17_BORHD	Small ribosomal subunit protein uS17	small ribosomal subunit protein us17	21	1.0000	1.0000	1.0000	1.0000
+sp|Q6GKT9|GYRA_STAAR	DNA gyrase subunit A	dna gyrase subunit a	16	1.0000	1.0000	1.0000	1.0000
+sp|C3MQY1|THI4_SACI2	Thiamine thiazole synthase	thiamine thiazole synthase	18	1.0000	1.0000	1.0000	1.0000
+sp|A6TAW6|FADR_KLEP7	Fatty acid metabolism regulator protein		0	0.0000	0.0000	0.0000	0.0000
+sp|B5R8Z0|YCGN_SALG2	UPF0260 protein YcgN		0	0.0000	0.0000	0.0000	0.0000
+sp|B5XKU3|AROD_STRPZ	3-dehydroquinate dehydratase	3 dehydroquinate dehydratase	13	1.0000	1.0000	1.0000	1.0000
+sp|Q8KTH8|RPOC_XANOR	DNA-directed RNA polymerase subunit beta'	dna directed rna polymerase subunit beta	13	1.0000	1.0000	1.0000	1.0000
+sp|A9NBH0|AROE_COXBR	Shikimate dehydrogenase (NADP(+))	shikimate dehydrogenase nadp	20	0.8571	1.0000	0.7500	1.0000
+sp|O78784|CYB_CAPSI	Cytochrome b		0	0.0000	0.0000	0.0000	0.0000
+sp|B0BYC1|SECA_RICRO	Protein translocase subunit SecA	protein translocase subunit seca	14	1.0000	1.0000	1.0000	1.0000
+sp|Q92SH5|FMT_RHIME	Methionyl-tRNA formyltransferase	methionyl trna formyltransferase	24	1.0000	1.0000	1.0000	1.0000
+sp|B8H6D3|TAL_CAUVN	Transaldolase	transaldolase	22	1.0000	1.0000	1.0000	1.0000
+sp|A5ISD7|HSLV_STAA9	ATP-dependent protease subunit HslV	atp dependent protease subunit hslv	8	1.0000	1.0000	1.0000	1.0000
+sp|J7MDG6|CAHS2_RAMVA	Cytosolic-abundant heat soluble protein 2	cytosolic abundant heat soluble protein	6	1.0000	1.0000	1.0000	1.0000
+sp|C4ZZ96|NADE_ECOBW	NH(3)-dependent NAD(+) synthetase		0	0.0000	0.0000	0.0000	0.0000
+sp|B2TIJ0|RL6_CLOBB	Large ribosomal subunit protein uL6	large ribosomal subunit protein ul6	22	1.0000	1.0000	1.0000	1.0000
+sp|Q8E2G1|PUR5_STRA5	Phosphoribosylformylglycinamidine cyclo-ligase		0	0.0000	0.0000	0.0000	0.0000
+sp|C0HK21|LEC3B_HALCE	Halilectin 3, beta chain		0	0.0000	0.0000	0.0000	0.0000
+sp|Q2G3C3|SYL_NOVAD	Leucine--tRNA ligase	leucine trna ligase	24	1.0000	1.0000	1.0000	1.0000
+sp|Q2NI86|PUR2_METST	Phosphoribosylamine--glycine ligase	phosphoribosylamine glycine ligase	24	1.0000	1.0000	1.0000	1.0000
+sp|P0C6X5|R1AB_CVHNL	Replicase polyprotein 1ab	replicase polyprotein	23	0.8000	1.0000	0.6667	1.0000
+sp|B1VEX0|RL6_CORU7	Large ribosomal subunit protein uL6	large ribosomal subunit protein ul6	24	1.0000	1.0000	1.0000	1.0000
+sp|B1VFZ0|NUCS_CORU7	Endonuclease NucS	endonuclease nucs	24	1.0000	1.0000	1.0000	1.0000
+sp|A9L3H7|RUVB_SHEB9	Holliday junction branch migration complex subunit RuvB	holliday junction branch migration complex subunit ruvb	14	1.0000	1.0000	1.0000	1.0000
+sp|O36020|MU126_SCHPO	Meiotically up-regulated gene 126 protein		0	0.0000	0.0000	0.0000	0.0000
+sp|Q6GPF3|CUL3B_XENLA	Cullin-3-B	cullin	19	0.6667	1.0000	0.5000	0.6667
+sp|B2TPC0|TIG_CLOBB	Trigger factor	trigger factor	23	1.0000	1.0000	1.0000	1.0000
+sp|P68292|APOA1_MACFA	Apolipoprotein A-I	apolipoprotein a i	17	1.0000	1.0000	1.0000	1.0000
+sp|P0AF42|YIJD_ECO57	Inner membrane protein YijD		0	0.0000	0.0000	0.0000	0.0000
+sp|Q64FN9|CAPSD_WCCVB	Capsid protein		0	0.0000	0.0000	0.0000	0.0000
+sp|B7IWM5|RIBBA_BACC2	Riboflavin biosynthesis protein RibBA	riboflavin biosynthesis protein ribba	9	1.0000	1.0000	1.0000	1.0000
+sp|O32259|LUTC_BACSU	Lactate utilization protein C	lactate utilization protein c	24	1.0000	1.0000	1.0000	1.0000
+sp|Q87TY7|CLSA_PSESM	Cardiolipin synthase A	cardiolipin synthase	23	0.8000	1.0000	0.6667	1.0000
+sp|B5EGQ4|AZOR_CITBB	FMN-dependent NADH:quinone oxidoreductase	fmn dependent nadh quinone oxidoreductase	24	1.0000	1.0000	1.0000	1.0000
+sp|O94823|AT10B_HUMAN	Phospholipid-transporting ATPase VB	phospholipid transporting atpase ic	24	0.7500	0.7500	0.7500	1.0000
+sp|Q6IN84|MRM1_HUMAN	rRNA methyltransferase 1, mitochondrial	rrna methyltransferase 1	24	0.8000	1.0000	0.6667	1.0000
+sp|P17325|JUN_RAT	Transcription factor Jun	transcription factor	16	0.8000	1.0000	0.6667	1.0000
+sp|Q0IAT7|APT_SYNS3	Adenine phosphoribosyltransferase	adenine phosphoribosyltransferase	24	1.0000	1.0000	1.0000	1.0000
+sp|A5G0T8|GLMU_ACICJ	Bifunctional protein GlmU	bifunctional protein glmu	24	1.0000	1.0000	1.0000	1.0000
+sp|C4JHS3|MIC60_UNCRE	MICOS complex subunit MIC60	micos complex subunit mic	24	0.7500	0.7500	0.7500	1.0000
+sp|Q30PN6|FABH_SULDN	Beta-ketoacyl-[acyl-carrier-protein] synthase III	beta ketoacyl acyl carrier protein synthase iii	24	0.7692	0.8333	0.7143	1.0000
+sp|Q2TBU2|TMX2_BOVIN	Thioredoxin-related transmembrane protein 2	thioredoxin transmembrane protein 2	5	1.0000	1.0000	1.0000	1.0000
+sp|A0Q0R9|EFTS_CLONN	Elongation factor Ts	elongation factor ts	24	1.0000	1.0000	1.0000	1.0000
+sp|A9V790|LIS1_MONBE	Lissencephaly-1 homolog	platelet activating factor acetylhydrolase ib subunit	24	0.0000	0.0000	0.0000	1.0000
+sp|Q8RXZ9|TDPC1_ARATH	Mitochondrial thiamine diphosphate carrier 1	mitochondrial thiamine pyrophosphate carrier	24	0.7500	0.7500	0.7500	1.0000
+sp|C4ZVV8|MURR_ECOBW	HTH-type transcriptional regulator MurR	hth type transcriptional regulator murr	1	1.0000	1.0000	1.0000	1.0000
+sp|Q6MDF9|RL28_PARUW	Large ribosomal subunit protein bL28	large ribosomal subunit protein bl28	24	1.0000	1.0000	1.0000	1.0000
+sp|O05690|HBOH1_RALPI	D-(-)-3-hydroxybutyrate oligomer hydrolase	d 3 hydroxybutyrate oligomer hydrolase	24	1.0000	1.0000	1.0000	1.0000
+sp|A6W7W5|EFTS_KINRD	Elongation factor Ts	elongation factor ts	24	1.0000	1.0000	1.0000	1.0000
+sp|Q7NSG1|GUAA_CHRVO	GMP synthase [glutamine-hydrolyzing]	gmp synthase glutamine hydrolyzing	24	0.5000	0.5000	0.5000	1.0000
+sp|P22338|POLG_LIV	Genome polyprotein	genome polyprotein	21	1.0000	1.0000	1.0000	1.0000
+sp|Q9D9D8|DUS21_MOUSE	Dual specificity phosphatase 21	dual specificity protein phosphatase 1	24	1.0000	1.0000	1.0000	1.0000
+sp|Q57AM9|AROB_BRUAB	3-dehydroquinate synthase	3 dehydroquinate synthase	17	1.0000	1.0000	1.0000	1.0000
+sp|P23757|POXM_DROME	Paired box pox-meso protein	paired box protein	24	0.6667	1.0000	0.5000	0.6667
+sp|P48959|RL35_SYNY3	Large ribosomal subunit protein bL35	large ribosomal subunit protein bl35	24	1.0000	1.0000	1.0000	1.0000
+sp|A6YGA2|RR4_PLETE	Small ribosomal subunit protein uS4c	small ribosomal subunit protein	24	0.8571	1.0000	0.7500	1.0000
+sp|O43736|ITM2A_HUMAN	Integral membrane protein 2A	integral membrane protein	16	0.8000	1.0000	0.6667	0.6667
+sp|B1XKB3|COXX_PICP2	Protoheme IX farnesyltransferase	protoheme ix farnesyltransferase	24	1.0000	1.0000	1.0000	1.0000
+sp|A4W4N0|MNMG_STRS2	tRNA uridine 5-carboxymethylaminomethyl modification enzyme MnmG	trna uridine 5 carboxymethylaminomethyl modification enzyme mnmg	23	1.0000	1.0000	1.0000	1.0000
+sp|Q6NCY3|DNAJ_RHOPA	Chaperone protein DnaJ	chaperone protein dnaj	21	1.0000	1.0000	1.0000	1.0000
+sp|Q9UHJ9|PGAP2_HUMAN	Acyltransferase PGAP2	post gpi attachment	7	0.0000	0.0000	0.0000	1.0000
+sp|Q6P257|ERD22_XENTR	ER lumen protein-retaining receptor 2	er lumen protein retaining receptor 1	17	1.0000	1.0000	1.0000	1.0000
+sp|Q6MG49|BAG6_RAT	Large proline-rich protein BAG6	large proline rich protein bag	8	0.7500	0.7500	0.7500	1.0000
+sp|Q5JGK6|RF1_THEKO	Peptide chain release factor subunit 1	peptide chain release factor subunit	23	1.0000	1.0000	1.0000	1.0000
+sp|Q8X7W8|YBIX_ECO57	PKHD-type hydroxylase YbiX		0	0.0000	0.0000	0.0000	0.0000
+sp|Q0BL01|SECA_FRATO	Protein translocase subunit SecA	protein translocase subunit seca	17	1.0000	1.0000	1.0000	1.0000
+sp|A6QJ89|RL2_STAAE	Large ribosomal subunit protein uL2	large ribosomal subunit protein ul2	7	1.0000	1.0000	1.0000	1.0000
+sp|Q3SX64|CMA1D_HUMAN	Protein CIMAP1D	ciliary microtubule associated protein	3	0.0000	0.0000	0.0000	1.0000
+sp|O96900|VSP1_SCOSU	Serine protease SSP1 (Fragment)	mannan binding lectin serine protease	24	0.5000	0.4000	0.6667	0.8000
+sp|Q9WXX0|RBSA1_THEMA	Ribose import ATP-binding protein RbsA 1	ribose import atp binding protein	24	0.8889	1.0000	0.8000	1.0000
+sp|A0A0D1DT68|AHD1_MYCMD	Fatty acid hydroxylase ahd1	methylsterol monooxygenase	14	0.0000	0.0000	0.0000	0.8571
+sp|B1IV86|RUTB_ECOLC	Ureidoacrylate amidohydrolase RutB		0	0.0000	0.0000	0.0000	0.0000
+sp|Q55EY8|UBE2W_DICDI	Probable ubiquitin-conjugating enzyme E2 W	ubiquitin conjugating enzyme e2	24	0.8889	1.0000	0.8000	1.0000
+sp|A0A219YHC2|DPOL2_BPK52	Depolymerase 2, capsule K5-specific	depolymerase 1 capsule specific	3	0.8571	1.0000	0.7500	0.7500
+sp|Q98SJ5|SIM1A_DANRE	Single-minded homolog 1-A	hypoxia inducible factor 1 alpha	24	0.0000	0.0000	0.0000	0.8000
+sp|B2TYM8|RL19_SHIB3	Large ribosomal subunit protein bL19		0	0.0000	0.0000	0.0000	0.0000
+sp|B2TQ95|SYY_CLOBB	Tyrosine--tRNA ligase	tyrosine trna ligase	23	1.0000	1.0000	1.0000	1.0000
+sp|P0A591|GLN1B_MYCBO	Glutamine synthetase	glutamine synthetase	22	1.0000	1.0000	1.0000	1.0000
+sp|Q5ZJY5|SMC5_CHICK	Structural maintenance of chromosomes protein 5	structural maintenance of chromosomes protein	16	1.0000	1.0000	1.0000	1.0000
+sp|A4TKK4|HIS8_YERPP	Histidinol-phosphate aminotransferase	histidinol phosphate aminotransferase	16	1.0000	1.0000	1.0000	1.0000
+sp|Q577X5|Y2948_BRUAB	Putative binding protein BruAb2_0648	oligopeptide binding protein	2	0.5000	0.5000	0.5000	0.4000
+sp|Q5KJ55|NNRE_CRYD1	NAD(P)H-hydrate epimerase	nad p h hydrate epimerase	24	1.0000	1.0000	1.0000	1.0000
+sp|B7ULJ3|YICR_ECO27	UPF0758 protein YicR		0	0.0000	0.0000	0.0000	0.0000
+sp|A7MS76|TRUA_VIBC1	tRNA pseudouridine synthase A	trna pseudouridine synthase a	22	1.0000	1.0000	1.0000	1.0000
+sp|Q9RTU4|TDH_DEIRA	L-threonine 3-dehydrogenase	l threonine 3 dehydrogenase	24	1.0000	1.0000	1.0000	1.0000
+sp|Q5H054|SMC_XANOR	Chromosome partition protein Smc	chromosome partition protein smc	24	1.0000	1.0000	1.0000	1.0000
+sp|J9VKM7|NIC1_CRYN9	High-affinity nickel transport protein	high affinity nickel transport protein nixa	8	0.8889	0.8000	1.0000	1.0000
+sp|A1E9V1|PSBT_SORBI	Photosystem II reaction center protein T		0	0.0000	0.0000	0.0000	0.0000
+sp|P29677|MPPA_SOLTU	Mitochondrial-processing peptidase subunit alpha	mitochondrial processing peptidase subunit alpha	20	1.0000	1.0000	1.0000	1.0000
+sp|Q83JX9|CYSC_SHIFL	Adenylyl-sulfate kinase		0	0.0000	0.0000	0.0000	0.0000
+sp|B9LGT9|NUOB1_CHLSY	NADH-quinone oxidoreductase subunit B 1		22	0.0000	0.0000	0.0000	1.0000
+sp|B7J7S6|SYFA_ACIF2	Phenylalanine--tRNA ligase alpha subunit	phenylalanine trna ligase alpha subunit	23	1.0000	1.0000	1.0000	1.0000
+sp|A7I9D1|MOAC_METB6	Probable cyclic pyranopterin monophosphate synthase	cyclic pyranopterin monophosphate synthase	24	1.0000	1.0000	1.0000	1.0000
+sp|C8Z779|TDA2_YEAS8	Topoisomerase I damage affected protein 2	topoisomerase i damage affected protein	3	1.0000	1.0000	1.0000	1.0000
+sp|A7Z0Q3|RL6_BACVZ	Large ribosomal subunit protein uL6	large ribosomal subunit protein ul6	22	1.0000	1.0000	1.0000	1.0000
+sp|C1F844|QUEC_ACIC5	7-cyano-7-deazaguanine synthase	7 cyano deazaguanine synthase	24	1.0000	1.0000	1.0000	1.0000
+sp|P50473|ARS_STRPU	Arylsulfatase	arylsulfatase g	24	0.6667	0.5000	1.0000	1.0000
+sp|Q6HI21|UPPP4_BACHK	Undecaprenyl-diphosphatase 4	undecaprenyl diphosphatase	20	1.0000	1.0000	1.0000	1.0000
+sp|P45596|PTHP_STRMU	Phosphocarrier protein HPr	phosphocarrier protein hpr	21	1.0000	1.0000	1.0000	1.0000
+sp|Q93TV7|HSP15_LEPIN	Probable 15 kDa heat shock protein	small heat shock protein	3	0.6667	0.6667	0.6667	0.5714
+sp|P84063|TX1B_PHOKE	U5-ctenitoxin-Pk1b (Fragment)	u5 ctenitoxin pk1a	1	0.6667	0.6667	0.6667	0.6667
+sp|B2SC25|LEPA_BRUA1	Elongation factor 4	elongation factor	15	1.0000	1.0000	1.0000	1.0000
+sp|B2Y1Z3|RK36_WELMI	Large ribosomal subunit protein bL36c	large ribosomal subunit protein	24	0.8571	1.0000	0.7500	1.0000
+sp|P12882|MYH1_HUMAN	Myosin-1	myosin	2	1.0000	1.0000	1.0000	1.0000
+sp|P28388|RBL_CALPL	Ribulose bisphosphate carboxylase large chain (Fragment)		0	0.0000	0.0000	0.0000	0.0000
+sp|Q3J830|NUOC_NITOC	NADH-quinone oxidoreductase subunit C	nadh quinone oxidoreductase subunit c	24	1.0000	1.0000	1.0000	1.0000
+sp|P05513|NU1M_PARTE	NADH-ubiquinone oxidoreductase chain 1	nadh quinone oxidoreductase	24	0.5714	0.6667	0.5000	1.0000
+sp|Q7Z695|ADCK2_HUMAN	Uncharacterized aarF domain-containing protein kinase 2	abc family protein	24	0.0000	0.0000	0.0000	1.0000
+sp|A6WLX6|Y1670_SHEB8	Methyltransferase activator Trm112 homolog	methyltransferase activator trm	15	0.6667	0.6667	0.6667	1.0000
+sp|Q5HMF5|ILVA_STAEQ	L-threonine dehydratase biosynthetic IlvA	l threonine dehydratase	23	0.7500	1.0000	0.6000	1.0000
+sp|P25400|CYC_CANGA	Cytochrome c		23	0.0000	0.0000	0.0000	1.0000
+sp|A8G6A1|MNMA_PROM2	tRNA-specific 2-thiouridylase MnmA	trna specific 2 thiouridylase mnma	21	1.0000	1.0000	1.0000	1.0000
+sp|A3Q986|RS19_SHELP	Small ribosomal subunit protein uS19		0	0.0000	0.0000	0.0000	0.0000
+sp|Q98GV5|TYPH_RHILO	Thymidine phosphorylase	thymidine phosphorylase	24	1.0000	1.0000	1.0000	1.0000
+sp|Q6CA06|MMM12_YARLI	Maintenance of mitochondrial morphology protein 1-2	maintenance of mitochondrial morphology protein	24	1.0000	1.0000	1.0000	1.0000
+sp|B1J4W2|TPMT_PSEPW	Thiopurine S-methyltransferase	thiopurine s methyltransferase	24	1.0000	1.0000	1.0000	1.0000
+sp|A6TGM1|UBID_KLEP7	3-octaprenyl-4-hydroxybenzoate carboxy-lyase		0	0.0000	0.0000	0.0000	0.0000
+sp|A9KYF8|SYA_SHEB9	Alanine--tRNA ligase	alanine trna ligase	16	1.0000	1.0000	1.0000	1.0000
+sp|Q9BQD7|ANKMT_HUMAN	Adenine nucleotide translocase lysine N-methyltransferase	atp synthase subunit c lysine n methyltransferase	6	0.4615	0.4286	0.5000	1.0000
+sp|Q57IK8|DCTA_SALCH	C4-dicarboxylate transport protein		0	0.0000	0.0000	0.0000	0.0000
+sp|Q5DRC2|PCDG1_PANTR	Protocadherin gamma-A1	protocadherin gamma a4	23	0.6667	0.6667	0.6667	0.6667
+sp|Q0APV5|LPXD_MARMM	UDP-3-O-acylglucosamine N-acyltransferase	udp o 3	24	0.5714	1.0000	0.4000	1.0000
+sp|C3KVP2|RS17_CLOB6	Small ribosomal subunit protein uS17	small ribosomal subunit protein us17	18	1.0000	1.0000	1.0000	1.0000
+sp|Q3A2U7|MNTP_SYNC1	Manganese exporter MntP	manganese exporter mntp	24	1.0000	1.0000	1.0000	1.0000
+sp|Q2KS03|PKG2_ADE05	Packaging protein 2	packaging protein	2	1.0000	1.0000	1.0000	1.0000
+sp|B1KL04|RL28_SHEWM	Large ribosomal subunit protein bL28	large ribosomal subunit protein bl28	7	1.0000	1.0000	1.0000	1.0000
+sp|Q6UXZ0|TMIG1_HUMAN	Transmembrane and immunoglobulin domain-containing protein 1	transmembrane and immunoglobulin domain containing protein	3	1.0000	1.0000	1.0000	1.0000
+sp|Q9JSS3|YACG_NEIMA	DNA gyrase inhibitor YacG	dna gyrase inhibitor yacg	20	1.0000	1.0000	1.0000	1.0000
+sp|A7N1F1|RECF_VIBC1	DNA replication and repair protein RecF	dna replication and repair protein recf	23	1.0000	1.0000	1.0000	1.0000
+sp|A2YMP7|SCAM1_ORYSI	Putative secretory carrier-associated membrane protein 1	secretory carrier associated membrane protein	11	1.0000	1.0000	1.0000	1.0000
+sp|B7JE03|PXPA_BACC0	5-oxoprolinase subunit A	5 oxoprolinase subunit a	12	1.0000	1.0000	1.0000	1.0000
+sp|A7INV0|RIMO_XANVE	Ribosomal protein uS12 methylthiotransferase RimO	ribosomal protein us12 methylthiotransferase rimo	24	1.0000	1.0000	1.0000	1.0000
+sp|B9K8X3|SYI_THENN	Isoleucine--tRNA ligase	isoleucine trna ligase	22	1.0000	1.0000	1.0000	1.0000
+sp|Q8N5I9|NOPC1_HUMAN	NOP protein chaperone 1	nop protein chaperone	2	1.0000	1.0000	1.0000	1.0000
+sp|B8A8C9|PLA5_ORYSI	Phospholipase A1-II 5	phospholipase a1 ii	17	1.0000	1.0000	1.0000	1.0000
+sp|B1YIX9|MTND_EXIA2	Acireductone dioxygenase	acireductone dioxygenase	23	1.0000	1.0000	1.0000	1.0000
+sp|A6UY05|MDCC_PSEP7	Malonate decarboxylase acyl carrier protein	malonate decarboxylase acyl carrier protein	20	1.0000	1.0000	1.0000	1.0000
+sp|Q3AEZ3|ERA_CARHZ	GTPase Era	gtpase era	24	1.0000	1.0000	1.0000	1.0000
+sp|P22426|IMMB_ECOLX	Colicin-B immunity protein	colicin a immunity protein	1	0.6667	0.6667	0.6667	0.6667
+sp|B0V7H8|PRMA_ACIBY	Ribosomal protein L11 methyltransferase	ribosomal protein l11 methyltransferase	20	1.0000	1.0000	1.0000	1.0000
+sp|P0DA94|ENO_STRP3	Enolase		0	0.0000	0.0000	0.0000	0.0000
+sp|O31506|YEEF_BACSU	Toxin YeeF	toxin	3	0.6667	1.0000	0.5000	0.5000
+sp|Q54699|HYLP2_BPH45	Hyaluronoglucosaminidase	hyaluronoglucosaminidase	1	1.0000	1.0000	1.0000	1.0000
+sp|C0ZXM2|ILVC_RHOE4	Ketol-acid reductoisomerase (NADP(+))	ketol acid reductoisomerase nadp	17	0.8889	1.0000	0.8000	1.0000
+sp|C3K3F7|LIGB_PSEFS	DNA ligase B	dna ligase b	24	1.0000	1.0000	1.0000	1.0000
+sp|A4TPZ9|TRUD_YERPP	tRNA pseudouridine synthase D	trna pseudouridine synthase d	15	1.0000	1.0000	1.0000	1.0000
+sp|Q7V626|NU2C_PROMM	NAD(P)H-quinone oxidoreductase subunit 2	nad p h quinone oxidoreductase subunit 2	23	1.0000	1.0000	1.0000	1.0000
+sp|C3LI27|Y4214_BACAC	UPF0223 protein BAMEG_4214	upf protein	15	0.0000	0.0000	0.0000	0.5000
+sp|Q8VF12|O5P70_MOUSE	Olfactory receptor 5P70	olfactory receptor	23	0.8000	1.0000	0.6667	0.6667
+sp|Q9D9R7|DMRTC_MOUSE	Doublesex- and mab-3-related transcription factor C1	doublesex	3	0.3333	1.0000	0.2000	1.0000
+sp|P05557|IOVO_STRCA	Ovomucoid (Fragment)		22	0.0000	0.0000	0.0000	1.0000
+sp|Q69LA6|PDX11_ORYSJ	Probable pyridoxal 5'-phosphate synthase subunit PDX1.1	pyridoxal 5	23	0.3333	1.0000	0.2000	1.0000
+sp|P49251|MAOC_KLEAE	Protein MaoC	succinate semialdehyde dehydrogenase nad p sad	2	0.0000	0.0000	0.0000	0.0000
+sp|P46182|RL18_BUCAK	Large ribosomal subunit protein uL18		0	0.0000	0.0000	0.0000	0.0000
+sp|A0JX46|HRCA_ARTS2	Heat-inducible transcription repressor HrcA	heat inducible transcription repressor hrca	24	1.0000	1.0000	1.0000	1.0000
+sp|Q5LR94|PGK_RUEPO	Phosphoglycerate kinase	phosphoglycerate kinase	24	1.0000	1.0000	1.0000	1.0000
+sp|Q6G670|ALF1_STAAS	Fructose-bisphosphate aldolase class 1	fructose bisphosphate aldolase class	8	1.0000	1.0000	1.0000	1.0000
+sp|P0A8L6|YCGN_SHIFL	UPF0260 protein YcgN		0	0.0000	0.0000	0.0000	0.0000
+sp|Q7WA49|FABZ_BORPA	3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ	3 hydroxyacyl acyl carrier protein dehydratase fabz	21	0.7273	0.8000	0.6667	1.0000
+sp|P0C2R9|NS48_CVBON	Non-structural protein of 4.8 kDa	non structural protein of	4	0.8000	1.0000	0.6667	1.0000
+sp|Q90WT7|BLCAP_CARAU	Apoptosis inducing factor BLCAP		3	0.0000	0.0000	0.0000	1.0000
+sp|Q6FP74|CBK1_CANGA	Serine/threonine-protein kinase CBK1	serine threonine protein kinase cbk	24	0.7500	0.7500	0.7500	1.0000
+sp|Q64XM2|PAND_BACFR	Aspartate 1-decarboxylase	aspartate 1 decarboxylase	22	1.0000	1.0000	1.0000	1.0000
+sp|Q9ZDG4|FABI_RICPR	Enoyl-[acyl-carrier-protein] reductase [NADH] FabI	enoyl acyl carrier protein	21	0.4000	0.6667	0.2857	1.0000
+sp|Q8EJG1|UBID_SHEON	3-octaprenyl-4-hydroxybenzoate carboxy-lyase	3 octaprenyl hydroxybenzoate carboxy lyase	7	1.0000	1.0000	1.0000	1.0000
+sp|B4F2V5|DNAK_PROMH	Chaperone protein DnaK	chaperone protein dnak	23	1.0000	1.0000	1.0000	1.0000
+sp|Q6T5B7|AGO3_BOVIN	Protein argonaute-3	protein argonaute	20	1.0000	1.0000	1.0000	1.0000
+sp|P41995|ODD1_CAEEL	Protein odd-skipped-related 1	protein odd skipped 2	18	1.0000	1.0000	1.0000	1.0000
+sp|Q8YJ04|THIQ_BRUME	Thiamine import ATP-binding protein ThiQ	thiamine import atp binding protein thiq	21	1.0000	1.0000	1.0000	1.0000
+sp|C1EVW6|TRMB_BACC3	tRNA (guanine-N(7)-)-methyltransferase	trna guanine n 7 methyltransferase	9	1.0000	1.0000	1.0000	1.0000
+sp|Q5U2T3|SPS2L_RAT	SPATS2-like protein	spermatogenesis associated serine rich protein	2	0.0000	0.0000	0.0000	0.0000
+sp|A8G3R5|RBL_PROM2	Ribulose bisphosphate carboxylase large chain	ribulose bisphosphate carboxylase large chain	6	1.0000	1.0000	1.0000	1.0000
+sp|Q1JV40|HVCN1_CIOIN	Voltage-gated hydrogen channel 1	transmembrane protein	8	0.0000	0.0000	0.0000	1.0000
+sp|A0KFU8|CAPP_AERHH	Phosphoenolpyruvate carboxylase	phosphoenolpyruvate carboxylase	23	1.0000	1.0000	1.0000	1.0000
+sp|B7ND57|MUG_ECOLU	G/U mismatch-specific DNA glycosylase		0	0.0000	0.0000	0.0000	0.0000
+sp|Q3SKY5|TRHO_THIDA	tRNA uridine(34) hydroxylase	trna uridine 34 hydroxylase	24	1.0000	1.0000	1.0000	1.0000
+sp|A5GPX5|EFP_SYNR3	Elongation factor P	elongation factor p	24	1.0000	1.0000	1.0000	1.0000
+sp|P14165|CISY_PSEAE	Citrate synthase	citrate synthase	24	1.0000	1.0000	1.0000	1.0000
+sp|A8GQV5|RS12_RICRS	Small ribosomal subunit protein uS12	small ribosomal subunit protein us12	14	1.0000	1.0000	1.0000	1.0000
+sp|B3LGK1|UBP4_YEAS1	Ubiquitin carboxyl-terminal hydrolase 4		22	0.0000	0.0000	0.0000	1.0000
+sp|O32620|COPP_HELFC	COP-associated protein	cop associated protein	3	1.0000	1.0000	1.0000	1.0000
+sp|P06797|CATL1_MOUSE	Procathepsin L	cathepsin l	23	0.5000	0.5000	0.5000	1.0000
+sp|B2UYH3|GLMM_CLOBA	Phosphoglucosamine mutase	phosphoglucosamine mutase	23	1.0000	1.0000	1.0000	1.0000
+sp|Q4JA33|GGR_SULAC	Digeranylgeranylglycerophospholipid reductase	digeranylgeranylglycerophospholipid reductase	15	1.0000	1.0000	1.0000	1.0000
+sp|Q39BS5|PHNW2_BURL3	2-aminoethylphosphonate--pyruvate transaminase 2	2 aminoethylphosphonate pyruvate transaminase	24	1.0000	1.0000	1.0000	1.0000
+sp|P68094|CYB_STECO	Cytochrome b		0	0.0000	0.0000	0.0000	0.0000
+sp|A4R0R0|MSH3_PYRO7	DNA mismatch repair protein MSH3	dna mismatch repair protein	24	0.8571	1.0000	0.7500	1.0000
+sp|Q9V288|ENGB_PYRAB	Probable GTP-binding protein EngB		24	0.0000	0.0000	0.0000	1.0000
+sp|Q4UMV1|RSMA_RICFE	Ribosomal RNA small subunit methyltransferase A	ribosomal rna small subunit methyltransferase a	22	1.0000	1.0000	1.0000	1.0000
+sp|Q6P0N0|M18BP_HUMAN	Mis18-binding protein 1	mis binding protein	1	0.5000	0.5000	0.5000	1.0000
+sp|O66665|Y328_AQUAE	Uncharacterized protein aq_328		0	0.0000	0.0000	0.0000	0.0000
+sp|Q3YUZ8|RL7_SHISS	Large ribosomal subunit protein bL12		0	0.0000	0.0000	0.0000	0.0000
+sp|Q03E40|SYE_PEDPA	Glutamate--tRNA ligase	glutamate trna ligase	24	1.0000	1.0000	1.0000	1.0000
+sp|Q9DCF9|SSRG_MOUSE	Translocon-associated protein subunit gamma		0	0.0000	0.0000	0.0000	0.0000
+sp|Q5HIF5|PDXS_STAAC	Pyridoxal 5'-phosphate synthase subunit PdxS	pyridoxal 5 phosphate synthase subunit pdxs	7	1.0000	1.0000	1.0000	1.0000
+sp|B9KHK9|SECB_ANAMF	Protein-export protein SecB	protein export secb	23	1.0000	1.0000	1.0000	1.0000
+sp|A5GEF7|PIMT1_GEOUR	Protein-L-isoaspartate O-methyltransferase 1	protein l isoaspartate o methyltransferase	24	1.0000	1.0000	1.0000	1.0000
+sp|P06909|CFAH_MOUSE	Complement factor H	complement factor h protein	22	1.0000	1.0000	1.0000	1.0000
+sp|P48608|DIA_DROME	Protein diaphanous	formin protein	24	0.0000	0.0000	0.0000	1.0000
+sp|Q02957|KRA61_RABIT	Keratin-associated protein 6-1	keratin associated protein	1	1.0000	1.0000	1.0000	1.0000
+sp|C0HL64|LCP81_DROME	Larval cuticle protein 65Ag1	larval cuticle protein	8	0.8000	1.0000	0.6667	0.8000
+sp|A5GVV9|NDHN_SYNR3	NAD(P)H-quinone oxidoreductase subunit N		24	0.0000	0.0000	0.0000	1.0000
+sp|W8X5L3|CTME_CASD6	2Fe-2S ferredoxin CtmE	chloroacetanilide n alkylformylase 1 ferredoxin component	7	0.2222	0.2000	0.2500	0.8571
+sp|A4IHW6|GNPI2_XENTR	Glucosamine-6-phosphate deaminase 2	glucosamine phosphate deaminase	20	1.0000	1.0000	1.0000	1.0000
+sp|Q9XVI9|MLC5_CAEEL	Myosin-2 essential light chain	myosin light chain 1 3 skeletal muscle	24	0.6667	0.6000	0.7500	1.0000
+sp|Q3B287|HIS4_CHLL3	1-(5-phosphoribosyl)-5-[(5-phosphoribosylamino)methylideneamino] imidazole-4-carboxamide isomerase	1 5 phosphoribosyl phosphoribosylamino methylideneamino imidazole carboxamide isomerase	24	0.7692	0.8333	0.7143	1.0000
+sp|Q6CF49|COX23_YARLI	Cytochrome c oxidase-assembly factor COX23, mitochondrial	cytochrome c oxidase assembly factor cox mitochondrial	6	0.8571	0.8571	0.8571	1.0000
+sp|B6JM81|GMHA_HELP2	Phosphoheptose isomerase	phosphoheptose isomerase	20	1.0000	1.0000	1.0000	1.0000
+sp|P14046|A1I3_RAT	Alpha-1-inhibitor 3	c3 and alpha macroglobulin containing protein	23	0.4000	0.3333	0.5000	0.5000
+sp|O29132|RS2_ARCFU	Small ribosomal subunit protein uS2	small ribosomal subunit protein us2	24	1.0000	1.0000	1.0000	1.0000
+sp|A1R7K6|SYE_PAEAT	Glutamate--tRNA ligase	glutamate trna ligase	24	1.0000	1.0000	1.0000	1.0000
+sp|Q9SP35|TI172_ARATH	Mitochondrial import inner membrane translocase subunit TIM17-2		15	0.0000	0.0000	0.0000	1.0000
+sp|Q5QVR5|PANB_IDILO	3-methyl-2-oxobutanoate hydroxymethyltransferase	3 methyl oxobutanoate hydroxymethyltransferase	24	1.0000	1.0000	1.0000	1.0000
+sp|A1DG72|ATP23_ASPF1	Mitochondrial inner membrane protease atp23	mitochondrial inner membrane protease atp	22	0.8000	0.8000	0.8000	1.0000
+sp|P43245|MDR1_RAT	ATP-dependent translocase ABCB1	abc transporter b family member	23	0.0000	0.0000	0.0000	1.0000
+sp|Q7A1B1|OTRF1_STAAW	Putative O-acetyltransferase MW0856		10	0.0000	0.0000	0.0000	0.6667
+sp|Q7Z028|O16D_CONVX	Conotoxin A11GB	omega conotoxin txmklt	23	0.4000	0.3333	0.5000	0.5000
+sp|Q2SR35|SYK_MYCCT	Lysine--tRNA ligase	lysine trna ligase	23	1.0000	1.0000	1.0000	1.0000
+sp|A4T072|COAD_POLAQ	Phosphopantetheine adenylyltransferase	phosphopantetheine adenylyltransferase	23	1.0000	1.0000	1.0000	1.0000
+sp|P94298|MENG_ALKPO	Demethylmenaquinone methyltransferase	demethylmenaquinone methyltransferase	24	1.0000	1.0000	1.0000	1.0000
+sp|P0C8E6|NDHL_PROM2	NAD(P)H-quinone oxidoreductase subunit L		22	0.0000	0.0000	0.0000	1.0000
+sp|Q7V4T7|ISPH_PROMM	4-hydroxy-3-methylbut-2-enyl diphosphate reductase	4 hydroxy methylbut enyl diphosphate reductase	23	1.0000	1.0000	1.0000	1.0000
+sp|P13679|SC11C_CANLF	Signal peptidase complex catalytic subunit SEC11C		20	0.0000	0.0000	0.0000	0.8333
+sp|Q68XV6|EFTS_RICTY	Elongation factor Ts	elongation factor ts	18	1.0000	1.0000	1.0000	1.0000
+sp|P15890|YR18_THEPE	Uncharacterized 18.7 kDa protein in ribosomal RNA operon		0	0.0000	0.0000	0.0000	0.0000
+sp|Q93ZH0|LYM1_ARATH	LysM domain-containing GPI-anchored protein 1	binding protein	4	0.0000	0.0000	0.0000	1.0000
+sp|P0DOH2|GGAG_FSVMD	Glyco-Gag protein	glyco gag protein	14	1.0000	1.0000	1.0000	1.0000
+sp|Q9Z2L9|NDRG4_RAT	Protein NDRG4	protein ndrg	22	0.0000	0.0000	0.0000	1.0000
+sp|S0E3D0|GA2_GIBF5	Ent-kaurene oxidase P450-4	cytochrome p450 monooxygenase ltmk	22	0.2500	0.2500	0.2500	0.2857
+sp|B0U1Z4|COAD_XYLFM	Phosphopantetheine adenylyltransferase	phosphopantetheine adenylyltransferase	21	1.0000	1.0000	1.0000	1.0000
+sp|Q4V8G7|CENPU_RAT	Centromere protein U	centromere protein u	4	1.0000	1.0000	1.0000	1.0000
+sp|Q8J1K2|H2B_ROSNE	Histone H2B	histone h2b 1	19	1.0000	1.0000	1.0000	1.0000
+sp|A9N1L4|PLSB_SALPB	Glycerol-3-phosphate acyltransferase		0	0.0000	0.0000	0.0000	0.0000
+sp|P0C9Y8|P17_ASFK5	Minor capsid protein p17	minor capsid protein p17	4	1.0000	1.0000	1.0000	1.0000
+sp|Q9L091|SPEE1_STRCO	Polyamine aminopropyltransferase 1	polyamine aminopropyltransferase	24	1.0000	1.0000	1.0000	1.0000
+sp|Q5IGR8|EXT1A_DANRE	Exostosin-1a	exostosin	24	0.6667	1.0000	0.5000	0.6667
+sp|Q8EPB3|THII_OCEIH	Probable tRNA sulfurtransferase		24	0.0000	0.0000	0.0000	1.0000
+sp|Q66HC4|PHOP2_RAT	Pyridoxal phosphate phosphatase PHOSPHO2	thiamine phosphate phosphatase protein	8	0.5714	0.6667	0.5000	1.0000
+sp|Q83GW6|RS14_TROWT	Small ribosomal subunit protein uS14	small ribosomal subunit protein	23	0.8571	1.0000	0.7500	1.0000
+sp|P43955|NQRA_HAEIN	Na(+)-translocating NADH-quinone reductase subunit A	na translocating nadh quinone reductase subunit a	21	0.9333	1.0000	0.8750	1.0000
+sp|Q8P2U4|VATD_STRP8	V-type ATP synthase subunit D	v type subunit d	18	0.8000	1.0000	0.6667	1.0000
+sp|P55914|YJJZ_ECOLI	Uncharacterized protein YjjZ		0	0.0000	0.0000	0.0000	0.0000
+sp|F5HFA1|UNG_HHV8P	Uracil-DNA glycosylase	uracil dna glycosylase	24	1.0000	1.0000	1.0000	1.0000
+sp|B2VKI2|SOTB_ERWT9	Probable sugar efflux transporter		24	0.0000	0.0000	0.0000	1.0000
+sp|A1JK11|CSRA_YERE8	Translational regulator CsrA		0	0.0000	0.0000	0.0000	0.0000
+sp|A0A5N6TQS7|AVEA_ASPAV	Non-reducing polyketide synthase aveA	non reducing polyketide synthase ausa	24	0.8000	0.8000	0.8000	0.8000
+sp|Q97AV6|SFSA_THEVO	Sugar fermentation stimulation protein homolog	sugar fermentation stimulation protein	24	1.0000	1.0000	1.0000	1.0000
+sp|Q3AWF0|PSBT_SYNS9	Photosystem II reaction center protein T	photosystem ii reaction center protein t	21	1.0000	1.0000	1.0000	1.0000
+sp|P69345|MTGA_NEIME	Biosynthetic peptidoglycan transglycosylase (Fragment)	biosynthetic peptidoglycan transglycosylase	17	1.0000	1.0000	1.0000	1.0000
+sp|A6W2T3|AROB_MARMS	3-dehydroquinate synthase	3 dehydroquinate synthase	24	1.0000	1.0000	1.0000	1.0000
+sp|P60828|DARP_SALTI	Dual-action ribosomal maturation protein DarP		0	0.0000	0.0000	0.0000	0.0000
+sp|P16287|MATRX_RABVS	Matrix protein	matrix protein	16	1.0000	1.0000	1.0000	1.0000
+sp|B7L4I3|ARAA_ECO55	L-arabinose isomerase		0	0.0000	0.0000	0.0000	0.0000
+sp|G3MU46|NLP38_CAEEL	Neuropeptide-like protein 38		0	0.0000	0.0000	0.0000	0.0000
+sp|B7GLH3|AZOR_ANOFW	FMN-dependent NADH:quinone oxidoreductase	fmn dependent nadh quinone oxidoreductase	24	1.0000	1.0000	1.0000	1.0000
+sp|A1A2H5|HIS7_BIFAA	Imidazoleglycerol-phosphate dehydratase	imidazoleglycerol phosphate dehydratase	24	1.0000	1.0000	1.0000	1.0000
+sp|B0JL93|TIG_MICAN	Trigger factor	trigger factor	24	1.0000	1.0000	1.0000	1.0000
+sp|Q45221|Y2149_BRADU	Uncharacterized protein blr2149	kolavenyl diphosphate synthase	2	0.0000	0.0000	0.0000	0.0000
+sp|Q8W1Y0|SSC14_ARATH	Sister chromatid cohesion 1 protein 4	sister chromatid cohesion protein	6	1.0000	1.0000	1.0000	1.0000
+sp|Q9R060|NUBP1_MOUSE	Cytosolic Fe-S cluster assembly factor NUBP1		23	0.0000	0.0000	0.0000	1.0000
+sp|A4WWS1|HSLV_CERS5	ATP-dependent protease subunit HslV	atp dependent protease subunit hslv	21	1.0000	1.0000	1.0000	1.0000
+sp|A5PJD8|SMIP9_BOVIN	Protein SPMIP9	protein spmip	2	0.0000	0.0000	0.0000	1.0000
+sp|Q8BY87|UBP47_MOUSE	Ubiquitin carboxyl-terminal hydrolase 47	ubiquitin carboxyl terminal hydrolase	23	1.0000	1.0000	1.0000	1.0000
+sp|Q7WFC0|DARP_BORBR	Dual-action ribosomal maturation protein DarP	dual action ribosomal maturation protein darp	22	1.0000	1.0000	1.0000	1.0000
+sp|Q9V9P3|TI50A_DROME	Mitochondrial import inner membrane translocase subunit TIM50-A		20	0.0000	0.0000	0.0000	0.9333
+sp|Q18E75|RFCS_HALWD	Replication factor C small subunit	replication factor c small subunit	24	1.0000	1.0000	1.0000	1.0000
+sp|Q9HRT7|RS27_HALSA	Small ribosomal subunit protein eS27	small ribosomal subunit protein es27	10	1.0000	1.0000	1.0000	1.0000
+sp|A7GWZ8|PYRF_CAMC5	Orotidine 5'-phosphate decarboxylase	orotidine 5 phosphate decarboxylase	24	1.0000	1.0000	1.0000	1.0000
+sp|Q2MI72|PSBH_SOLLC	Photosystem II reaction center protein H		0	0.0000	0.0000	0.0000	0.0000
+sp|B8D6D8|DPCKG_DESA1	GTP-dependent dephospho-CoA kinase		0	0.0000	0.0000	0.0000	0.0000
+sp|A0A2R8QF68|GRIK2_DANRE	Glutamate receptor ionotropic, kainate 2	glutamate receptor	19	0.6667	1.0000	0.5000	1.0000
+sp|A6VNL0|PURR_ACTSZ	HTH-type transcriptional repressor PurR	hth type transcriptional repressor purr	24	1.0000	1.0000	1.0000	1.0000
+sp|B2A4F6|RS5_NATTJ	Small ribosomal subunit protein uS5	small ribosomal subunit protein us5	24	1.0000	1.0000	1.0000	1.0000
+sp|Q8YHZ8|URE12_BRUME	Urease subunit alpha 2	urease subunit alpha	21	1.0000	1.0000	1.0000	1.0000
+sp|Q9NUU6|OTULL_HUMAN	Inactive ubiquitin thioesterase OTULINL	inactive ubiquitin thioesterase	4	0.8571	1.0000	0.7500	1.0000
+sp|A2RP74|RS12_LACLM	Small ribosomal subunit protein uS12	small ribosomal subunit protein us12	17	1.0000	1.0000	1.0000	1.0000
+sp|P41623|ATPE_PINTH	ATP synthase epsilon chain, chloroplastic	atp synthase epsilon chain chloroplastic	23	1.0000	1.0000	1.0000	1.0000
+sp|B4TPX5|SYL_SALSV	Leucine--tRNA ligase		0	0.0000	0.0000	0.0000	0.0000
+sp|P77748|D2HDH_ECOLI	D-2-hydroxyglutarate dehydrogenase	d 2 hydroxyglutarate dehydrogenase	5	1.0000	1.0000	1.0000	1.0000
+sp|O75807|PR15A_HUMAN	Protein phosphatase 1 regulatory subunit 15A	protein phosphatase regulatory subunit 15a	4	1.0000	1.0000	1.0000	1.0000
+sp|P04221|MUCM_RABIT	Ig mu chain C region membrane-bound form	immunoglobulin heavy constant	23	0.0000	0.0000	0.0000	0.8750
+sp|P10032|PSIB2_ECOLX	Protein PsiB		0	0.0000	0.0000	0.0000	0.0000
+sp|Q2UIE6|EGLX_ASPOR	Probable endo-1,3(4)-beta-glucanase AO090023000083	endo 4	8	0.4000	1.0000	0.2500	0.7500
+sp|Q9YA67|RS17E_AERPE	Small ribosomal subunit protein eS17	small ribosomal subunit protein es17	24	1.0000	1.0000	1.0000	1.0000
+sp|P66782|Y1385_MYCBO	Uncharacterized oxidoreductase Mb1385	3 oxoacyl acyl carrier protein reductase fabg	22	0.0000	0.0000	0.0000	0.0000
+sp|P01388|3L22_NAJME	Long neurotoxin 2	long neurotoxin oh 17	23	0.8000	0.6667	1.0000	1.0000
+sp|O32002|YOKE_BACSU	SPbeta prophage-derived uncharacterized protein YokE		0	0.0000	0.0000	0.0000	0.0000
+sp|Q97AZ4|TAL_THEVO	Transaldolase	transaldolase	24	1.0000	1.0000	1.0000	1.0000
+sp|B2JIH0|RS7_PARP8	Small ribosomal subunit protein uS7		0	0.0000	0.0000	0.0000	0.0000
+sp|A6TJE5|CBID_ALKMQ	Cobalt-precorrin-5B C(1)-methyltransferase	cobalt precorrin 5b c 1 methyltransferase	24	1.0000	1.0000	1.0000	1.0000
+sp|A6LLN6|IF1_THEM4	Translation initiation factor IF-1	translation initiation factor if 1	24	1.0000	1.0000	1.0000	1.0000
+sp|Q8ZEW6|Y2037_YERPE	Probable phosphatase YPO2037/y2275/YP_1880		15	0.0000	0.0000	0.0000	0.3333
+sp|B2V4E6|RL19_CLOBA	Large ribosomal subunit protein bL19	large ribosomal subunit protein bl19	23	1.0000	1.0000	1.0000	1.0000
+sp|Q7UFR2|UVRB_RHOBA	UvrABC system protein B	uvrabc system protein b	24	1.0000	1.0000	1.0000	1.0000
+sp|P0A2F7|SSB1_SALTI	Single-stranded DNA-binding protein 1	derived single stranded dna binding protein	23	0.8889	0.8000	1.0000	1.0000
+sp|P27737|CAPSD_ACLSP	Capsid protein	capsid protein	1	1.0000	1.0000	1.0000	1.0000
+sp|A1JQS2|KDPB_YERE8	Potassium-transporting ATPase ATP-binding subunit	potassium transporting atpase atp binding subunit	14	1.0000	1.0000	1.0000	1.0000
+sp|B7NRT1|NFI_ECO7I	Endonuclease V		0	0.0000	0.0000	0.0000	0.0000
+sp|P0DW89|ZTRF1_RAT	Zinc finger TRAF-type-containing protein 1	zinc finger traf type containing protein 1	4	1.0000	1.0000	1.0000	1.0000
+sp|P38260|FES1_YEAST	Hsp70 nucleotide exchange factor FES1	hsp nucleotide exchange factor fes	22	0.6000	0.6000	0.6000	1.0000
+sp|A7FMM5|OTC_YERP3	Ornithine carbamoyltransferase	ornithine carbamoyltransferase	20	1.0000	1.0000	1.0000	1.0000
+sp|P37968|SP2P_BACSU	Stage II sporulation protein P		0	0.0000	0.0000	0.0000	0.0000
+sp|B7I2K6|TSAD_ACIB5	tRNA N6-adenosine threonylcarbamoyltransferase	trna n6 adenosine threonylcarbamoyltransferase	19	1.0000	1.0000	1.0000	1.0000
+sp|Q01414|ERG_LYTVA	Transcriptional regulator ERG homolog (Fragment)	ets transcription factor	24	0.0000	0.0000	0.0000	1.0000
+sp|A0A0P6JG37|ASAH1_HETGA	Acid ceramidase	acid ceramidase	14	1.0000	1.0000	1.0000	1.0000
+sp|P58153|MINE_RHILO	Cell division topological specificity factor	cell division topological specificity factor	24	1.0000	1.0000	1.0000	1.0000
+sp|Q1JIR5|GPDA_STRPD	Glycerol-3-phosphate dehydrogenase [NAD(P)+]	glycerol phosphate dehydrogenase nad p	10	0.7273	0.8000	0.6667	1.0000
+sp|O13502|POH1_PLEOS	Class I hydrophobin POH1	fruiting body specific class i hydrophobin fbh	24	0.5455	0.4286	0.7500	0.8571
+sp|Q63639|AL1A2_RAT	Retinal dehydrogenase 2	aldehyde dehydrogenase 1a1	20	0.4000	0.3333	0.5000	0.5000
+sp|Q1JHL9|RS21_STRPD	Small ribosomal subunit protein bS21		0	0.0000	0.0000	0.0000	0.0000
+sp|Q8FJZ8|DCUC_ECOL6	Anaerobic C4-dicarboxylate transporter DcuC		3	0.0000	0.0000	0.0000	1.0000
+sp|O95867|LY66C_HUMAN	Lymphocyte antigen 6 complex locus protein G6c	lymphocyte antigen complex locus protein g6c	2	1.0000	1.0000	1.0000	1.0000
+sp|Q3BUD7|EFPL_XANE5	Elongation factor protein EfpL	elongation factor protein efpl	17	1.0000	1.0000	1.0000	1.0000
+sp|P27620|TAGA_BACSU	N-acetylglucosaminyldiphosphoundecaprenol N-acetyl-beta-D-mannosaminyltransferase	n acetyl d	24	0.6667	1.0000	0.5000	1.0000
+sp|Q0IHN5|EME2_XENTR	Structure-specific endonuclease subunit EME2	structure specific endonuclease subunit eme	5	0.8000	0.8000	0.8000	1.0000
+sp|Q1CNF8|GLPB_YERPN	Anaerobic glycerol-3-phosphate dehydrogenase subunit B	anaerobic glycerol phosphate dehydrogenase subunit b	21	1.0000	1.0000	1.0000	1.0000
+sp|B2VBW9|UVRB_ERWT9	UvrABC system protein B	uvrabc system protein b	24	1.0000	1.0000	1.0000	1.0000
+sp|P9WIL5|PANC_MYCTU	Pantothenate synthetase	pantothenate synthetase	20	1.0000	1.0000	1.0000	1.0000
+sp|Q92A53|XERD_LISIN	Tyrosine recombinase XerD	tyrosine recombinase	22	0.8000	1.0000	0.6667	1.0000
+sp|B7V7Q1|NRDR_PSEA8	Transcriptional repressor NrdR	transcriptional repressor nrdr	15	1.0000	1.0000	1.0000	1.0000
+sp|Q044G6|RSGA_LACGA	Small ribosomal subunit biogenesis GTPase RsgA	small ribosomal subunit biogenesis gtpase rsga	24	1.0000	1.0000	1.0000	1.0000
+sp|P13997|TRPF_KLULA	N-(5'-phosphoribosyl)anthranilate isomerase	biosynthesis protein	24	0.0000	0.0000	0.0000	1.0000
+sp|Q6PF06|TM10B_HUMAN	tRNA methyltransferase 10 homolog B	trna guanine 9 n1 methyltransferase	9	0.5714	0.5000	0.6667	1.0000
+sp|B2IKL8|MOAC_BEII9	Cyclic pyranopterin monophosphate synthase	cyclic pyranopterin monophosphate synthase	24	1.0000	1.0000	1.0000	1.0000
+sp|C4L887|SYQ_TOLAT	Glutamine--tRNA ligase	glutamine trna ligase	24	1.0000	1.0000	1.0000	1.0000
+sp|Q8G767|GATC_BIFLO	Aspartyl/glutamyl-tRNA(Asn/Gln) amidotransferase subunit C	aspartyl glutamyl trna asn gln amidotransferase subunit c	24	1.0000	1.0000	1.0000	1.0000
+sp|Q47BR3|RLMN_DECAR	Dual-specificity RNA methyltransferase RlmN	dual specificity rna methyltransferase rlmn	24	1.0000	1.0000	1.0000	1.0000
+sp|P79161|IL1A_CAPHI	Interleukin-1 alpha	interleukin alpha	13	1.0000	1.0000	1.0000	1.0000
+sp|O30143|WTPB_ARCFU	Molybdate/tungstate transport system permease protein WtpB	molybdate tungstate transport system permease protein	18	0.9091	1.0000	0.8333	1.0000
+sp|Q5FJG5|FOLD_LACAC	Bifunctional protein FolD	bifunctional protein fold	24	1.0000	1.0000	1.0000	1.0000
+sp|Q5U3T3|CNEPB_DANRE	CTD nuclear envelope phosphatase 1B	ctd nuclear envelope phosphatase	23	0.8889	1.0000	0.8000	0.8889
+sp|O78703|NU1M_MONDO	NADH-ubiquinone oxidoreductase chain 1	nadh ubiquinone oxidoreductase chain	24	1.0000	1.0000	1.0000	1.0000
+sp|Q92IV4|RS9_RICCN	Small ribosomal subunit protein uS9	small ribosomal subunit protein us9	18	1.0000	1.0000	1.0000	1.0000
+sp|B5ZW28|RBFA_RHILW	Ribosome-binding factor A	ribosome binding factor a	21	1.0000	1.0000	1.0000	1.0000
+sp|P28099|WN10A_ALOVU	Protein Wnt-10a (Fragment)	protein wnt	24	0.6667	1.0000	0.5000	1.0000
+sp|Q5R408|NFL_PONAB	Neurofilament light polypeptide	desmin	19	0.0000	0.0000	0.0000	1.0000
+sp|D4AYS6|A1345_TRIM1	Probable extracellular serine carboxypeptidase		1	0.0000	0.0000	0.0000	0.3333
+sp|P0C1M8|O27A_CONRA	Conotoxin r7a (Fragment)		0	0.0000	0.0000	0.0000	0.0000
+sp|B1JP62|PEPQ_YERPY	Xaa-Pro dipeptidase	xaa pro dipeptidase	16	1.0000	1.0000	1.0000	1.0000
+sp|Q9LFJ8|U78D2_ARATH	Flavonol 3-O-glucosyltransferase	anthocyanidin 3 o glucosyltransferase	24	0.6667	0.6667	0.6667	0.8571
+sp|A1CGU5|GET1_ASPCL	Protein get1	protein get	24	0.0000	0.0000	0.0000	1.0000
+sp|Q5GWC1|SURA_XANOR	Chaperone SurA	chaperone sura	19	1.0000	1.0000	1.0000	1.0000
+sp|B2TUS3|YIDC_SHIB3	Membrane protein insertase YidC		0	0.0000	0.0000	0.0000	0.0000
+sp|Q96419|TRXH_FAGES	Thioredoxin H-type	thioredoxin h type	24	1.0000	1.0000	1.0000	1.0000
+sp|A1AEN8|RECX_ECOK1	Regulatory protein RecX		0	0.0000	0.0000	0.0000	0.0000
+sp|A0JX31|PYRD_ARTS2	Dihydroorotate dehydrogenase (quinone)	dihydroorotate dehydrogenase quinone	24	1.0000	1.0000	1.0000	1.0000
+sp|B5VQB6|YPT11_YEAS6	GTP-binding protein YPT11	ras protein	12	0.0000	0.0000	0.0000	0.0000
+sp|P14794|RL40_DICDI	Ubiquitin-ribosomal protein eL40 fusion protein	ubiquitin ribosomal protein el40a fusion	4	0.7500	0.7500	0.7500	0.7500
+sp|Q6LSZ7|SYM_PHOPR	Methionine--tRNA ligase	methionine trna ligase	24	1.0000	1.0000	1.0000	1.0000
+sp|A6MMK1|PSBM_DIOEL	Photosystem II reaction center protein M		0	0.0000	0.0000	0.0000	0.0000
+sp|A0RRI8|IF3_CAMFF	Translation initiation factor IF-3	translation initiation factor if 3	24	1.0000	1.0000	1.0000	1.0000
+sp|A9VIS4|MINC_BACMK	Probable septum site-determining protein MinC	septum site determining protein minc	9	1.0000	1.0000	1.0000	1.0000
+sp|Q72GU0|RLMH_THET2	Ribosomal RNA large subunit methyltransferase H	ribosomal rna large subunit methyltransferase h	23	1.0000	1.0000	1.0000	1.0000
+sp|P37355|MENH_ECOLI	2-succinyl-6-hydroxy-2,4-cyclohexadiene-1-carboxylate synthase		0	0.0000	0.0000	0.0000	0.0000
+sp|Q90YS0|RS4_ICTPU	Small ribosomal subunit protein eS4	small ribosomal subunit protein	8	0.8571	1.0000	0.7500	1.0000
+sp|V6CJ04|BICD_CAEEL	Protein bicaudal D homolog	protein bicaudal d	5	1.0000	1.0000	1.0000	1.0000
+sp|A5N4J2|PRSA_CLOK5	Foldase protein PrsA	foldase protein prsa	23	1.0000	1.0000	1.0000	1.0000
+sp|A7Z4C9|TMCAL_BACVZ	tRNA(Met) cytidine acetate ligase	trna met cytidine acetate ligase	24	1.0000	1.0000	1.0000	1.0000
+sp|P66320|RL9_STRPN	Large ribosomal subunit protein bL9	large ribosomal subunit protein bl9	14	1.0000	1.0000	1.0000	1.0000
+sp|Q5NVC7|RNF34_PONAB	E3 ubiquitin-protein ligase RNF34	e3 ubiquitin protein	5	0.6667	1.0000	0.5000	1.0000
+sp|Q5HM67|GLMM_STAEQ	Phosphoglucosamine mutase	phosphoglucosamine mutase	9	1.0000	1.0000	1.0000	1.0000
+sp|A4VPB2|UPP_STUS1	Uracil phosphoribosyltransferase	uracil phosphoribosyltransferase	24	1.0000	1.0000	1.0000	1.0000
+sp|Q07H89|ATPF1_RHOP5	ATP synthase subunit b 1		24	0.0000	0.0000	0.0000	1.0000
+sp|Q2P7B9|FABH_XANOM	Beta-ketoacyl-[acyl-carrier-protein] synthase III	beta ketoacyl acyl carrier protein synthase iii	20	0.7692	0.8333	0.7143	1.0000
+sp|O64269|VG88_BPMD2	Gene 88 protein		1	0.0000	0.0000	0.0000	0.0000
+sp|P25995|PYRC_BACSU	Dihydroorotase	dihydroorotase	24	1.0000	1.0000	1.0000	1.0000
+sp|P36963|DMA_SQUAC	Proteolipid protein DM alpha	myelin proteolipid protein	24	0.4000	0.5000	0.3333	0.6667
+sp|Q8Y8K2|SPRTL_LISMO	Protein SprT-like	protein sprt	21	1.0000	1.0000	1.0000	1.0000
+sp|Q6NRT6|DJC10_XENLA	Endoplasmic reticulum disulfide reductase DNAJC10	protein disulfide isomerase a6	24	0.2500	0.3333	0.2000	1.0000
+sp|P55561|Y4MB_SINFN	Uncharacterized outer-membrane protein y4mB	outer membrane protein w	8	0.6667	0.6667	0.6667	0.6667
+sp|Q57DN0|SYR_BRUAB	Arginine--tRNA ligase	arginine trna ligase	15	1.0000	1.0000	1.0000	1.0000
+sp|Q5HME5|ALR_STAEQ	Alanine racemase	alanine racemase	23	1.0000	1.0000	1.0000	1.0000
+sp|Q4JUN0|GATB_CORJK	Aspartyl/glutamyl-tRNA(Asn/Gln) amidotransferase subunit B	aspartyl glutamyl trna asn gln amidotransferase subunit b	24	1.0000	1.0000	1.0000	1.0000
+sp|A3PVC7|RS3_MYCSJ	Small ribosomal subunit protein uS3	small ribosomal subunit protein us3	5	1.0000	1.0000	1.0000	1.0000
+sp|A4IW85|GLPK_FRATW	Glycerol kinase	glycerol kinase	17	1.0000	1.0000	1.0000	1.0000
+sp|P53239|COX18_YEAST	Cytochrome c oxidase assembly protein COX18, mitochondrial	cytochrome c oxidase assembly protein cox mitochondrial	1	0.8333	0.8333	0.8333	1.0000
+sp|P01545|THNA_HORVU	Alpha-hordothionin	leaf specific thionin bth	14	0.0000	0.0000	0.0000	0.5000
+sp|P27950|NDK_GINCI	Nucleoside diphosphate kinase (Fragment)	nucleoside diphosphate kinase b	24	0.8571	0.7500	1.0000	1.0000
+sp|Q61818|RAI1_MOUSE	Retinoic acid-induced protein 1	transcription factor	3	0.0000	0.0000	0.0000	1.0000
+sp|B8G461|RRF_CHLAD	Ribosome-recycling factor	ribosome recycling factor	22	1.0000	1.0000	1.0000	1.0000
+sp|A6TCV8|CSRA_KLEP7	Translational regulator CsrA		0	0.0000	0.0000	0.0000	0.0000
+sp|C5C333|PURA_BEUC1	Adenylosuccinate synthetase	adenylosuccinate synthetase	24	1.0000	1.0000	1.0000	1.0000
+sp|Q4G394|YCF3_EMIHU	Photosystem I assembly protein Ycf3	photosystem i assembly protein ycf	24	0.7500	0.7500	0.7500	1.0000
+sp|Q3ZXY0|RL7_DEHMC	Large ribosomal subunit protein bL12	large ribosomal subunit protein bl12	22	1.0000	1.0000	1.0000	1.0000
+sp|B3E3M7|PROA_TRIL1	Gamma-glutamyl phosphate reductase	gamma glutamyl phosphate reductase	24	1.0000	1.0000	1.0000	1.0000
+sp|Q8T3S6|TXAA2_ARAVE	U2-aranetoxin-Av1a		0	0.0000	0.0000	0.0000	0.0000
+sp|Q8BGK6|YLAT2_MOUSE	Y+L amino acid transporter 2	b 0 amino acid transporter	23	0.7500	0.7500	0.7500	1.0000
+sp|B7KUA5|ATPD_METC4	ATP synthase subunit delta	atp synthase subunit delta	22	1.0000	1.0000	1.0000	1.0000
+sp|Q8E4L8|CLPX_STRA3	ATP-dependent Clp protease ATP-binding subunit ClpX	atp dependent clp protease binding subunit clpx	6	1.0000	1.0000	1.0000	1.0000
+sp|Q9FPL6|METK2_SUASA	S-adenosylmethionine synthase 2		0	0.0000	0.0000	0.0000	0.0000
+sp|Q852Q1|OSK4_ORYSJ	Serine/threonine protein kinase OSK4	5 amp activated protein kinase catalytic subunit alpha	21	0.2222	0.2000	0.2500	0.7500
+sp|P37222|MAOC_SOLLC	NADP-dependent malic enzyme, chloroplastic (Fragment)	nadp dependent malic enzyme 4	24	0.8889	1.0000	0.8000	1.0000
+sp|A9NCE9|DAPE_COXBR	Succinyl-diaminopimelate desuccinylase	succinyl diaminopimelate desuccinylase	20	1.0000	1.0000	1.0000	1.0000
+sp|P85716|SK1_VALFU	Sulfakinin-1		0	0.0000	0.0000	0.0000	0.0000
+sp|Q5UQI4|DHCR7_MIMIV	Probable 7-dehydrocholesterol reductase	delta 14 sterol reductase	24	0.4000	0.3333	0.5000	1.0000
+sp|Q9PTQ7|DMRT1_CHICK	Doublesex- and mab-3-related transcription factor 1	doublesex and mab transcription factor a2	24	0.8889	0.8000	1.0000	1.0000
+sp|Q2SVN0|SSUB_BURTA	Aliphatic sulfonates import ATP-binding protein SsuB	aliphatic sulfonates import atp binding protein ssub	24	1.0000	1.0000	1.0000	1.0000
+sp|Q58FF6|H90B4_HUMAN	Putative heat shock protein HSP 90-beta 4	heat shock protein hsp 90	24	0.8571	1.0000	0.7500	1.0000
+sp|Q1XDG9|PETG_PYRYE	Cytochrome b6-f complex subunit 5	cytochrome b6 f complex subunit	22	1.0000	1.0000	1.0000	1.0000
+sp|Q4R544|ASB8_MACFA	Ankyrin repeat and SOCS box protein 8		0	0.0000	0.0000	0.0000	0.0000
+sp|P39969|BOI2_YEAST	BEM1-interacting protein 2	bem interacting protein	2	0.0000	0.0000	0.0000	1.0000
+sp|Q9PBK3|PSTS_XYLFA	Phosphate-binding protein PstS	phosphate binding protein psts	8	1.0000	1.0000	1.0000	1.0000
+sp|Q9JIL2|CCL28_MOUSE	C-C motif chemokine 28	c motif chemokine	2	1.0000	1.0000	1.0000	1.0000
+sp|Q2VL56|PAX9_SAGOE	Paired box protein Pax-9	paired box protein pax	10	1.0000	1.0000	1.0000	1.0000
+sp|B8G6Q6|RL15_CHLAD	Large ribosomal subunit protein uL15	large ribosomal subunit protein ul15	22	1.0000	1.0000	1.0000	1.0000
+sp|A9N8K3|RL35_COXBR	Large ribosomal subunit protein bL35	large ribosomal subunit protein bl35	20	1.0000	1.0000	1.0000	1.0000
+sp|B8ZM59|SEPF_STRPJ	Cell division protein SepF	cell division protein sepf	14	1.0000	1.0000	1.0000	1.0000
+sp|P18507|GBRG2_HUMAN	Gamma-aminobutyric acid receptor subunit gamma-2		19	0.0000	0.0000	0.0000	1.0000
+sp|Q4QM57|MOBA_HAEI8	Molybdenum cofactor guanylyltransferase	molybdenum cofactor guanylyltransferase	23	1.0000	1.0000	1.0000	1.0000
+sp|B4SV20|YAEP_SALNS	UPF0253 protein YaeP		0	0.0000	0.0000	0.0000	0.0000
+sp|Q81JI2|RS6_BACAN	Small ribosomal subunit protein bS6	small ribosomal subunit protein bs6	11	1.0000	1.0000	1.0000	1.0000
+sp|Q8BKN6|HS3SA_MOUSE	Heparan sulfate glucosamine 3-O-sulfotransferase 3A1	heparan sulfate glucosamine 3 o sulfotransferase	13	0.9091	1.0000	0.8333	1.0000
+sp|A8G848|HEM3_SERP5	Porphobilinogen deaminase	porphobilinogen deaminase	24	1.0000	1.0000	1.0000	1.0000
+sp|Q67KI0|HIS6_SYMTH	Imidazole glycerol phosphate synthase subunit HisF	imidazole glycerol phosphate synthase subunit hisf	24	1.0000	1.0000	1.0000	1.0000
+sp|P0DW62|CS12F_SYNPJ	CRISPR-associated endodeoxyribonuclease Cas12f1	crispr associated endodeoxyribonuclease cas12f1	1	1.0000	1.0000	1.0000	1.0000
+sp|Q9A2X3|RLMH_CAUVC	Ribosomal RNA large subunit methyltransferase H	ribosomal rna large subunit methyltransferase h	24	1.0000	1.0000	1.0000	1.0000
+sp|A6QFF7|MNHF1_STAAE	Na(+)/H(+) antiporter subunit F1		8	0.0000	0.0000	0.0000	1.0000
+sp|Q3T1I3|USBP1_RAT	Harmonin-binding protein USHBP1	harmonin binding protein ushbp	3	0.6667	0.6667	0.6667	1.0000
+sp|Q3C1A6|GAPN_STREI	NADP-dependent glyceraldehyde-3-phosphate dehydrogenase	nadp dependent glyceraldehyde phosphate dehydrogenase	24	1.0000	1.0000	1.0000	1.0000
+sp|Q6GI87|MECA_STAAR	Adapter protein MecA	adapter protein meca	11	1.0000	1.0000	1.0000	1.0000
+sp|D2PAJ7|TACY_LISM2	Listeriolysin O	streptolysin o	19	0.5000	0.5000	0.5000	0.5000
+sp|B2UTK2|MURC_HELPS	UDP-N-acetylmuramate--L-alanine ligase	udp n acetylmuramate l alanine ligase	20	1.0000	1.0000	1.0000	1.0000
+sp|B6YUH1|SYW_THEON	Tryptophan--tRNA ligase		24	0.0000	0.0000	0.0000	1.0000
+sp|Q02XY0|MURG_LACLS	UDP-N-acetylglucosamine--N-acetylmuramyl-(pentapeptide) pyrophosphoryl-undecaprenol N-acetylglucosamine transferase	udp n acetylglucosamine acetylmuramyl pentapeptide pyrophosphoryl undecaprenol transferase	22	1.0000	1.0000	1.0000	1.0000
+sp|A6TGZ7|ACTP_KLEP7	Cation/acetate symporter ActP		0	0.0000	0.0000	0.0000	0.0000
+sp|P42680|TEC_HUMAN	Tyrosine-protein kinase Tec	proto oncogene tyrosine protein kinase src	23	0.5000	0.4000	0.6667	0.6667
+sp|A2R6H1|OTAA_ASPNC	Highly reducing polyketide synthase otaA	highly reducing polyketide synthase	24	0.8889	1.0000	0.8000	1.0000
+sp|B5YZ66|ZAPB_ECO5E	Cell division protein ZapB		0	0.0000	0.0000	0.0000	0.0000
+sp|C0RFD3|GPDA_BRUMB	Glycerol-3-phosphate dehydrogenase [NAD(P)+]	glycerol phosphate dehydrogenase nad p	16	0.7273	0.8000	0.6667	1.0000
+sp|Q9FEX1|CONG2_LUPAL	Gamma conglutin 2	gamma conglutin	8	1.0000	1.0000	1.0000	1.0000
+sp|A5E0V1|SRR1_LODEL	Stress response regulator protein 1	stress response regulator protein	10	1.0000	1.0000	1.0000	1.0000
+sp|Q5F3A4|RELL1_CHICK	RELT-like protein 1	relt protein	10	1.0000	1.0000	1.0000	1.0000
+sp|Q1DLJ4|PESC_COCIM	Pescadillo homolog	pescadillo	24	1.0000	1.0000	1.0000	1.0000
+sp|P36634|SAPA_SALTY	Peptide transport periplasmic protein SapA	di tripeptide binding protein	16	0.0000	0.0000	0.0000	1.0000
+sp|P09358|MTD22_STREE	Type II methyltransferase M2.DpnII	type ii methyltransferase m	24	0.6667	0.7500	0.6000	0.8000
+sp|Q9D0I9|SYRC_MOUSE	Arginine--tRNA ligase, cytoplasmic	arginine trna ligase	20	0.8571	1.0000	0.7500	1.0000
+sp|Q7WZ28|PGK_MESH2	Phosphoglycerate kinase	phosphoglycerate kinase	24	1.0000	1.0000	1.0000	1.0000
+sp|A6QR54|JKIP1_BOVIN	Janus kinase and microtubule-interacting protein 1	janus kinase and microtubule interacting protein	3	1.0000	1.0000	1.0000	1.0000
+sp|Q9BRJ2|RM45_HUMAN	Large ribosomal subunit protein mL45	large ribosomal subunit protein ml45	7	1.0000	1.0000	1.0000	1.0000
+sp|Q927P1|TRUA_LISIN	tRNA pseudouridine synthase A	trna pseudouridine synthase a	19	1.0000	1.0000	1.0000	1.0000
+sp|C0HLC9|DRS34_PHYTB	Dermaseptin-3.4TR	dermaseptin	5	0.6667	1.0000	0.5000	0.6667
+sp|B7J0R6|MIAA_BORBZ	tRNA dimethylallyltransferase	trna dimethylallyltransferase	21	1.0000	1.0000	1.0000	1.0000
+sp|Q8LEQ0|RLA13_ARATH	Large ribosomal subunit protein P1y	large ribosomal subunit protein	20	0.8571	1.0000	0.7500	0.7500
+sp|Q2YYL6|RL15_STAAB	Large ribosomal subunit protein uL15	large ribosomal subunit protein ul15	10	1.0000	1.0000	1.0000	1.0000
+sp|O94312|PDP2_SCHPO	PWWP domain-containing protein2		0	0.0000	0.0000	0.0000	0.0000
+sp|A8T658|PCSK9_PONPY	Proprotein convertase subtilisin/kexin type 9	alkaline protease	11	0.0000	0.0000	0.0000	1.0000
+sp|Q6B8Z0|ARGB_GRATL	Acetylglutamate kinase	acetylglutamate kinase	24	1.0000	1.0000	1.0000	1.0000
+sp|A4QKQ2|RR15_CAPBU	Small ribosomal subunit protein uS15c	small ribosomal subunit protein us15c	14	1.0000	1.0000	1.0000	1.0000
+sp|Q6DGT7|NSE1_DANRE	Non-structural maintenance of chromosomes element 1 homolog	non structural maintenance of chromosomes element	7	1.0000	1.0000	1.0000	1.0000
+sp|Q1C5D9|ACPS_YERPA	Holo-[acyl-carrier-protein] synthase	holo acyl carrier protein synthase	15	0.6667	0.7500	0.6000	1.0000
+sp|B1NF19|C719D_ARGME	Trifunctional (S)-stylopine synthase/(S)-nandinine synthase/(S)-canadine synthase	cytochrome p450	24	0.0000	0.0000	0.0000	1.0000
+sp|Q0VKY4|UREF_ALCBS	Urease accessory protein UreF	urease accessory protein uref	24	1.0000	1.0000	1.0000	1.0000
+sp|P34989|OPSL_CALJA	Opsin, longwave 563 nm (Fragment)	red sensitive opsin	16	0.3333	0.3333	0.3333	0.3333
+sp|P01076|MCPI_SOLLC	Metallocarboxypeptidase inhibitor		0	0.0000	0.0000	0.0000	0.0000
+sp|A4FM36|RIMP_SACEN	Ribosome maturation factor RimP	ribosome maturation factor rimp	24	1.0000	1.0000	1.0000	1.0000
+sp|Q3JDR1|LOLB_NITOC	Outer-membrane lipoprotein LolB	outer membrane lipoprotein lolb	1	1.0000	1.0000	1.0000	1.0000
+sp|A1V6M0|IHFB_BURMS	Integration host factor subunit beta	integration host factor subunit beta	7	1.0000	1.0000	1.0000	1.0000
+sp|P0CT14|MTLD_PYRO7	Mannitol-1-phosphate 5-dehydrogenase	mannitol phosphate 5 dehydrogenase	23	1.0000	1.0000	1.0000	1.0000
+sp|Q6GI21|FOLD_STAAR	Bifunctional protein FolD	bifunctional protein fold	10	1.0000	1.0000	1.0000	1.0000
+sp|B0TLI8|DER_SHEHH	GTPase Der	gtpase der	15	1.0000	1.0000	1.0000	1.0000
+sp|P82798|ATRX_NOTEU	Chromatin remodeler ATRX (Fragment)	chromatin remodeler	5	0.8000	1.0000	0.6667	1.0000

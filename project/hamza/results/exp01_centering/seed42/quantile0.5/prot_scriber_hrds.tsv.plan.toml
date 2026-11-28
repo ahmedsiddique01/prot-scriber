@@ -1,0 +1,115 @@
+# What prot-scriber did, in full: every setting it resolved to and a hash of every
+# byte it read. Replay it with
+#
+#     prot-scriber --plan <this file>
+#
+# The regular expressions are written out rather than named, so this does not depend
+# on what a later prot-scriber calls its defaults.
+
+prot_scriber_version = "0.3.0"
+
+[run]
+mode = "sequence"
+output = "results/exp01_centering/seed42/quantile0.5/prot_scriber_hrds.tsv"
+threads = 8
+exclude_not_annotated = false
+unsorted_input = false
+
+[scoring]
+split_regex = '''([()\[\]{}<>+*^_\-/|\\;,':.\s]+)'''
+center_at = 0.5
+non_informative_words_regexs = [
+    '(?i)\bthe\b',
+    '(?i)\band\b',
+    '(?i)\bor\b',
+    '(?i)\bfrom\b',
+    '(?i)\bto\b',
+    '(?i)\bmember\b',
+    '(?i)\bprotein\b',
+    '(?i)\bgene\b',
+    '(?i)\btair\b',
+    '^\d+$',
+]
+polish_capture_replace_pairs = [
+    [
+    '(?i)\s*\b(and|or|the|from|to)\b\s*$',
+    "",
+],
+    [
+    "~",
+    "",
+],
+]
+
+[[db]]
+name = "week01_hits_id90"
+path = "material/week01_hits_id90.tsv"
+digest = "5abf189451de243fbe6f895bdd30a2755dee165c7353ab95ad4a03bf4cce8b30"
+field_separator = "\t"
+qacc_column = 0
+sacc_column = 1
+stitle_column = 2
+columns = 3
+blacklist_regexs = [
+    '(?i)\bsimilar\s+to',
+    '(?i)\bprobable\b',
+    '(?i)\bputative\b',
+    '(?i)\bpredicted\b',
+    '(?i)\buncharacterized\b',
+    '(?i)\bunknown\b',
+    '(?i)\bhypothetical\b',
+    '(?i)\bunnamed\b',
+    '(?i)\bfragment\b',
+    '(?i)\bwhole\s+genome\s+shotgun\s+sequence\b',
+    '(?i)\bclone\b',
+    '(?i)^\s*[a-z][a-z0-9_.]*\d{4,}[a-z0-9_.]*\s*$',
+]
+filter_regexs = [
+    '(?i)low\s+quality\s+protein:',
+    '(?i)\s(OS|OX|GN|PE|SV)=.*$',
+    "(?i)OS.*[.].*protein",
+    "(?i)contains.*",
+    "IPR.*",
+    '\b\S+\|\S+\|\S+',
+    '\w{2,}\d{1,2}[gGmMcC]\d+(\.\d+)*',
+    '\b(\w*\d\w*_\w+|\w+_\w*\d\w*)\b',
+    '(?i)\b\d+(\.\d+)?\s*kda\b',
+    '\b\[.*',
+    '^(\s|/|\(|\)|-|\+|\*|,|;|\.|:|\||\d)+$',
+    '(?i)-?\blike\b',
+    '(?i)\bsimilar\b',
+    '(?i)\bcontig\b',
+    '(?i)\brelated\b',
+    '(?i)\bremark\b',
+    '(?i)\b\w?orf(\w?|\d+)\b',
+    '(?i)\bisoform\s+X\d+\b',
+    '(?i)\bisoform\b',
+    '(?i)\bhomolog\b',
+    '(?i)\bblast:\b',
+]
+capture_replace_pairs = [
+    [
+    '(?i)\b(?P<first>duf|pf|ipr|pthr|go|kegg|ec)(?P<second>[0-9:]+)\b',
+    "$first~$second",
+],
+    [
+    '(?i)\b(?P<first>[a-z]{3,})[-.,\d]+\b',
+    "$first ",
+],
+    [
+    '(^|\s+)[-.\d]+(\s+|$)',
+    " ",
+],
+    [
+    '(?i)\b[a-z][a-z0-9.]*\d{4,}[a-z0-9.]*\b',
+    "",
+],
+    [
+    '(?i)\b(?P<first>\b\w+\b)(?P<spacer>.*)\b\k<first>\b',
+    "$first$spacer",
+],
+    [
+    '\s{2,}',
+    " ",
+],
+]
