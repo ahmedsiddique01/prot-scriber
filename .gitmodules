@@ -1,0 +1,3 @@
+[submodule "prot-scriber"]
+	path = prot-scriber
+	url = https://github.com/asishallab-group/prot-scriber
