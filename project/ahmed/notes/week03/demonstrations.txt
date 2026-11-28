@@ -1,0 +1,71 @@
+=== Fixture F1 (12-protein shipped fixture) ===
+Items 3/4 (n-grams, synonyms): unchanged vs pre-week-3 baseline -- precision=0.8929 recall=0.9167 f1=0.9000 (SwissProt only), 1.0/1.0/1.0 (with trEMBL). No title in this fixture happens to use these patterns.
+Item 5 (typos): unchanged, same numbers as above -- curated SwissProt titles have no real typos.
+Item 2 (functional words): unchanged, same numbers as above -- no dangling connector in this fixture's titles.
+Item 1 (minimum-support centering, -q -1), SwissProt only:  precision=0.7366 recall=0.7917 f1=0.7571  (worse than the 0.90 default mean)
+Item 1 (minimum-support centering, -q -1), with trEMBL:     precision=0.9643 recall=0.9636 f1=0.9573  (worse than the 1.00 default mean)
+
+=== Item 5: typo merge ('kinasa' -> 'kinase') ===
+== q1 (query) ==
+description  receptor kinase
+score        1.3863
+chosen from  3 hit descriptions, 2 informative words, 1 distinct phrase
+
+phrases, best first
+     1.3863  receptor kinase   <- chosen
+
+word scores, best first
+     0.6931  kinase                    seen 3 times
+     0.6931  receptor                  seen 3 times
+
+hit descriptions, in the order they were scored
+     1  s1
+        description  receptor kinase
+        proposes     receptor kinase  (1.3863)
+     2  s2
+        description  receptor kinase
+        proposes     receptor kinase  (1.3863)
+     3  s3
+        description  receptor kinasa
+        proposes     receptor kinase  (1.3863)
+
+
+=== Item 2: dangling 'and' trimmed ===
+== q1 (query) ==
+description  arm repeat protein interacting
+score        0.1705
+chosen from  3 hit descriptions, 6 informative words, 1 distinct phrase
+
+phrases, best first
+     0.1705  arm repeat protein interacting   <- chosen
+
+word scores, best first
+     0.0568  arm                       seen 3 times
+     0.0568  interacting               seen 3 times
+     0.0568  repeat                    seen 3 times
+    -0.0302  abc                       seen 2 times
+    -0.0302  with                      seen 2 times
+    -0.1102  binding                   seen 1 time
+
+hit descriptions, in the order they were scored
+     1  s1
+        description  arm repeat protein interacting with abc
+        not scored   protein
+        proposes     arm repeat protein interacting  (0.1705)
+     2  s2
+        description  arm repeat protein interacting with abc
+        not scored   protein
+        proposes     arm repeat protein interacting  (0.1705)
+     3  s3
+        description  arm repeat protein interacting and binding
+        not scored   protein, and
+        proposes     arm repeat protein interacting  (0.1705)
+
+
+=== Item 1: minimum-support declines to guess from a 3-way tie, where the default mean guesses 'bar' ===
+--- default ---
+Annotee-Identifier	Human-Readable-Description
+q1	bar
+--- -q -1 (minimum-support) ---
+Annotee-Identifier	Human-Readable-Description
+q1	unknown protein

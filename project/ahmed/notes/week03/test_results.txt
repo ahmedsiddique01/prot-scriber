@@ -1,0 +1,10 @@
+"/Users/ahmed/ADAM/prot-scriber/.github": No such file or directory (os error 2)
+
+
+failures:
+    a_thread_count_the_system_refuses_is_not_reported_as_a_bug
+    nothing_points_at_the_manual_the_topics_replaced
+
+test result: FAILED. 141 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.44s
+
+error: test failed, to rerun pass `--test cli`
