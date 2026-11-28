@@ -8,7 +8,7 @@
 //! hits of the one protein being annotated, and nothing else -- and the statistics must not differ
 //! between them.
 
-use crate::default::CENTER_AT_MEAN;
+use crate::default::{CENTER_AT_MEAN, CENTER_AT_MINIMUM_SUPPORT};
 use crate::hrd::description::matches_any_regex;
 use crate::hrd::stats::{mean, quantile};
 use regex::Regex;
@@ -97,27 +97,37 @@ impl Corpus {
     }
 
     /// The constant the scores are centered at: the `tau`-th quantile of the inverse information
-    /// contents, taken over the distinct words rather than over their occurrences, or their mean
-    /// if `tau` is `CENTER_AT_MEAN`.
+    /// contents, taken over the distinct words rather than over their occurrences; their mean if
+    /// `tau` is `CENTER_AT_MEAN`; or `minimum_support_centre` if `tau` is
+    /// `CENTER_AT_MINIMUM_SUPPORT`.
     ///
     /// This constant is the whole of the selection -- a word is worth having exactly when its
     /// inverse information content is above it -- so where it is put is where the line between a
     /// word worth saying and a word not worth saying is drawn.
     ///
     /// Zero when every word was seen equally often, because then every word is worth the same and
-    /// centering would leave nothing at all above the line.
+    /// centering would leave nothing at all above the line -- EXCEPT under
+    /// `CENTER_AT_MINIMUM_SUPPORT`, which is checked first and returns before this rule can apply.
+    /// A query whose every word happens to be tied at count one is the exact case that mode exists
+    /// to exclude, not rescue: every one of them is still a single hit's own word, which is "rare,
+    /// and thus likely protein-specific" whether or not it happens to tie with the query's other
+    /// single-hit words. See `minimum_support_centre`, which decides this case entirely on its own.
     ///
     /// # Arguments
     ///
-    /// * `tau` - The quantile, between zero and one, or `CENTER_AT_MEAN` for the mean.
+    /// * `tau` - The quantile, between zero and one; `CENTER_AT_MEAN` for the mean; or
+    ///   `CENTER_AT_MINIMUM_SUPPORT` for a fixed, occurrence-based floor.
     pub fn centre(&self, tau: f64) -> f64 {
+        if tau == CENTER_AT_MINIMUM_SUPPORT {
+            return self.minimum_support_centre();
+        }
         if self.counts.is_empty() || self.counts.values().min() == self.counts.values().max() {
             return 0.0;
         }
         if tau != CENTER_AT_MEAN && !(0.0..=1.0).contains(&tau) {
             panic!(
-                "\n\nCannot compute quantile {:?} because it is not a valid value between zero and one (inclusive) or the literal {} for the mean.\n\n",
-                tau, CENTER_AT_MEAN
+                "\n\nCannot compute quantile {:?} because it is not a valid value between zero and one (inclusive), the literal {} for the mean, or the literal {} for the minimum-support floor.\n\n",
+                tau, CENTER_AT_MEAN, CENTER_AT_MINIMUM_SUPPORT
             );
         }
         let mut iics: Vec<f64> = self
@@ -141,6 +151,30 @@ impl Corpus {
         } else {
             quantile(&mut iics, tau)
         }
+    }
+
+    /// The inverse information content a word would have if it were counted exactly TWICE among
+    /// this corpus's word-tokens -- `CENTER_AT_MINIMUM_SUPPORT`'s alternative to the mean or a
+    /// quantile.
+    ///
+    /// Unlike either of those, this does not depend on what the OTHER distinct words of this
+    /// corpus happen to be worth, nor on how many hits or distinct words there are besides the one
+    /// being scored: it is a fixed function of `self.tokens` alone, because a word counted `c`
+    /// times always has share `c / self.tokens` whatever else was counted. A word counted once
+    /// therefore always scores below this centre, one counted twice always scores exactly at it,
+    /// and one counted three or more times always scores above it -- which is the "assign negative
+    /// scores to rare words" this centring mode exists for: a word a SINGLE hit could have
+    /// contributed on its own is rare by construction, not merely rare relative to whatever this
+    /// query's other words happen to look like.
+    ///
+    /// Zero when there are not even two tokens to centre two occurrences against, the same
+    /// "nothing to centre on" answer the all-tied-counts case in `centre` already gives.
+    fn minimum_support_centre(&self) -> f64 {
+        if self.tokens <= 2 {
+            return 0.0;
+        }
+        let p = 2.0 / self.tokens as f64;
+        -f64::log(1. - p, std::f64::consts::E)
     }
 
     /// What each word is worth: its inverse information content less the centre, so that a word
@@ -266,6 +300,55 @@ mod tests {
             corpus.centre(CENTER_AT_MEAN),
             epsilon = 1e-12
         );
+    }
+
+    /// A word counted exactly twice always sits at `CENTER_AT_MINIMUM_SUPPORT`'s centre, whatever
+    /// else the corpus holds besides it -- unlike the mean or a quantile, which move when the
+    /// corpus's other words do.
+    #[test]
+    fn minimum_support_centres_on_a_word_counted_exactly_twice() {
+        // 10 tokens total, "receptor" counted twice: p = 2/10 = 0.2, iic = -ln(0.8).
+        let corpus = corpus_of(&[
+            "kinase", "kinase", "kinase", "kinase", "kinase", "kinase",
+            "receptor", "receptor",
+            "protein", "phytosulfokine",
+        ]);
+        let expected_centre = -f64::log(1.0 - 2.0 / 10.0, std::f64::consts::E);
+        assert_abs_diff_eq!(expected_centre, corpus.centre(CENTER_AT_MINIMUM_SUPPORT), epsilon = 1e-12);
+        let scores = corpus.scores(CENTER_AT_MINIMUM_SUPPORT);
+        // Counted twice: exactly at the centre.
+        assert_abs_diff_eq!(0.0, scores["receptor"], epsilon = 1e-12);
+        // Counted once: below it, whatever its raw iic looks like relative to the OTHER words --
+        // this is the point of the mode, so both single-occurrence words are checked.
+        assert!(scores["protein"] < 0.0);
+        assert!(scores["phytosulfokine"] < 0.0);
+        // Counted six times: above it.
+        assert!(scores["kinase"] > 0.0);
+    }
+
+    /// The centre is a fixed function of the token total alone: two corpora that agree on how many
+    /// tokens there are, but disagree on everything else about them, still agree on this centre.
+    #[test]
+    fn minimum_support_centre_does_not_depend_on_the_other_words_of_the_corpus() {
+        let ten_tokens_a = corpus_of(&[
+            "kinase", "kinase", "kinase", "kinase", "kinase", "kinase",
+            "receptor", "receptor", "protein", "phytosulfokine",
+        ]);
+        let ten_tokens_b = corpus_of(&[
+            "x", "x", "x", "x", "x", "x", "x", "x",
+            "y", "z",
+        ]);
+        assert_eq!(
+            ten_tokens_a.centre(CENTER_AT_MINIMUM_SUPPORT),
+            ten_tokens_b.centre(CENTER_AT_MINIMUM_SUPPORT)
+        );
+    }
+
+    /// Fewer than two tokens total falls back to zero: there is no meaningful "twice" to centre on.
+    #[test]
+    fn minimum_support_centre_of_too_few_tokens_is_zero() {
+        assert_eq!(0.0, Corpus::default().centre(CENTER_AT_MINIMUM_SUPPORT));
+        assert_eq!(0.0, corpus_of(&["kinase"]).centre(CENTER_AT_MINIMUM_SUPPORT));
     }
 
     #[test]

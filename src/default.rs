@@ -76,6 +76,27 @@ pub const FUNCTIONAL_WORDS: [&str; 6] = ["the", "and", "or", "from", "to", "of"]
 /// places is one edit away from meaning two things.
 pub const CENTER_AT_MEAN: f64 = 50.0;
 
+/// The value of `-q` that means "centre the word scores at a fixed, occurrence-based floor
+/// instead of at this query's own mean or a quantile of it": a word counted exactly twice among
+/// this query's informative word-tokens sits at the centre, three or more scores above it, and
+/// one -- a word a single hit could have contributed on its own, and so the kind of rare,
+/// protein-specific word that has no business in a description meant to cover more than one hit
+/// -- scores below it. See `Corpus::minimum_support_centre`.
+///
+/// Experimental, and deliberately NOT the default: unlike the mean or a quantile, this does not
+/// adapt to how many hits or distinct words a query happens to have, which is what makes it
+/// "stable" in the sense asked for, but also means it has not been measured at the scale the
+/// shipped default has. A quantile lies in `[0, 1]` and `CENTER_AT_MEAN` is the literal 50, so any
+/// value outside both is free for a second sentinel; this one is the literal -1.
+///
+/// Scoring a word negative is not the same as it never reaching the output: a word below centre
+/// standing next to a non-informative one can still be carried into the chosen phrase for free,
+/// whichever mode produced that negative score
+/// (`hrd::tests::a_phrase_can_keep_a_word_whose_score_it_leaves_out` characterises why). This
+/// mode changes which words score below the line; it does not change what phrase SELECTION does
+/// once they have.
+pub const CENTER_AT_MINIMUM_SUPPORT: f64 = -1.0;
+
 /// The default argument `AnnotationProcess.center_iic_at_quantile` to be used for centering
 /// the inverse information content values of words: the mean. Written as `CENTER_AT_MEAN`, so that
 /// the default is the mean by construction, which is what the help and `prot-scriber doc

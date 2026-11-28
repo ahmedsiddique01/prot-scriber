@@ -363,6 +363,8 @@ fn report_dry_run(
         "  centre scores at {}",
         if annotation_process.center_iic_at_quantile == default::CENTER_AT_MEAN {
             String::from("the mean")
+        } else if annotation_process.center_iic_at_quantile == default::CENTER_AT_MINIMUM_SUPPORT {
+            String::from("the minimum-support floor")
         } else {
             format!("quantile {}", annotation_process.center_iic_at_quantile)
         }

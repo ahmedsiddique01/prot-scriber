@@ -17,8 +17,8 @@
 pub use crate::doc::Topic;
 pub use crate::input::assets::DefaultList;
 use crate::default::{
-    CENTER_AT_MEAN, CENTER_INVERSE_INFORMATION_CONTENT_AT_QUANTILE, SPLIT_DESCRIPTION_REGEX,
-    SSSR_TABLE_FIELD_SEPARATOR,
+    CENTER_AT_MEAN, CENTER_AT_MINIMUM_SUPPORT, CENTER_INVERSE_INFORMATION_CONTENT_AT_QUANTILE,
+    SPLIT_DESCRIPTION_REGEX, SSSR_TABLE_FIELD_SEPARATOR,
 };
 use crate::input::seq_sim_table::{Header, Stage};
 pub use crate::output::table::OutputFormat;
@@ -752,8 +752,9 @@ pub struct ExplainWhat {
 
 
 /// Parses the `--center-inverse-word-information-content-at-quantile` argument, which is valid
-/// only as a quantile in `[0, 1]` or as `CENTER_AT_MEAN` (50), meaning "center at the mean
-/// instead".
+/// only as a quantile in `[0, 1]`, as `CENTER_AT_MEAN` (50), meaning "center at the mean
+/// instead", or as `CENTER_AT_MINIMUM_SUPPORT` (-1), meaning "center at a fixed, occurrence-based
+/// floor instead".
 /// Handing this to `clap` means an invalid value is reported as a command line error before any
 /// work starts, rather than as a panic once the annotation process is already running.
 ///
@@ -765,12 +766,13 @@ fn parse_center_at_quantile(arg: &str) -> Result<f64, String> {
         .trim()
         .parse()
         .map_err(|_| format!("{:?} is not a real number", arg))?;
-    if tau == CENTER_AT_MEAN || (0.0..=1.0).contains(&tau) {
+    if tau == CENTER_AT_MEAN || tau == CENTER_AT_MINIMUM_SUPPORT || (0.0..=1.0).contains(&tau) {
         Ok(tau)
     } else {
         Err(format!(
-            "must be between zero and one (both inclusive), or the literal {} to center at the mean",
-            CENTER_AT_MEAN
+            "must be between zero and one (both inclusive), the literal {} to center at the mean, \
+             or the literal {} to center at the minimum-support floor",
+            CENTER_AT_MEAN, CENTER_AT_MINIMUM_SUPPORT
         ))
     }
 }
@@ -966,9 +968,10 @@ pub struct Args {
         short = 'q',
         long,
         value_name = "QUANTILE",
+        allow_hyphen_values = true, // so CENTER_AT_MINIMUM_SUPPORT, '-1', is not read as another flag
         value_parser = parse_center_at_quantile,
-        help = format!("Either a number element [0,1] or {}. The quantile or mean to be used for centering.", CENTER_AT_MEAN),
-        long_help = format!("Where the word scores of a query are centred. Each word gets an inverse information content, -ln(1 - p) for its share p of the query's counted words, and the centre is subtracted from it, so that words the hits share more often than is typical for this query score above zero and rarer ones below. A number between zero and one takes that quantile of the values of the query's distinct words (0.5 is their median); the literal {} takes their mean instead. Default is {}, the mean. Note that this is an expert option.", CENTER_AT_MEAN, CENTER_INVERSE_INFORMATION_CONTENT_AT_QUANTILE)
+        help = format!("A number element [0,1], {}, or {}. The quantile, mean or minimum-support floor to be used for centering.", CENTER_AT_MEAN, CENTER_AT_MINIMUM_SUPPORT),
+        long_help = format!("Where the word scores of a query are centred. Each word gets an inverse information content, -ln(1 - p) for its share p of the query's counted words, and the centre is subtracted from it, so that words the hits share more often than is typical for this query score above zero and rarer ones below. A number between zero and one takes that quantile of the values of the query's distinct words (0.5 is their median); the literal {} takes their mean instead. The literal {} takes a fixed, occurrence-based floor instead: a word counted twice among the query's word-tokens sits at it, so a word a single hit could have contributed on its own always scores below it, whatever else the query's hits happen to say. Experimental, and not the default, because unlike the mean or a quantile it does not adapt to how many hits or distinct words a query has. Default is {}, the mean. Note that this is an expert option.", CENTER_AT_MEAN, CENTER_AT_MINIMUM_SUPPORT, CENTER_INVERSE_INFORMATION_CONTENT_AT_QUANTILE)
     )]
     pub center_inverse_word_information_content_at_quantile: Option<f64>,
 
