@@ -443,8 +443,17 @@ mod tests {
         assert_eq!(named(crate::input::assets::FILTER_STITLE_REGEXS_UNIREF, "uniref"), 18);
         assert_eq!(named(crate::input::assets::FILTER_STITLE_REGEXS_REFSEQ, "refseq"), 21);
         assert_eq!(named(crate::input::assets::FILTER_STITLE_REGEXS_PDB, "pdb"), 18);
-        assert_eq!(CAPTURE_REPLACE_DESCRIPTION_PAIRS.len(), 6);
-        assert_eq!(POLISH_CAPTURE_REPLACE_PAIRS.len(), 2);
+        // 6 until 28.11.2026, when eight pairs were added: 'zinc finger' and 'ATP-binding
+        // cassette' are joined into one token each (the first two n-gram/synonym rules this list
+        // has), the four Greek letters common in gene nomenclature (alpha, beta, gamma, delta)
+        // are normalised to their spelled-out Latin name, and 'sulphate'/'sulphur' are normalised
+        // to their American spelling.
+        assert_eq!(CAPTURE_REPLACE_DESCRIPTION_PAIRS.len(), 14);
+        // 2 until 28.11.2026, when a third pair was added: the backtick sentinel the new
+        // 'zinc finger' pair above joins with is polished to a space rather than deleted, which is
+        // what the existing tilde sentinel does for a domain accession -- the two must polish
+        // differently, so they cannot share one sentinel character.
+        assert_eq!(POLISH_CAPTURE_REPLACE_PAIRS.len(), 3);
     }
 
     /// A list may carry comments and blank lines, because a list is documentation as much as it is
