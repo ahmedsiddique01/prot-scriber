@@ -48,6 +48,9 @@ pub struct Scoring<'a> {
     /// The quantile of the word scores that the line between worth saying and not worth saying is
     /// drawn at, or `CENTER_AT_MEAN` for their mean.
     pub center_at_quantile: f64,
+    /// When set, centre instead at the value of a word seen in this share of the hits (see
+    /// `Corpus::centre_at_hit_share`), and `center_at_quantile` is not used.
+    pub center_at_hit_share: Option<f64>,
 }
 
 /// A phrase, i.e. a run of words taken from one description, and what it scored.
@@ -186,7 +189,10 @@ pub fn generate_human_readable_description(
     }
 
     // How far above what these hits mostly say each word is, which is the whole of the selection.
-    let ciic: HashMap<String, f64> = corpus.scores(scoring.center_at_quantile);
+    let ciic: HashMap<String, f64> = match scoring.center_at_hit_share {
+        Some(share) => corpus.scores_at_hit_share(share),
+        None => corpus.scores(scoring.center_at_quantile),
+    };
     annotation.words = {
         let mut words: Vec<WordScore> = ciic
             .iter()
@@ -419,6 +425,7 @@ mod tests {
             split_regex: &SPLIT_DESCRIPTION_REGEX,
             non_informative_words_regexs: &NON_INFORMATIVE_WORDS_REGEXS,
             center_at_quantile: CENTER_INVERSE_INFORMATION_CONTENT_AT_QUANTILE,
+            center_at_hit_share: None,
         }
     }
 

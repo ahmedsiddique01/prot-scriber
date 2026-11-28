@@ -751,6 +751,25 @@ pub struct ExplainWhat {
 }
 
 
+/// Parses the `--center-at-hit-share` argument, valid only strictly between zero and one: at zero
+/// every word would score above the line, at one none could. Checked here, like the quantile below,
+/// so that a bad value is a command line error rather than a panic mid-run.
+///
+/// # Arguments
+///
+/// * `arg` - The argument value as given on the command line.
+fn parse_hit_share(arg: &str) -> Result<f64, String> {
+    let share: f64 = arg
+        .trim()
+        .parse()
+        .map_err(|_| format!("{:?} is not a real number", arg))?;
+    if share > 0.0 && share < 1.0 {
+        Ok(share)
+    } else {
+        Err(String::from("must be between zero and one (both exclusive)"))
+    }
+}
+
 /// Parses the `--center-inverse-word-information-content-at-quantile` argument, which is valid
 /// only as a quantile in `[0, 1]` or as `CENTER_AT_MEAN` (50), meaning "center at the mean
 /// instead".
@@ -975,6 +994,18 @@ pub struct Args {
     #[arg(
         help_heading = SCORING_HEADING,
         hide_short_help = true,
+        long,
+        value_name = "SHARE",
+        value_parser = parse_hit_share,
+        conflicts_with = "center_inverse_word_information_content_at_quantile",
+        help = "Centre word scores at a word seen in this share (0 to 1) of the hits, instead of at the mean.",
+        long_help = "Centre the word scores at a fixed line instead of at the mean of the query's own word values: the value a word would have if it were seen once in this share of the query's hits. A word seen in fewer of the hits -- a rare word, specific to some of them -- scores below zero; one seen in more scores above. Unlike the mean, this line does not move when one word is added, removed or very common. A query with a single hit keeps its whole cleaned title, and one whose hits are so diverse that no word reaches the line falls back to the mean. Must lie between zero and one, both exclusive; cannot be combined with -q. Note that this is an expert option."
+    )]
+    pub center_at_hit_share: Option<f64>,
+
+    #[arg(
+        help_heading = SCORING_HEADING,
+        hide_short_help = true,
         short = 'w',
         long,
         value_name = "SOURCE",
@@ -1088,6 +1119,7 @@ pub struct Args {
             "db_filter", "db_capture_replace", "seq_families", "seq_family_id_genes_separator",
             "seq_family_gene_ids_separator", "annotate_non_family_queries",
             "description_split_regex", "center_inverse_word_information_content_at_quantile",
+            "center_at_hit_share",
             "non_informative_words_regexs", "polish_capture_replace_pairs", "n_threads",
             "exclude_not_annotated_queries", "unsorted_input", "output", "plan_out",
         ],

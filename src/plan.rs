@@ -51,6 +51,10 @@ pub struct Scoring {
     pub split_regex: String,
     /// `default::CENTER_AT_MEAN` (50) means "centre at the mean" rather than at a quantile.
     pub center_at: f64,
+    /// Set when the run centred at a share of the hits instead (`--center-at-hit-share`); then
+    /// `center_at` was not used. Absent from plans written before the option existed.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub center_at_hit_share: Option<f64>,
     pub non_informative_words_regexs: Vec<String>,
     pub polish_capture_replace_pairs: Vec<(String, String)>,
 }
@@ -123,6 +127,7 @@ impl Plan {
             scoring: Scoring {
                 split_regex: process.description_split_regex.as_str().to_string(),
                 center_at: process.center_iic_at_quantile,
+                center_at_hit_share: process.center_at_hit_share,
                 non_informative_words_regexs: strings(&process.non_informative_words_regexs),
                 polish_capture_replace_pairs: pairs(&process.polish_capture_replace_pairs),
             },
@@ -237,6 +242,7 @@ impl TryFrom<&Plan> for AnnotationProcess {
         process.exclude_not_annotated_from_output = plan.run.exclude_not_annotated;
         process.buffer_unsorted_input = plan.run.unsorted_input;
         process.center_iic_at_quantile = plan.scoring.center_at;
+        process.center_at_hit_share = plan.scoring.center_at_hit_share;
         // All four, not one. Three of these were recorded and then ignored, so a replay scored with
         // whatever THIS prot-scriber calls its defaults -- which is the one thing the doc comment
         // above promises it does not do.
@@ -429,6 +435,7 @@ mod tests {
             scoring: Scoring {
                 split_regex: String::from(r"[;]+"),
                 center_at: 0.75,
+                center_at_hit_share: Some(0.3),
                 non_informative_words_regexs: vec![String::from(r"(?i)^dehydrogenase$")],
                 polish_capture_replace_pairs: vec![(String::from(r"\s+$"), String::from(""))],
             },

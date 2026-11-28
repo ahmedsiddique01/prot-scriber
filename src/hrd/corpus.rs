@@ -22,6 +22,9 @@ use std::collections::HashMap;
 pub struct Corpus {
     counts: HashMap<String, u64>,
     tokens: u64,
+    /// How many descriptions contributed at least one counted word: the number of hits that had
+    /// something to say. `centre_at_hit_share` draws its line relative to it.
+    descriptions: u64,
 }
 
 impl Corpus {
@@ -53,10 +56,15 @@ impl Corpus {
     ///   Such a word is not counted at all: it is worth a fixed minimum wherever it stands, so it
     ///   has no frequency to speak of.
     pub fn observe_description(&mut self, words: &[String], non_informative: &[Regex]) {
+        let mut counted_any = false;
         for word in words {
             if self.knows(word) || !matches_any_regex(word, non_informative) {
                 self.observe(word);
+                counted_any = true;
             }
+        }
+        if counted_any {
+            self.descriptions += 1;
         }
     }
 
@@ -150,7 +158,60 @@ impl Corpus {
     ///
     /// * `tau` - The quantile to centre at; see `centre`.
     pub fn scores(&self, tau: f64) -> HashMap<String, f64> {
-        let centre = self.centre(tau);
+        self.scores_around(self.centre(tau))
+    }
+
+    /// A centre that does not move with the other words: the inverse information content a word
+    /// would have if it occurred once in `share` of the hits, i.e. `-ln(1 - share * n / tokens)`
+    /// for `n` hits that contributed a counted word.
+    ///
+    /// The mean (or a quantile) of the words' own values shifts whenever one word is added, removed
+    /// or very dominant, and so flips other words across the line. This centre depends only on how
+    /// many hits there are and how many words they hold. Its meaning is fixed: a word seen in fewer
+    /// than `share` of the hits is rare, i.e. specific to some of them, and scores below zero; a
+    /// word seen in more of them scores above.
+    ///
+    /// A single hit is never centred away: `share * 1 < 1`, so every word it holds scores above
+    /// zero and it is described by its whole cleaned title, as with the mean. Words seen equally
+    /// often are not centred either, for the same reason as in `centre`.
+    ///
+    /// # Arguments
+    ///
+    /// * `share` - Between zero and one (both exclusive): the share of hits a word must be seen in
+    ///   to score above zero.
+    pub fn centre_at_hit_share(&self, share: f64) -> f64 {
+        if !(share > 0.0 && share < 1.0) {
+            panic!(
+                "\n\nCannot centre at hit share {:?}: it must lie between zero and one (both exclusive).\n\n",
+                share
+            );
+        }
+        if self.counts.is_empty() || self.counts.values().min() == self.counts.values().max() {
+            return 0.0;
+        }
+        // Every counted hit adds at least one token, so tokens >= descriptions and the fraction
+        // below stays under `share`, well away from the pole of the logarithm at one:
+        let p = share * self.descriptions as f64 / self.tokens as f64;
+        -f64::ln(1. - p)
+    }
+
+    /// What each word is worth against the centre `centre_at_hit_share` puts at `share`.
+    ///
+    /// Unless no word at all reaches that line -- hits so diverse that none of their words is seen
+    /// in `share` of them. Then every informative word would score below zero, and only a phrase
+    /// of non-informative words ('containing protein') could still be proposed. Such a query falls
+    /// back to the mean, as without this option.
+    pub fn scores_at_hit_share(&self, share: f64) -> HashMap<String, f64> {
+        let centre = self.centre_at_hit_share(share);
+        let any_above = self.counts.keys().any(|word| self.iic(word).unwrap() > centre);
+        if any_above {
+            self.scores_around(centre)
+        } else {
+            self.scores(CENTER_AT_MEAN)
+        }
+    }
+
+    fn scores_around(&self, centre: f64) -> HashMap<String, f64> {
         self.counts
             .keys()
             .map(|word| (word.clone(), self.iic(word).unwrap() - centre))
@@ -266,6 +327,93 @@ mod tests {
             corpus.centre(CENTER_AT_MEAN),
             epsilon = 1e-12
         );
+    }
+
+    /// A corpus built the way annotation builds it: one `observe_description` per hit title.
+    fn corpus_of_hits(hits: &[&[&str]]) -> Corpus {
+        let mut corpus = Corpus::default();
+        for hit in hits {
+            let words: Vec<String> = hit.iter().map(|w| w.to_string()).collect();
+            corpus.observe_description(&words, &[]);
+        }
+        corpus
+    }
+
+    #[test]
+    fn only_descriptions_with_a_counted_word_are_hits_that_count() {
+        let not_informative = [Regex::new("^protein$").unwrap()];
+        let mut corpus = Corpus::default();
+        corpus.observe_description(&["protein".to_string()], &not_informative);
+        assert_eq!(0, corpus.descriptions);
+        corpus.observe_description(&["kinase".to_string(), "protein".to_string()], &not_informative);
+        assert_eq!(1, corpus.descriptions);
+    }
+
+    #[test]
+    fn at_hit_share_a_word_in_few_hits_scores_below_zero() {
+        // Four hits. 'kinase' is in all of them, 'receptor' in three, 'feronia' in one only:
+        let corpus = corpus_of_hits(&[
+            &["receptor", "kinase", "feronia"],
+            &["receptor", "kinase"],
+            &["receptor", "kinase"],
+            &["kinase"],
+        ]);
+        // 8 tokens, 4 hits; at share 0.5 the line is a word seen twice: -ln(1 - 0.5 * 4 / 8)
+        assert_abs_diff_eq!(-f64::ln(1.0 - 2.0 / 8.0), corpus.centre_at_hit_share(0.5), epsilon = 1e-12);
+        let scores = corpus.scores_at_hit_share(0.5);
+        assert!(scores["kinase"] > 0.0);
+        assert!(scores["receptor"] > 0.0);
+        assert!(scores["feronia"] < 0.0);
+    }
+
+    #[test]
+    fn at_hit_share_the_centre_does_not_move_with_a_dominant_word() {
+        // The same rare word, once next to a modest common word and once next to a dominant one.
+        // The mean is dragged up by the dominant word; the hit share centre is not, beyond the
+        // tokens it adds.
+        let modest = corpus_of_hits(&[&["kinase", "rare"], &["kinase"], &["kinase"], &["kinase"]]);
+        let dominant = corpus_of_hits(&[
+            &["kinase", "kinase", "kinase", "rare"],
+            &["kinase", "kinase", "kinase"],
+            &["kinase", "kinase", "kinase"],
+            &["kinase", "kinase", "kinase"],
+        ]);
+        for corpus in [&modest, &dominant] {
+            assert!(corpus.scores_at_hit_share(0.5)["rare"] < 0.0);
+            assert!(corpus.scores_at_hit_share(0.5)["kinase"] > 0.0);
+        }
+    }
+
+    #[test]
+    fn at_hit_share_a_single_hit_keeps_its_whole_title() {
+        let corpus = corpus_of_hits(&[&["receptor", "receptor", "kinase"]]);
+        for score in corpus.scores_at_hit_share(0.9).values() {
+            assert!(*score > 0.0);
+        }
+    }
+
+    #[test]
+    fn at_hit_share_hits_too_diverse_for_the_line_fall_back_to_the_mean() {
+        // Five hits, no word in more than two of them: at share 0.6 none would score above zero.
+        let corpus = corpus_of_hits(&[
+            &["cell", "adhesion", "dscam"],
+            &["cell", "adhesion", "dscam"],
+            &["hemicentin"],
+            &["titin"],
+            &["sidekick"],
+        ]);
+        assert!(corpus
+            .counts
+            .keys()
+            .all(|w| corpus.iic(w).unwrap() <= corpus.centre_at_hit_share(0.6)));
+        assert_eq!(corpus.scores(CENTER_AT_MEAN), corpus.scores_at_hit_share(0.6));
+        assert!(corpus.scores_at_hit_share(0.6)["dscam"] > 0.0);
+    }
+
+    #[test]
+    #[should_panic(expected = "Cannot centre at hit share")]
+    fn a_hit_share_outside_zero_to_one_is_a_mistake_worth_stopping_for() {
+        corpus_of(&["kinase", "kinase", "receptor"]).centre_at_hit_share(1.0);
     }
 
     #[test]

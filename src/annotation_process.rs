@@ -78,6 +78,9 @@ pub struct AnnotationProcess {
     pub polish_capture_replace_pairs: PairList,
     /// A real value between zero and one used to center the inverse information content scores.
     pub center_iic_at_quantile: f64,
+    /// When set, centre the scores at the value of a word seen in this share of the hits instead
+    /// (`--center-at-hit-share`); `center_iic_at_quantile` is then not used.
+    pub center_at_hit_share: Option<f64>,
     /// The number of parallel threads to use.
     pub n_threads: usize,
     /// In mode FamilyAnnotation also annotate lonely queries, i.e. queries not comprised in a
@@ -297,6 +300,7 @@ impl AnnotationProcess {
             traces: vec![],
             polish_capture_replace_pairs: (*POLISH_CAPTURE_REPLACE_PAIRS).clone(),
             center_iic_at_quantile: CENTER_INVERSE_INFORMATION_CONTENT_AT_QUANTILE,
+            center_at_hit_share: None,
             n_threads: nt,
             annotate_lonely_queries: false,
             verbose: false,
@@ -410,6 +414,7 @@ impl AnnotationProcess {
             split_regex: &self.description_split_regex,
             non_informative_words_regexs: &self.non_informative_words_regexs,
             center_at_quantile: self.center_iic_at_quantile,
+            center_at_hit_share: self.center_at_hit_share,
         }
     }
 
@@ -975,6 +980,11 @@ impl TryFrom<&Args> for AnnotationProcess {
         // information content scores at? Note that clap has already checked its range.
         if let Some(center_at_quantile) = args.center_inverse_word_information_content_at_quantile {
             annotation_process.center_iic_at_quantile = center_at_quantile;
+        }
+        // Or a share of the hits a word must be seen in to score above zero? clap has checked it
+        // lies between zero and one, and that it was not given together with -q.
+        if let Some(share) = args.center_at_hit_share {
+            annotation_process.center_at_hit_share = Some(share);
         }
 
         // Did the user provide regular expressions, one per line, to be used to recognize

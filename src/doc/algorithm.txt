@@ -133,6 +133,14 @@ taken once however often it occurs. With -q a number between 0 and 1 takes that
 quantile instead; -q {{center-at-mean}}, the default, means the mean -- not the median, which
 is -q 0.5.
 
+--center-at-hit-share S puts the centre at a fixed line instead: the value a
+word would have if it occurred once in the share S of the query's hits (the
+hits holding at least one counted word), -ln(1 - S * hits / words). A word seen
+in fewer of the hits -- rare, specific to some of them -- scores below zero.
+Unlike the mean, this line does not move when one word is added, removed or very
+common. A single hit still keeps its whole title, since S * 1 < 1. Hits so
+diverse that no word is seen in S of them fall back to the mean.
+
 So a word the hits share more than is typical for this query scores above zero,
 a rarer one below. When every word occurs equally often, the centre is zero and
 every word keeps its full value -- so a query with a single hit, whose words

@@ -361,7 +361,9 @@ fn report_dry_run(
     ))?;
     write(format!(
         "  centre scores at {}",
-        if annotation_process.center_iic_at_quantile == default::CENTER_AT_MEAN {
+        if let Some(share) = annotation_process.center_at_hit_share {
+            format!("a word seen in {} of the hits", share)
+        } else if annotation_process.center_iic_at_quantile == default::CENTER_AT_MEAN {
             String::from("the mean")
         } else {
             format!("quantile {}", annotation_process.center_iic_at_quantile)
