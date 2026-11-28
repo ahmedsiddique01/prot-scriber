@@ -5131,6 +5131,93 @@ fn a_dry_run_reports_what_would_happen_and_writes_nothing() {
     );
 }
 
+/// `-q -1`, `CENTER_AT_MINIMUM_SUPPORT`, is reported by its name and not as "quantile -1".
+#[test]
+fn a_dry_run_reports_the_minimum_support_floor_by_name() {
+    let scratch = Scratch::new("dry-run-minimum-support");
+    let table = scratch.write("hits.tsv", "q1\ts1\ta kinase protein\n");
+    let out = scratch.path("annotations.tsv");
+
+    let output = prot_scriber(&[
+        OsStr::new("--db"),
+        OsStr::new(&format!("sprot={}", table.display())),
+        OsStr::new("-q"),
+        OsStr::new("-1"),
+        OsStr::new("--dry-run"),
+        OsStr::new("-o"),
+        out.as_os_str(),
+    ]);
+    assert!(output.status.success(), "{}", stderr(&output));
+    let report = stdout(&output);
+    assert!(
+        report.contains("centre scores at the minimum-support floor"),
+        "the minimum-support floor was not reported by name:\n{}",
+        report
+    );
+}
+
+/// `CENTER_AT_MINIMUM_SUPPORT` is what the mean (or the all-equal-counts fallback it shares with
+/// every centring mode) cannot be: a word a SINGLE hit contributed, with nothing else to compare
+/// it against, is excluded on that fact alone rather than kept because every candidate happened to
+/// tie.
+///
+/// Three hits here propose three words that share no vocabulary at all -- 'foo', 'bar', 'baz',
+/// one each -- so every one of them is tied at count one and the default mean centres at zero,
+/// which keeps all three and picks 'bar' only because it comes first alphabetically: a guess, not
+/// a description the hits agree on. The minimum-support floor requires a word counted at least
+/// twice, which none of these three ever is, so it declines to guess at all.
+///
+/// No non-informative word (such as 'protein') stands alongside them: one would give the DAG's
+/// own tie-break between equally-scoring paths (`a_phrase_can_keep_a_word_whose_score_it_leaves_out`
+/// in `src/hrd.rs`) a free non-informative word to anchor a phrase on regardless of centring mode,
+/// which is a separate, pre-existing and deliberate characteristic of phrase SELECTION and would
+/// mask the centring difference this test is about.
+#[test]
+fn minimum_support_centering_declines_to_guess_from_a_single_hits_word_where_the_mean_would() {
+    let scratch = Scratch::new("minimum-support-vs-mean");
+    let table = scratch.write(
+        "hits.tsv",
+        "q1\ts1\tfoo\n\
+         q1\ts2\tbar\n\
+         q1\ts3\tbaz\n",
+    );
+
+    let default_out = scratch.path("default.tsv");
+    let default_run = prot_scriber(&[
+        OsStr::new("--db"),
+        OsStr::new(&format!("sprot={}", table.display())),
+        OsStr::new("-o"),
+        default_out.as_os_str(),
+    ]);
+    assert_eq!(default_run.status.code(), Some(0), "{}", stderr(&default_run));
+    assert!(
+        read(&default_out).contains("bar"),
+        "the default mean did not guess 'bar' from a three-way tie:\n{}",
+        read(&default_out)
+    );
+
+    let minimum_support_out = scratch.path("minimum_support.tsv");
+    let minimum_support_run = prot_scriber(&[
+        OsStr::new("--db"),
+        OsStr::new(&format!("sprot={}", table.display())),
+        OsStr::new("-q"),
+        OsStr::new("-1"),
+        OsStr::new("-o"),
+        minimum_support_out.as_os_str(),
+    ]);
+    assert_eq!(
+        minimum_support_run.status.code(),
+        Some(0),
+        "{}",
+        stderr(&minimum_support_run)
+    );
+    assert!(
+        read(&minimum_support_out).contains("unknown protein"),
+        "the minimum-support floor should have found nothing worth saying, not:\n{}",
+        read(&minimum_support_out)
+    );
+}
+
 /// The point of resolving before running: a mistake costs a second instead of an hour. A dry run
 /// has to fail on everything a real run would have failed on before reading any input.
 #[test]
